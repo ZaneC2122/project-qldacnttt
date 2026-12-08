@@ -11,15 +11,13 @@
 
 ## 2. Danh Sách Thành Viên
 
-| STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công (Dự án 01 - Nhiệm vụ 01) | Tỷ Lệ Đóng Góp (%) | Email |
-| :-: | :--- | :---: | :---: | :--- | :--- | :---: | :--- |
-| 1 | Phạm Quốc Cường | 2451160751 | 66HTTT2 | Nhóm trưởng (PM / System & AI Integration Lead) | Hoàn thiện `danhsachnhom.md`; chủ trì `01_tong_quan_va_muc_tieu.md`; điều phối Git/nhánh nhóm và tích hợp dự án | 100% | Cuong.phamcuong4869@gmail.com |
-| 2 | Nguyễn Thành Đô | 2451160757 | 66HTTT2 | Thành viên (AI Agent & Backend Developer) | Xây dựng `03_wbs_phan_ra_cong_viec.md` (cây WBS 3 cấp & Từ điển WBS); phụ trách lõi AI Agent (RAG + Tool-calling) | 100% | *(Cần bổ sung email GitHub cá nhân)* |
-| 3 | Phạm Huỳnh Đăng Dương | 2451160765 | 66HTTT2 | Thành viên (Data Engineer & Market Analytics) | Xây dựng `04_raci_va_kiem_soat_pham_vi.md` (ma trận RACI ánh xạ WBS & khung kiểm soát phạm vi); phụ trách CSDL chuẩn hóa | 100% | phamdangduong06@gmail.com |
-| 4 | Tăng Thùy Trâm | 2451160838 | 66HTTT2 | Thành viên (Frontend & UI/UX Developer) | Xây dựng `05_kiem_soat_thay_doi_pham_vi.md` (quy trình Change Request, đánh giá tác động & Change Log); phụ trách UX/UI | 100% | *(Cần bổ sung email GitHub cá nhân)* |
-| 5 | Lê Yến Vi | 2451160851 | 66HTTT2 | Thành viên (Business Analyst / QA & Documentation) | Xây dựng `02_tuyen_bo_pham_vi.md` (Deliverables, Acceptance Criteria, In-Scope/Out-of-Scope, Giả định & Ràng buộc) | 100% | *(Cần bổ sung email GitHub cá nhân)* |
-
-> **Lưu ý:** Các thành viên chưa có email (Nguyễn Thành Đô, Tăng Thùy Trâm, Lê Yến Vi) cần tự cập nhật đúng địa chỉ email đã đăng ký trên tài khoản GitHub cá nhân trước khi hoàn tất nộp bài.
+| STT | Họ và Tên             | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án                                | Nhiệm Vụ Phân Công (Dự án 01 - Nhiệm vụ 01)                                                                              | Tỷ Lệ Đóng Góp (%) | Email                     |
+| :-: | :-------------------- | :----------: | :-----------: | :------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------- | :----------------: | :------------------------ |
+|  1  | Phạm Quốc Cường       |  2451160751  |    66HTTT2    | Nhóm trưởng (PM / System & AI Integration Lead)    | Hoàn thiện `danhsachnhom.md`; chủ trì `01_tong_quan_va_muc_tieu.md`; điều phối Git/nhánh nhóm và tích hợp dự án          |        100%        | phamcuong4869@gmail.com   |
+|  2  | Nguyễn Thành Đô       |  2451160757  |    66HTTT2    | Thành viên (AI Agent & Backend Developer)          | Xây dựng `03_wbs_phan_ra_cong_viec.md` (cây WBS 3 cấp & Từ điển WBS); phụ trách lõi AI Agent (RAG + Tool-calling)        |        100%        | thdo130106@gmail.com      |
+|  3  | Phạm Huỳnh Đăng Dương |  2451160765  |    66HTTT2    | Thành viên (Data Engineer & Market Analytics)      | Xây dựng `04_raci_va_kiem_soat_pham_vi.md` (ma trận RACI ánh xạ WBS & khung kiểm soát phạm vi); phụ trách CSDL chuẩn hóa |        100%        | phamdangduong06@gmail.com |
+|  4  | Tăng Thùy Trâm        |  2451160838  |    66HTTT2    | Thành viên (Frontend & UI/UX Developer)            | Xây dựng `05_kiem_soat_thay_doi_pham_vi.md` (quy trình Change Request, đánh giá tác động & Change Log); phụ trách UX/UI  |        100%        | Tramjk01@gmail.com        |
+|  5  | Lê Yến Vi             |  2451160851  |    66HTTT2    | Thành viên (Business Analyst / QA & Documentation) | Xây dựng `02_tuyen_bo_pham_vi.md` (Deliverables, Acceptance Criteria, In-Scope/Out-of-Scope, Giả định & Ràng buộc)       |        100%        | leyenvi1046@gmail.com     |
 
 ---
 
@@ -46,6 +44,7 @@ nhom11-66httt2/
 ## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn
 
 ### 4.1. Công cụ và môi trường yêu cầu
+
 - **Công cụ quản lý dự án & soạn thảo:** Git, GitHub, Visual Studio Code (hỗ trợ xem trước Markdown và sơ đồ Mermaid), Excel / Draw.io (khi mở rộng biểu đồ tiến độ ở các nhiệm vụ sau).
 - **Môi trường hệ thống sản phẩm (dự kiến cho giai đoạn phát triển MVP):**
   - Hệ điều hành: Windows 10/11 hoặc Linux (Ubuntu 22.04+).
@@ -53,6 +52,7 @@ nhom11-66httt2/
   - Cơ sở dữ liệu: CSDL quan hệ chuẩn hóa ngành nghề, bộ kỹ năng, xu hướng tuyển dụng và phiên tư vấn.
 
 ### 4.2. Các bước kiểm tra tài liệu và cộng tác qua Git
+
 1. Chuyển sang đúng nhánh nhóm và kéo bản mới nhất từ kho Fork (`origin`):
    ```bash
    git checkout nhom11-66httt2
