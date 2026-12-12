@@ -7,7 +7,7 @@ Mỗi thành viên tự đối chiếu issue của mình trên [GitHub Project](
 | Mã WBS | Tên gói công việc | Mã & Link Issue | Milestone | Người thực hiện (R) | Estimate (giờ) | Start Date | Target Date | Depends on | Trạng thái |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- | --- |
 | 0.1.1 | Xác định tổng quan, mục tiêu SMART & tuyên bố phạm vi | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | GĐ1 | @ZaneC2122, @Vi1004 | — | — | — | Không có | Todo |
-| 0.1.2 | Xây dựng WBS 3 cấp, ma trận RACI & quy trình Change Control | [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | GĐ1 | @thanhdo-1301, @Duonghttt2, @ThuyTram06 | 6 | 2026-12-12 | 2026-12-18 | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Todo |
+| 0.1.2 | Xây dựng WBS 3 cấp, ma trận RACI & quy trình Change Control | [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | GĐ1 | @thanhdo-1301, @Duonghttt2, @ThuyTram06 | 6 | 2026-12-12 | 2026-12-18 | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | In Progress |
 | 0.1.3 | Thiết lập kho Git, chuẩn nhánh nhóm & quy ước làm việc | [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | GĐ1 | @ZaneC2122 | — | — | — | Không có | Todo |
 | 0.1.4 | Theo dõi tiến độ Sprint, quản lý rủi ro & điều phối họp tuần | [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | GĐ1 | @ZaneC2122, @Vi1004 | — | — | — | [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2), [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | Todo |
 | 0.2.1 | Khảo sát nhu cầu THPT/Sinh viên & đặc tả User Stories | [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | GĐ2 | @Vi1004 | — | — | — | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Todo |

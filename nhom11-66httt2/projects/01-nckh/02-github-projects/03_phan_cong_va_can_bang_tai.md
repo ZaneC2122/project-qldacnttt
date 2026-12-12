@@ -21,7 +21,7 @@ Giờ dự kiến của Dương gồm 2 giờ rà RACI (#2), 10 giờ thiết k�
 | Issue | R | A | Commit tham chiếu | Bằng chứng review và đóng |
 | --- | --- | --- | --- | --- |
 | [#1 — WBS 1.1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | @ZaneC2122, @Vi1004 | @ZaneC2122 | Chờ SHA commit cá nhân có Refs #1 | Chờ bình luận nhận việc, gửi review, checklist, Done và đóng Completed |
-| [#2 — WBS 1.2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | @thanhdo-1301, @Duonghttt2, @ThuyTram06 | @ZaneC2122 | Chờ SHA commit cá nhân có Refs #2 | Chờ bình luận nhận việc, gửi review, checklist, Done và đóng Completed |
+| [#2 — WBS 1.2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | @thanhdo-1301, @Duonghttt2, @ThuyTram06 | @ZaneC2122 | RACI: [`c7a5fa1`](https://github.com/ZaneC2122/project-qldacnttt/commit/c7a5fa18ec5f50ea8a2fe7080e7f3334915aae0f) với `Refs #2` | In Progress. Dương đã [nhận việc ngày 12/12/2026](https://github.com/ZaneC2122/project-qldacnttt/issues/2#issuecomment-7647452292) và [gửi phần RACI cho Cường](https://github.com/ZaneC2122/project-qldacnttt/issues/2#issuecomment-7647482639). Chờ đồng phụ trách xác nhận WBS và Change Control, xác nhận #1, rồi chuyển In Review để A duyệt. |
 
 Mỗi R ghi giờ bắt đầu trên issue, đẩy commit thật có [task02] và Refs #id, rồi gửi liên kết tệp hoặc commit để A kiểm tra. A đánh dấu từng tiêu chí đã đạt và ghi nhận quyết định trên issue.
 
