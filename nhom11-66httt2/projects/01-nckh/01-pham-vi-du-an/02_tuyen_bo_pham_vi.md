@@ -4,7 +4,11 @@
 - **Nhóm thực hiện:** `nhom11-66httt2` (Nhóm 11)
 - **Đề tài NCKH:** **Xây dựng hệ thống AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên**
 - **Thành viên phụ trách chính tệp tài liệu:** Lê Yến Vi (`2451160851` - BA / QA & Documentation)
-- **Tài liệu liên quan:** [01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md)
+- **Tài liệu liên quan:**
+  - [01_tong_quan_va_muc_tieu.md](./01_tong_quan_va_muc_tieu.md)
+  - [03_wbs_phan_ra_cong_viec.md](./03_wbs_phan_ra_cong_viec.md)
+  - [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md)
+  - [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md)
 
 ---
 
@@ -24,7 +28,7 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 
 | Mã SP | Nhóm / Sản phẩm bàn giao (Deliverable) | Ánh xạ WBS & HM | Tiêu chí nghiệm thu cụ thể (Acceptance Criteria) |
 | :---: | :--- | :---: | :--- |
-| **DEL-01** | **Bộ tài liệu Quản lý phạm vi, WBS, RACI & Kiểm soát thay đổi** | `1.1`, `1.2`, `1.3`, `1.4` | Đủ 5 tệp chuẩn cấu trúc trong `nhom11-66httt2/projects/01-nckh/01-pham-vi-du-an/` và `danhsachnhom.md` thông tin thật; **100%** thành viên có commit `[task01]` hợp lệ trên nhánh `nhom11-66httt2`. |
+| **DEL-01** | **Bộ tài liệu Quản lý phạm vi, WBS, RACI & Kiểm soát thay đổi** | `1.1`, `1.2`, `1.3`, `1.4` | Đủ 5 tệp chuẩn cấu trúc trong `nhom11-66httt2/projects/01-nckh/01-pham-vi-du-an/` và `danhsachnhom.md` thông tin thật; **100%** thành viên có commit `[task01]` hợp lệ trên nhánh `nhom11-66httt2`; duy trì đầy đủ biên bản họp tuần, bảng theo dõi tiến độ Sprint và sổ theo dõi rủi ro (`1.4`). |
 | **DEL-02** | **Hồ sơ đặc tả User Stories, Wireframe, Kiến trúc & ERD** | `2.1`, `2.2`, `2.3`, `2.4` | Danh sách User Stories (`US-01`..`US-11`) bao phủ **100%** hạng mục *Must have*; có bộ Wireframe luồng THPT/SV/Dashboard/Chat, sơ đồ kiến trúc Web–API–RAG–LLM và lược đồ ERD chuẩn hóa. |
 | **DEL-03** | **CSDL chuẩn hóa ngành nghề – kỹ năng & Seed Script** | `3.1` (`HM-05`) | Chứa tối thiểu **15–20 ngành/vị trí** đại diện tại Việt Nam với đủ trường: tên ngành, mô tả, kỹ năng cốt lõi, tốc độ tăng trưởng, dải thu nhập tham khảo, năm cập nhật và tên/URL nguồn; **0** bản ghi thiếu nguồn hoặc sai kiểu dữ liệu; *seed script* chạy lại thành công từ đầu. |
 | **DEL-04** | **Kho tri thức RAG (Vector Store) & Bộ Tool truy vấn / Skill Gap** | `3.2`, `3.3` (`HM-09`, `HM-11`) | AI Agent thực hiện truy xuất Vector Store/Tool CSDL trước khi tổng hợp câu trả lời; trả về được danh sách **3–5 nhóm ngành** cho THPT hoặc phân tích đủ **3 phần** *(Đã đáp ứng / Skill Gap phân loại Cốt lõi – Nên bổ sung / Lộ trình ngắn–trung hạn)* cho Sinh viên; tự động thông báo giới hạn dữ liệu khi câu hỏi nằm ngoài kho tri thức và ghi log Tool/tài liệu đã gọi. |
@@ -41,7 +45,7 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 
 | Hạng mục / Khía cạnh | Trong phạm vi (In-Scope) | Ngoài phạm vi (Out-of-Scope) |
 | :--- | :--- | :--- |
-| **Nền tảng triển khai** | Ứng dụng Web tương thích đa thiết bị (*Responsive Web App* cho desktop & mobile browser). | Phát triển ứng dụng di động native riêng biệt trên iOS (Swift) và Android (Kotlin/Java). |
+| **Nền tảng triển khai** | Ứng dụng Web tương thích đa thiết bị (*Responsive Web App* cho desktop & mobile browser). | Phát triển ứng dụng di động native riêng biệt trên iOS (Swift) và Android (Kotlin/Java) (`HM-18`). |
 | **Đối tượng & Luồng nghiệp vụ** | Phân tách rõ luồng khảo sát & phân tích cho **Học sinh THPT** và **Sinh viên Cao đẳng/Đại học**; hỗ trợ quản trị dữ liệu cơ bản cho **Admin**. | Xây dựng sàn giao dịch việc làm, hệ thống đăng tin tuyển dụng hoặc cổng nộp CV ứng tuyển trực tiếp tới doanh nghiệp (`HM-19`). |
 | **Nguồn dữ liệu thị trường** | Chuẩn hóa dữ liệu ngành nghề, kỹ năng, xu hướng tuyển dụng từ các nguồn công khai/báo cáo hợp lệ, có ghi rõ tên/URL nguồn và thời điểm cập nhật. | Thu thập dữ liệu trái phép, cào dữ liệu vượt cơ chế bảo vệ chống bot hoặc vi phạm điều khoản sử dụng (*Terms of Service*) của bên thứ ba. |
 | **Công nghệ trí tuệ nhân tạo** | Sử dụng **LLM API bên thứ ba** kết hợp kiến trúc **RAG** (Vector Store) và **Tool-calling** trên dữ liệu chuẩn hóa của nhóm. | Tự huấn luyện (*pre-train*) hoặc thuê cụm GPU *fine-tune* mô hình ngôn ngữ lớn độc lập từ đầu (`HM-20`). |
@@ -68,4 +72,3 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 4. **Ràng buộc về công nghệ & độ tin cậy AI:**
    - Khóa API và thông tin cấu hình nhạy cảm chỉ nằm ở biến môi trường máy chủ (`.env`), tuyệt đối không commit lên GitHub.
    - Hệ thống không được tự bịa số liệu thống kê; mọi khuyến nghị nghề nghiệp phải đi kèm trích dẫn nguồn và thông báo miễn trừ trách nhiệm (*AI Disclaimer*).
-***
