@@ -111,4 +111,4 @@ Mỗi CR hợp lệ trước khi duyệt phải được đánh giá đủ 5 chi
 | Mã CR | Ngày | Người đề xuất | Nội dung tóm tắt | Cấp độ | Tác động chính | Trạng thái | Người duyệt |
 | :---: | :---: | :--- | :--- | :---: | :--- | :---: | :--- |
 | **CR-000** | 2026-12-05 | Phạm Quốc Cường | Thiết lập và đóng gói đường cơ sở phạm vi `v1.0` cho Dự án 01 (`01-nckh`) theo quy chuẩn cấu trúc `nhom11-66httt2/projects/01-nckh/01-pham-vi-du-an/`. | Khởi tạo | Chốt 9 mục *Must have*, 21 gói WBS cấp 3, Ma trận RACI 5 thành viên và Quy trình CR. | **Approved (Baseline v1.0)** | Nhóm 11 *(Chốt nội bộ)* |
-***
+**
