@@ -13,7 +13,7 @@
 
 ## 1. Quy Ước Vai Trò Trong Ma Trận RACI
 
-Để bảo đảm tính minh bạch và tránh chồng chéo hoặc bỏ sót đầu việc trên toàn bộ **21 gói công việc WBS cấp 3**, Nhóm 11 áp dụng ma trận **RACI** với 4 vai trò chuẩn:
+Để bảo đảm tính minh bạch và tránh chồng chéo hoặc bỏ sót đầu việc trên toàn bộ **22 gói công việc WBS cấp 3**, Nhóm 11 áp dụng ma trận **RACI** với 4 vai trò chuẩn:
 - **R (Responsible — Người thực hiện):** Trực tiếp triển khai, tạo ra sản phẩm của gói công việc. Mỗi gói công việc có tối thiểu 01 người giữ vai trò `R`.
 - **A (Accountable — Người chịu trách nhiệm cuối cùng / Phê duyệt):** Kiểm duyệt đầu ra đạt tiêu chí nghiệm thu trước khi đóng gói việc. **Mỗi gói công việc chỉ có duy nhất 01 người giữ vai trò `A`** (hoặc `A/R` khi Nhóm trưởng vừa trực tiếp làm vừa chịu trách nhiệm phê duyệt).
 - **C (Consulted — Người tham vấn):** Đóng góp ý kiến chuyên môn kỹ thuật, dữ liệu hoặc nghiệp vụ trước khi hoàn thiện sản phẩm (giao tiếp 2 chiều).
@@ -49,8 +49,8 @@
 | **5.4** | Tổng hợp báo cáo đồ án cuối kỳ & slide thuyết trình bảo vệ | **A** | C | C | R *(Slide/Visual)* | **R** *(Biên tập báo cáo)* |
 
 ### Kiểm tra tính hợp lệ và cân bằng phân công RACI
-- **Quy tắc duy nhất 1 `A`:** Tất cả 21/21 dòng đều có chính xác 01 người chịu trách nhiệm phê duyệt cuối cùng (`A` hoặc `A/R`): Nhóm trưởng giữ `A` ở 20/21 gói công việc quản trị/tích hợp, riêng gói `5.2` (Kiểm thử nghiệm thu độc lập) giao quyền `A/R` cho QA Lead (Lê Yến Vi) để đảm bảo tính khách quan.
-- **Quy tắc tối thiểu 1 `R`:** Tất cả 21/21 gói đều có người trực tiếp thực hiện.
+- **Quy tắc duy nhất 1 `A`:** Cả 22 gói có đúng một người phê duyệt (`A` hoặc `A/R`). Nhóm trưởng giữ vai trò này ở 21 gói. Lê Yến Vi giữ `A/R` ở gói `5.2` để kiểm thử nghiệm thu độc lập.
+- **Quy tắc tối thiểu 1 `R`:** Cả 22 gói đều có ít nhất một người trực tiếp thực hiện.
 - **Cân bằng khối lượng theo chuyên môn:**
   - Phạm Quốc Cường: trực tiếp `R` ở 6 gói quản lý, kiến trúc, tích hợp API & triển khai Demo (`1.1`, `1.3`, `1.4`, `2.3`, `4.1`, `5.3`).
   - Nguyễn Thành Đô: trực tiếp `R` ở 8 gói WBS, tập trung lõi AI Agent, RAG, Tool-calling, Prompt & bảo mật (`1.2`, `2.3`, `3.2`, `3.3`, `3.4`, `4.1`, `4.2`, `4.5`).
