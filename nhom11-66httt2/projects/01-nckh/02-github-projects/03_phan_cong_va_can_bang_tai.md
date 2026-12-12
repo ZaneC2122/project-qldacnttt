@@ -9,12 +9,14 @@ Số issue tính theo lượt phân công R. Một issue đồng phụ trách đ
 | Phạm Quốc Cường | @ZaneC2122 | 6 | — | Chờ chốt giờ và kiểm tra các tuần trùng tải |
 | Nguyễn Thành Đô | @thanhdo-1301 | 8 | — | Chờ chốt giờ và kiểm tra các tuần trùng tải |
 | Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 48 | Tuần 04–10/01 dự kiến 16 giờ cho #9. Nếu #13 trễ, rà phần tải trùng với #17. |
-| Tăng Thùy Trâm | @ThuyTram06 | 6 | — | Chờ chốt giờ và kiểm tra các tuần trùng tải |
+| Tăng Thùy Trâm | @ThuyTram06 | 6 | 48 | Tuần 18–28/01 trùng tải giữa #16 (12h) và #17 (10h); ưu tiên hoàn tất #16, #17 trước khi triển khai gói Should have #18. |
 | Lê Yến Vi | @Vi1004 | 6 | — | Chờ chốt giờ và kiểm tra các tuần trùng tải |
 
 Nhóm rà tải theo tuần, đặc biệt các gói đồng phụ trách. Ghi rõ phân bổ hoặc điều chỉnh giờ sau khi từng R xác nhận.
 
 Giờ dự kiến của Dương gồm 2 giờ rà RACI (#2), 10 giờ thiết kế dữ liệu (#8), 16 giờ chuẩn bị dữ liệu mẫu (#9), 10 giờ cho pipeline (#13) và 10 giờ làm API số liệu (#17). Phần giờ của các đồng phụ trách #2 và #17 chờ họ xác nhận.
+
+Giờ dự kiến của Trâm gồm 2 giờ rà Change Control (#2), 12 giờ thiết kế UX & Wireframe (#6), 12 giờ phát triển giao diện hồ sơ & Chat UI (#16), 10 giờ làm giao diện Dashboard (#17), 6 giờ giao diện mở rộng (#18) và 6 giờ thiết kế slide bảo vệ (#22). Phần giờ của Đô ở #2, #18 và Vi ở #22 chờ đồng phụ trách xác nhận.
 
 ## 2. Mô phỏng vòng đời Issue
 
