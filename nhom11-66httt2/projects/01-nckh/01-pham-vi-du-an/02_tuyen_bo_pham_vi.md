@@ -68,3 +68,4 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 4. **Ràng buộc về công nghệ & độ tin cậy AI:**
    - Khóa API và thông tin cấu hình nhạy cảm chỉ nằm ở biến môi trường máy chủ (`.env`), tuyệt đối không commit lên GitHub.
    - Hệ thống không được tự bịa số liệu thống kê; mọi khuyến nghị nghề nghiệp phải đi kèm trích dẫn nguồn và thông báo miễn trừ trách nhiệm (*AI Disclaimer*).
+***
