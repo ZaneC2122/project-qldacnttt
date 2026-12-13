@@ -33,5 +33,5 @@ Mỗi R ghi giờ bắt đầu trên issue, đẩy commit thật có [task02] v�
 
 - Issue: [CR-01 — Ứng dụng Android và iOS độc lập](https://github.com/ZaneC2122/project-qldacnttt/issues/23)
 - Đề xuất: Hoãn ứng dụng mobile độc lập để giữ phạm vi Web MVP.
-- Quyết định của PM: Chờ đối chiếu phạm vi và cập nhật trên issue.
-- Bằng chứng: Chờ link bình luận và kết quả đóng hoặc điều chỉnh kế hoạch sau quyết định.
+- Quyết định của PM: Hoãn ứng dụng Android và iOS độc lập sang giai đoạn sau. Phạm vi hiện tại là Web MVP chạy trên trình duyệt desktop và điện thoại.
+- Bằng chứng: [CR-01 #23](https://github.com/ZaneC2122/project-qldacnttt/issues/23) đã gắn nhãn `out-of-scope` và đóng với lý do `not_planned`.
