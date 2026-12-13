@@ -37,14 +37,15 @@
 - **Kanban - Theo dõi tiến độ** — Board theo Status với bốn cột chuẩn.
 - **Biểu đồ tiến độ** — Roadmap theo Start Date và Target Date.
 
-Sau khi nhập kế hoạch và hoàn thành review, lưu bốn ảnh thật dưới 2 MB mỗi ảnh trong thư mục `images/`. Tên ảnh và cú pháp chèn vào hồ sơ:
+Ảnh minh chứng từ ba view của GitHub Project và kết quả xử lý CR-01.
 
-```markdown
 ![Table nhóm theo Milestone](images/table_view.png)
+
 ![Kanban theo Status](images/board_view.png)
+
 ![Roadmap theo Start Date và Target Date](images/roadmap_view.png)
-![Issue đã review hoặc CR-01](images/issue_review_sample.png)
-```
+
+![CR-01 có nhãn out-of-scope và đã đóng Not planned](images/issue_review_sample.png)
 
 ## Biểu mẫu Issue
 
