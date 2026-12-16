@@ -1,6 +1,6 @@
 # Ma trận truy vết WBS → GitHub Issues
 
-Nền truy vết gồm 22 mã xuất hiện trong bảng WBS và RACI Task 01. Tiêu đề từ điển Task 01 ghi 21. Hai gói 3.5 và 4.5 có mức Should have trong WBS và được giữ trong danh mục lập kế hoạch. Mã 0.x.y trên GitHub dùng 0 cho nút dự án gốc.
+Nền truy vết gồm đủ 22 mã trong bảng từ điển WBS và RACI Task 01. Hai gói 3.5 và 4.5 có mức Should have và được giữ trong danh mục lập kế hoạch. Mã 0.x.y trên GitHub dùng 0 cho nút dự án gốc.
 
 Mỗi thành viên tự đối chiếu issue của mình trên [GitHub Project](https://github.com/users/ZaneC2122/projects/2), nhập giờ và ngày, cập nhật hàng tương ứng, rồi commit [task02] trên nhánh nhóm. Với gói có nhiều R, mỗi người cập nhật phần mình phụ trách trên cùng issue và phối hợp ghi chung một hàng.
 

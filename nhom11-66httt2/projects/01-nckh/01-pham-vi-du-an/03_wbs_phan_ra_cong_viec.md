@@ -15,7 +15,7 @@
 Cấu trúc phân rã công việc (**Work Breakdown Structure - WBS**) của dự án được thiết kế chuẩn **3 cấp** bám sát đường cơ sở phạm vi:
 - **Cấp 1 — Dự án (`0.0`):** Toàn bộ dự án *Hệ thống AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên*.
 - **Cấp 2 — Giai đoạn / Hạng mục lớn (`1.0` – `5.0`):** 5 nhóm hạng mục vòng đời dự án (Quản lý dự án; Phân tích & Thiết kế; Dữ liệu & Lõi AI Agent; Phát triển Web & Tích hợp; Kiểm thử, Đánh giá & Bàn giao).
-- **Cấp 3 — Gói công việc / Work Packages (`1.1` – `5.4`):** **21 gói công việc** độc lập, có thể gán trách nhiệm RACI rõ ràng, ước lượng tiến độ và nghiệm thu đầu ra cụ thể.
+- **Cấp 3 — Gói công việc / Work Packages (`1.1` – `5.4`):** **22 gói công việc** độc lập, có thể gán trách nhiệm RACI rõ ràng, ước lượng tiến độ và nghiệm thu đầu ra cụ thể.
 
 > **Quy ước mức ưu tiên:** `(M)` = *Must have* (bắt buộc hoàn thành cho bản Web MVP); `(S)` = *Should have* (triển khai bổ sung sau khi hoàn thành lõi MVP).
 
@@ -69,7 +69,7 @@ flowchart TD
 
 ---
 
-## 3. Bảng Từ Điển WBS (WBS Dictionary) — Chi Tiết 21 Gói Công Việc Cấp 3
+## 3. Bảng Từ Điển WBS (WBS Dictionary) — Chi Tiết 22 Gói Công Việc Cấp 3
 
 ### Giai đoạn `1.0`: Khởi tạo & Quản lý dự án
 
