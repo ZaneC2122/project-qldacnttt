@@ -1,37 +1,32 @@
-# 04. Checklist tự kiểm tra ước lượng nguồn lực
+# Tự kiểm tra ước lượng nguồn lực
 
-Nhóm 11 — Task 03 — rà soát ngày 2026-12-16
+**Nhóm 11 · Task 03 · 16/12/2026**
 
-Dấu [x] chỉ cho biết tiêu chí có minh chứng trong bản kế hoạch này; không có nghĩa thành viên đã xác nhận mọi giả định. Dấu [ ] là mục còn phải hoàn thành trước khi nộp.
+Đã kiểm tra phần tính PERT theo P01–P10 ở cuối [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md). Bảng dưới theo dõi 15 tiêu chí của toàn bộ Task 03. Các mục để trống cần thêm minh chứng thực tế.
 
-## Nhóm A — Phạm vi và độ bao phủ
+## A. Phạm vi và độ bao phủ
 
-- [x] **C01.** 100% gói WBS cấp 3 In-Scope và GitHub Issues tương ứng có dòng ước lượng. **Minh chứng:** tài liệu 02 có 22 mã 1.1–5.4, đối chiếu Issues #1–#22 và ma trận WBS–Issue Task 02.
-- [x] **C02.** Đã đưa họp, làm/làm sạch dữ liệu, tích hợp, kiểm thử, sửa lỗi, báo cáo và slide vào ước lượng. **Minh chứng:** các phần này đã được đưa vào cơ sở của #4, #9, #14, #20, #22 tại tài liệu 02; cần R rà soát để chắc không đếm thiếu hoặc trùng.
-- [x] **C03.** Loại hạng mục ngoài phạm vi. **Minh chứng:** không ước lượng ứng dụng native Android/iOS trong CR-01 Issue #23; chỉ tính WBS/Issue #1–#22.
+- [x] **C01.** Bao phủ 22/22 gói cấp 3 và các Issue tương ứng. Đối chiếu mục 2.1 của [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) với [ma trận WBS và Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+- [x] **C02.** Mục 2.3 truy vết sáu nhóm việc ẩn tới #4, #9, #10, #14, #16, #17 và #19–#22.
+- [x] **C03.** Đã loại yêu cầu ngoài phạm vi CR-01 [#23](https://github.com/ZaneC2122/project-qldacnttt/issues/23). Hai gói Should have vẫn trong WBS.
+- [x] **C04.** [Cơ cấu nguồn lực](01_co_cau_va_nang_luc_nguon_luc.md) phân loại 4 nhóm. Mục 6 báo cáo PERT định lượng máy, RAM, lưu trữ, dữ liệu, token, môi trường và tiền, tách khỏi giờ công. Xác minh khả thi thực tế thuộc C12.
 
-## Nhóm B — Phương pháp và độ tin cậy
+## B. Phương pháp và độ tin cậy
 
-- [ ] **C04.** Tách nhân lực và phi nhân lực, đơn vị nhất quán. **Minh chứng hiện có:** tài liệu 01 có RBS 4 nhóm; tài liệu 02 tách person-hours, thiết bị, dữ liệu, API, ngân sách. Tính khả thi/đơn giá thật còn cần xác nhận ở C12.
-- [x] **C05.** Dùng PERT 3 điểm, O ≤ M ≤ P, tính E và sigma cho mọi gói. **Minh chứng:** 22 dòng PERT ở tài liệu 02; kiểm tra công thức trong bảng và đối chiếu tổng.
-- [x] **C06.** Gắn cờ bất định cao. **Minh chứng:** tài liệu 02 cảnh báo các gói sigma ≥ 2 giờ: #4, #7, #9, #10, #11, #14, #17.
-- [x] **C07.** Có Basis of Estimates cho mọi gói. **Minh chứng:** cột cơ sở ước lượng cho từng mã trong tài liệu 02; #10–#12/#15 ghi rõ đây là phân rã mới chờ Đô xác nhận.
-- [x] **C08.** Dùng Focus Factor 0,70–0,80 và tách contingency 10%–20%. **Minh chứng:** tài liệu 01 dùng 0,75 làm giả định minh họa; tài liệu 02 tách dự phòng 10%, 15%, 20% khỏi E. Focus Factor và quỹ giờ cần thành viên xác nhận trước khi chốt.
+- [x] **C05.** Đủ 22 bộ O, M, P thỏa 0 < O ≤ M ≤ P. Mục 1–3 báo cáo PERT tính E, σ, V từng gói, tổng hợp 5 Milestone và căn tổng phương sai.
+- [x] **C06.** Mục 5 xác định 10 gói có σ ≥ 2,00 giờ, kèm nguyên nhân và cách giảm thiểu cho từng gói.
+- [x] **C07.** Mục 2.1–2.2 giải thích khối lượng, định mức và hai tình huống làm giảm hoặc tăng giờ. Xem ví dụ tính #9.
+- [x] **C08.** Hệ số hiệu suất giả định 0,75 tại mục 2 của [bảng phân bổ nguồn lực](03_danh_gia_va_can_bang_nguon_luc.md). Mục 3 báo cáo PERT tách 15% dự phòng (45,16 giờ) khỏi E cơ sở (301,08 giờ).
 
-## Nhóm C — Năng lực và cân bằng
+## C. Năng lực và cân bằng
 
-- [ ] **C09.** Available Hours từng người đã trừ lịch học, thi, bận cá nhân. **Minh chứng hiện có:** chưa nhận lịch/giờ rảnh từng người; tài liệu 01 để chỗ điền, tài liệu 03 chỉ mô phỏng.
-- [ ] **C10.** Sau cân bằng không ai >100% và độ chênh utilization hợp lý. **Minh chứng hiện có:** phương án pair-work cho kết quả mô phỏng trong tài liệu 03 là 69,1%–84,4%, chênh 15,3 điểm % với giả định 75 giờ/người; cần thay bằng capacity thật và R xác nhận chuyển phần việc.
-- [ ] **C11.** Hoàn thành Skill Matrix, xác nhận Skill Gap/SPOF và biện pháp. **Minh chứng hiện có:** tài liệu 01 tạo ma trận nhưng chưa có điểm tự chấm; tài liệu 03 nêu điểm nghẽn ứng viên và kế hoạch pair/backup, chưa được thành viên xác nhận.
-- [ ] **C12.** Đã kiểm tra dữ liệu, phần cứng/Cloud và ngân sách. **Minh chứng hiện có:** tài liệu 01–03 liệt kê đơn vị đo và kiểm tra cần làm; repo chưa có URL/giấy phép dataset, cấu hình máy, kết quả benchmark hoặc báo giá đã xác nhận.
+- [ ] **C09.** Cần từng người xác nhận giờ rảnh đã trừ lịch học, thi và lịch bận tại mục 5 tệp 01.
+- [ ] **C10.** Mục 2–3 tệp 03 cho tải sau điều chỉnh từ 75,9% đến 84,7%, chênh 8,8 điểm phần trăm trong kịch bản 75 giờ/người. Cần xác nhận giờ thật và giải quyết quá tải tuần ở #9, #16 và lịch trùng #17.
+- [ ] **C11.** Cần hoàn tất điểm tự chấm và minh chứng ở mục 4 tệp 01 trước khi xác nhận khoảng trống kỹ năng và người dự phòng ở mục 4 tệp 03.
+- [ ] **C12.** Mục 6 tệp 02 và mục 5 tệp 03 đã lập dự toán và phương án thay thế. Cần nguồn và điều kiện sử dụng dữ liệu, cấu hình và kết quả chạy thử, hạn mức hoặc báo giá dịch vụ.
 
-## Nhóm D — GitHub Project và kỷ luật Git
+## D. GitHub Projects và kỷ luật Git
 
-- [ ] **C13.** Estimate/Start Date/Target Date trên GitHub Project khớp sau cân bằng tải. **Minh chứng hiện có:** E đề xuất ghi ở tài liệu 02 và ma trận Task 02; chưa xác nhận cập nhật UI Project. Date cần lập lại vì #1/#3 có mốc kết thúc 2026-12-13 đã qua và năng lực cá nhân chưa biết.
-- [ ] **C14.** 100% thành viên trong danhsachnhom.md tự tham gia và có ít nhất một commit [task03] từ tài khoản cá nhân. **Minh chứng hiện có:** đã có commit [task03] của Cường (8ae75e7, 9539dc2); Đô, Dương, Trâm, Vi cần tự cập nhật phần việc và commit bằng tài khoản cá nhân. Kiểm tra liên kết tài khoản GitHub của từng commit.
-- [x] **C15.** Không commit main, không sửa README.md/.gitignore/_template_nhom, không thêm tệp rác. **Minh chứng:** thay đổi nằm trong thư mục nhóm (các tài liệu Task 03 và bảng Estimate Task 02); kiểm tra git status trước commit và lịch sử commit sau khi đẩy.
-
-## Điều kiện để đóng checklist
-
-Đổi C02, C08–C14 thành [x] chỉ sau khi có bằng chứng thành viên xác nhận giờ, kỹ năng, nguồn dữ liệu, điều chỉnh Issue/Project và commit cá nhân. Không đánh dấu hoàn thành bằng giả định trong tài liệu.
-
+- [ ] **C13.** Đã đối chiếu **22/22 Estimate** trên [GitHub Project của nhóm](https://github.com/users/ZaneC2122/projects/2) với mục 3.1 tệp 03. Cần bổ sung ngày của #10–#12 và #15, rà hạn #1, #3, thời lượng #4 và cập nhật lịch sau khi cân bằng theo tuần.
+- [ ] **C14.** Có các commit [8ae75e7](https://github.com/ZaneC2122/project-qldacnttt/commit/8ae75e7) và [160ef1b](https://github.com/ZaneC2122/project-qldacnttt/commit/160ef1b) của Cường. Đô, Dương, Trâm và Vi cần tự xác nhận phần ước lượng của mình và có commit `[task03]` trong hồ sơ nguồn lực bằng tài khoản cá nhân.
+- [x] **C15.** Làm việc trên `nhom11-66httt2`. Các thay đổi giới hạn trong tài liệu Task 03 và phần đồng bộ Task 02, không sửa tệp gốc hoặc thêm tệp tạm vào bài nộp.

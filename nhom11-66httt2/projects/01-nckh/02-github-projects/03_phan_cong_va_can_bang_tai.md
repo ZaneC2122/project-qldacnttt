@@ -2,25 +2,18 @@
 
 ## 1. Tải công việc theo RACI
 
-Số issue tính theo lượt phân công R. Một issue đồng phụ trách được tính vào số issue của từng R. Tổng Estimate cá nhân lấy phần giờ thực hiện đã thống nhất, nhằm giữ tổng giờ của nhóm bằng tổng giờ của các gói.
+Dữ liệu cập nhật theo [báo cáo PERT ngày 16/12/2026](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md). Mỗi người đồng phụ trách được tính một lượt R. Giờ thực hiện được chia giữa các thành viên, kể cả giờ tham dự họp #4. Việc nhận hỗ trợ chưa làm thay đổi vai trò R.
 
-| Thành viên | GitHub | Số gói được phân công | Tổng Estimate (giờ) | Đánh giá mức cân bằng |
-| --- | --- | ---: | ---: | --- |
-| Phạm Quốc Cường | @ZaneC2122 | 6 | 30 (tạm tính) | Phần dự kiến của #1 (6 giờ), #3 (6 giờ), #4 (8 giờ) và #21 (10 giờ). Chờ phân bổ #7 và #14 với Đô. |
-| Nguyễn Thành Đô | @thanhdo-1301 | 8 | 8 (tạm tính) | Phần dự kiến còn lại của #2 (2 giờ) và #18 (6 giờ), chờ Đô xác nhận. Cần nhập kế hoạch #10, #11, #12, #15 và chốt phần giờ #7, #14. |
-| Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 48 | Tuần 04–10/01 dự kiến 16 giờ cho #9. Nếu #13 trễ, rà phần tải trùng với #17. |
-| Tăng Thùy Trâm | @ThuyTram06 | 6 | 48 | Tuần 18–28/01 trùng tải giữa #16 (12h) và #17 (10h); ưu tiên hoàn tất #16, #17 trước khi triển khai gói Should have #18. |
-| Lê Yến Vi | @Vi1004 | 6 | 52 | Tuần 01–08/02 cao điểm 12 giờ cho #20 (+~1 giờ #4). Hoàn thành #19 trước ở Tuần 8 để tránh dồn tải. |
+| Thành viên | GitHub | Số gói R | Trước (h) | Sau đề xuất (h) | Tải nếu có 75 h/người |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Phạm Quốc Cường | @ZaneC2122 | 6 | 47,19 | 60,69 | 80,9% |
+| Nguyễn Thành Đô | @thanhdo-1301 | 8 | 87,50 | 63,50 | 84,7% |
+| Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 52,89 | 56,89 | 75,9% |
+| Tăng Thùy Trâm | @ThuyTram06 | 6 | 57,01 | 58,51 | 78,0% |
+| Lê Yến Vi | @Vi1004 | 6 | 56,49 | 61,49 | 82,0% |
+| **Tổng** | 5 người | 22 gói riêng biệt | 301,08 | 301,08 | 80,3% |
 
-Các số tạm tính lấy phần giờ còn lại từ Estimate của gói sau khi trừ phần đã ghi cho đồng phụ trách. Tổng giờ của Cường và Đô còn chờ xác nhận các gói chung.
-
-Nhóm rà tải theo tuần, đặc biệt các gói đồng phụ trách. Ghi rõ phân bổ hoặc điều chỉnh giờ sau khi từng R xác nhận.
-
-Giờ dự kiến của Dương gồm 2 giờ rà RACI (#2), 10 giờ thiết kế dữ liệu (#8), 16 giờ chuẩn bị dữ liệu mẫu (#9), 10 giờ cho pipeline (#13) và 10 giờ làm API số liệu (#17). Phần giờ của các đồng phụ trách #2 và #17 chờ họ xác nhận.
-
-Giờ dự kiến của Trâm gồm 2 giờ rà Change Control (#2), 12 giờ thiết kế UX & Wireframe (#6), 12 giờ phát triển giao diện hồ sơ & Chat UI (#16), 10 giờ làm giao diện Dashboard (#17), 6 giờ giao diện mở rộng (#18) và 6 giờ thiết kế slide bảo vệ (#22). Phần giờ của Đô ở #2, #18 chờ đồng phụ trách xác nhận.
-
-Giờ dự kiến của Vi gồm 6 giờ tuyên bố phạm vi (#1), 8 giờ theo dõi Sprint & rủi ro (#4), 10 giờ khảo sát & User Stories (#5), 10 giờ bộ Test Case & Golden Evaluation Set (#19), 12 giờ kiểm thử tích hợp (#20) và 6 giờ biên tập báo cáo (#22). Phần giờ của đồng phụ trách #1, #4 (Cường) chờ xác nhận; #22 thống nhất 6 giờ báo cáo (Vi) và 6 giờ slide (Trâm).
+[Phân bổ chi tiết từng gói](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md) chuyển 24,00 giờ từ Đô sang bốn thành viên để giảm chênh lệch tải từ 53,7 xuống 8,8 điểm phần trăm. Cần kiểm tra quỹ giờ thực tế theo tuần, đặc biệt #9 và #16–#17, trước khi chốt lịch. Các số ban đầu được lưu trong [bản Task 02 trước khi tính lại](https://github.com/ZaneC2122/project-qldacnttt/blob/160ef1b/nhom11-66httt2/projects/01-nckh/02-github-projects/03_phan_cong_va_can_bang_tai.md).
 
 ## 2. Mô phỏng vòng đời Issue
 

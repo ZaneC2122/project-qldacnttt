@@ -10,14 +10,14 @@
 
 WBS cấp 3 gồm 22 gói, tương ứng Issue #1–#22. Kế hoạch này tính cả gói Should have 3.5 và 4.5 để khớp WBS/Issue hiện có; chỉ loại CR-01 #23 về ứng dụng Android/iOS native do đã được ghi nhận ngoài phạm vi. Giờ nhân lực là person-hours; Focus Factor không làm giảm E PERT mà dùng riêng khi tính năng lực khả dụng.
 
-Nguồn đầu vào có giờ sơ bộ cho 18/22 Issue. Bốn gói #10–#12 và #15 chưa có Estimate trong Task 02 nên M được lập theo phân rã đầu việc ở tài liệu 02, cần Nguyễn Thành Đô rà soát. Những giờ của đầu việc đồng phụ trách được giữ theo phân bổ Task 02 hiện có; đây là cơ sở để mô phỏng, chưa phải xác nhận lịch của cá nhân.
+Ở lần lập kế hoạch đầu tiên, Task 02 có giờ sơ bộ cho 18/22 gói. Bản bổ sung đã tính lại từng gói theo khối lượng và rủi ro cụ thể. Tổng cơ sở là **301,08 giờ công**, gồm cả thời gian họp của 5 thành viên. Xem [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) để đối chiếu từng Issue. Mức 346,25 giờ sau dự phòng được so với quỹ hiệu dụng giả định ở mục 5.
 
 ## 2. RBS — Cấu trúc nguồn lực
 
 | Nhóm RBS | Nguồn lực và đơn vị đo | Hiện trạng có căn cứ | Việc cần xác nhận |
 | --- | --- | --- | --- |
 | 1. Nhân lực | 5 thành viên; giờ công; vai trò và kỹ năng thang 1–5 | Danh sách tên, tài khoản GitHub và vai trò có trong danhsachnhom.md; giờ WBS theo RACI và Task 02 | Mỗi người tự xác nhận giờ nhận phần việc, giờ rảnh/tuần sau lịch học/thi, ngày bận, kỹ năng và Focus Factor |
-| 2. Thiết bị / tính toán | Máy cá nhân (CPU, RAM, GPU), kết nối mạng, GPU/Cloud theo giờ, lưu trữ theo GB/tháng | Chưa có kiểm kê cấu hình máy hoặc tài khoản dịch vụ trong hồ sơ nhóm | Điền cấu hình máy từng người; thử nghiệm nhu cầu embedding/inference; chỉ ghi GPU-hours, GB RAM và thời hạn thuê sau khi có phép đo |
+| 2. Thiết bị / tính toán | Máy cá nhân (CPU, RAM, GPU), kết nối mạng, GPU/Cloud theo giờ, lưu trữ theo GB/tháng | Chưa có kiểm kê cấu hình máy hoặc tài khoản dịch vụ trong hồ sơ nhóm | Điền cấu hình máy từng người; thử nghiệm nhu cầu embedding/inference; đối chiếu định mức dự kiến ở báo cáo PERT với kết quả chạy thử |
 | 3. Phần mềm / API / dữ liệu | Tài khoản, thư viện, token, dung lượng GB, giấy phép dữ liệu | Git, GitHub Issues/Projects và Visual Studio Code được nêu trong quy trình; đề tài dự kiến dùng RAG và LLM API | Chốt nhà cung cấp LLM, vector store, DB/hosting, phiên bản thư viện, dataset, URL, giấy phép, dung lượng và quota |
 | 4. Ngân sách / dự phòng | VNĐ; chi phí dịch vụ, khảo sát/in ấn, nhân công quy đổi và contingency | Chưa có dịch vụ trả phí hoặc báo giá nào được ghi nhận | Xác nhận hạn mức nhóm, chi phí thật và người duyệt; không dùng số dự toán thực hành dưới đây làm cam kết chi tiêu |
 
@@ -67,6 +67,8 @@ Công thức: Available Hours = số tuần × giờ rảnh/tuần sau khi trừ
 Kịch bản tham chiếu để đọc tài liệu 03: nếu mỗi người xác nhận có 10 giờ rảnh mỗi tuần sau lịch học/thi thì năng lực hiệu dụng là 10 × 10 × 0,75 = 75 giờ/người. Không dùng kịch bản này thay cho câu trả lời của thành viên.
 
 ## 6. Kiểm kê phi nhân lực cần chốt
+
+Mục 6 của [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) nêu số máy, dung lượng, số lượt gọi, token và dự toán để thử nghiệm. Bảng dưới theo dõi những gì cần xác minh trước khi phê duyệt.
 
 | Hạng mục | Kế hoạch/đơn vị theo dõi | Trạng thái |
 | --- | --- | --- |
