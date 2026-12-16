@@ -79,5 +79,5 @@ Không cộng chi phí API/Cloud chưa có dữ liệu vào tổng tiền. Ngư�
 
 ## 5. Giá trị cần đồng bộ sang GitHub Project
 
-Cột Estimate của Project là giờ kỳ vọng E, không phải M và không gồm dự phòng. Cùng giá trị E đã được ghi trong ma trận Task 02 để tra cứu. Start Date/Target Date chưa được thay đổi ở tài liệu này: một số mốc hiện tại đã qua và lịch học/thi cùng năng lực tuần chưa được thành viên xác nhận. Nhóm trưởng cần thống nhất lịch sau khi nhận số giờ rảnh thực tế rồi mới sửa Date trên Project; không coi Date cũ là lịch đã cân bằng.
+Cột Estimate của Project là giờ kỳ vọng E, không phải M và không gồm dự phòng. Cùng giá trị E đã được ghi trong ma trận Task 02 để tra cứu. Ngày 2026-12-16 đã nhập và đối chiếu Estimate của 22 Issue trên GitHub Project. Các giá trị vẫn chờ R xác nhận. Start Date/Target Date chưa được thay đổi ở tài liệu này: một số mốc hiện tại đã qua và lịch học/thi cùng năng lực tuần chưa được thành viên xác nhận. Nhóm trưởng cần thống nhất lịch sau khi nhận số giờ rảnh thực tế rồi mới sửa Date trên Project; không coi Date cũ là lịch đã cân bằng.
 

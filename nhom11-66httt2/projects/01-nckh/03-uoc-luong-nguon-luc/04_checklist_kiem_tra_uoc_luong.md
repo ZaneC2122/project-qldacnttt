@@ -28,7 +28,7 @@ Dấu [x] chỉ cho biết tiêu chí có minh chứng trong bản kế hoạch 
 ## Nhóm D — GitHub Project và kỷ luật Git
 
 - [ ] **C13.** Estimate/Start Date/Target Date trên GitHub Project khớp sau cân bằng tải. **Minh chứng hiện có:** E đề xuất ghi ở tài liệu 02 và ma trận Task 02; chưa xác nhận cập nhật UI Project. Date cần lập lại vì #1/#3 có mốc kết thúc 2026-12-13 đã qua và năng lực cá nhân chưa biết.
-- [ ] **C14.** 100% thành viên trong danhsachnhom.md tự tham gia và có ít nhất một commit [task03] từ tài khoản cá nhân. **Minh chứng hiện có:** commit [task03] của nhóm trưởng chỉ xác nhận phần việc nhóm trưởng; cần Cường, Đô, Dương, Trâm, Vi tự commit trên nhánh nhóm.
+- [ ] **C14.** 100% thành viên trong danhsachnhom.md tự tham gia và có ít nhất một commit [task03] từ tài khoản cá nhân. **Minh chứng hiện có:** đã có commit [task03] của Cường (8ae75e7, 9539dc2); Đô, Dương, Trâm, Vi cần tự cập nhật phần việc và commit bằng tài khoản cá nhân. Kiểm tra liên kết tài khoản GitHub của từng commit.
 - [x] **C15.** Không commit main, không sửa README.md/.gitignore/_template_nhom, không thêm tệp rác. **Minh chứng:** thay đổi nằm trong thư mục nhóm (các tài liệu Task 03 và bảng Estimate Task 02); kiểm tra git status trước commit và lịch sử commit sau khi đẩy.
 
 ## Điều kiện để đóng checklist

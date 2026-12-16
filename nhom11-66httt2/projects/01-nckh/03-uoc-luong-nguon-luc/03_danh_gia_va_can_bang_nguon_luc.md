@@ -83,7 +83,7 @@ Sau khi thành viên tự chấm kỹ năng, thay nhãn “ứng viên” bằng
 
 ## 6. Đồng bộ GitHub Project và lịch
 
-Estimate đề xuất cho Project là E PERT ở tài liệu 02 và cột Estimate E PERT ở ma trận Task 02. GitHub Project cần được cập nhật đúng giá trị E cho Issue #1–#22 sau khi người R xác nhận các M mới của #10–#12/#15.
+Ngày 2026-12-16 đã nhập và đối chiếu 22 giá trị Estimate trên GitHub Project với E PERT ở tài liệu 02 và ma trận Task 02. Đây là số đề xuất; người R cần xác nhận các M mới của #10–#12/#15. Giá trị Project cần cập nhật lại nếu nhóm điều chỉnh PERT.
 
 Start Date/Target Date chưa được đánh dấu đã cân bằng. Tại ngày lập 2026-12-16, bảng Task 02 còn mốc #1 và #3 kết thúc ngày 2026-12-13; #1 vẫn mở và #2 phụ thuộc #1. Cần rà lại trạng thái #1/#2/#3 và dời lịch các gói phụ thuộc sau khi nhận Available Hours thật. Không tự đặt ngày mới dựa trên số giờ giả định; nhóm trưởng cập nhật trường Date trên Project và ma trận sau buổi xác nhận nguồn lực.
 
