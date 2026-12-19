@@ -2,18 +2,18 @@
 
 ## 1. Tải công việc theo RACI
 
-Dữ liệu cập nhật theo [báo cáo PERT ngày 16/12/2026](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md). Mỗi người đồng phụ trách được tính một lượt R. Giờ thực hiện được chia giữa các thành viên, kể cả giờ tham dự họp #4. Việc nhận hỗ trợ chưa làm thay đổi vai trò R.
+Dữ liệu cập nhật theo [báo cáo PERT ngày 19/12/2026](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md). Mỗi người đồng phụ trách được tính một lượt R. Giờ thực hiện được chia giữa các thành viên, kể cả giờ tham dự họp #4. Việc nhận hỗ trợ chưa làm thay đổi vai trò R.
 
 | Thành viên | GitHub | Số gói R | Trước (h) | Sau đề xuất (h) | Tải nếu có 72 h/người |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Phạm Quốc Cường | @ZaneC2122 | 6 | 47,19 | 59,19 | 82,2% |
-| Nguyễn Thành Đô | @thanhdo-1301 | 8 | 87,50 | 59,00 | 81,9% |
-| Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 52,89 | 55,39 | 76,9% |
-| Tăng Thùy Trâm | @ThuyTram06 | 6 | 57,01 | 61,51 | 85,4% |
-| Lê Yến Vi | @Vi1004 | 6 | 56,49 | 65,99 | 91,7% |
-| **Tổng** | 5 người | 22 gói riêng biệt | 301,08 | 301,08 | 83,6% |
+| Phạm Quốc Cường | @ZaneC2122 | 6 | 48,24 | 60,24 | 83,7% |
+| Nguyễn Thành Đô | @thanhdo-1301 | 8 | 88,03 | 59,53 | 82,7% |
+| Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 53,42 | 55,92 | 77,7% |
+| Tăng Thùy Trâm | @ThuyTram06 | 6 | 57,54 | 62,04 | 86,2% |
+| Lê Yến Vi | @Vi1004 | 6 | 57,55 | 67,05 | 93,1% |
+| **Tổng** | 5 người | 22 gói riêng biệt | 304,78 | 304,78 | 84,7% |
 
-[Phân bổ chi tiết từng gói](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md) đề xuất điều phối hai bước, giảm chênh lệch tải từ 56,0 xuống 14,7 điểm phần trăm. Quỹ giờ tính theo 4 tuần × 24 giờ rảnh × 0,75. Cần kiểm tra quỹ giờ thực tế theo tuần, đặc biệt #9 và #16–#17, trước khi chốt lịch. Các số ban đầu được lưu trong [bản Task 02 trước khi tính lại](https://github.com/ZaneC2122/project-qldacnttt/blob/160ef1b/nhom11-66httt2/projects/01-nckh/02-github-projects/03_phan_cong_va_can_bang_tai.md).
+[Phân bổ chi tiết](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md) giữ nguyên RACI. Chênh lệch tải giảm từ 55,3 xuống 15,5 điểm phần trăm.
 
 ## 2. Mô phỏng vòng đời Issue
 

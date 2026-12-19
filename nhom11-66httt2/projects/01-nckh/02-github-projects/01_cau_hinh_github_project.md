@@ -8,13 +8,13 @@
 
 | Giai đoạn | Hạn hiện tại |
 | --- | --- |
-| [GĐ1 - Khởi tạo & Quản lý dự án](https://github.com/ZaneC2122/project-qldacnttt/milestone/1) | 2026-12-27 |
-| [GĐ2 - Phân tích nghiệp vụ & Thiết kế hệ thống](https://github.com/ZaneC2122/project-qldacnttt/milestone/2) | 2026-12-08 |
-| [GĐ3 - Dữ liệu thị trường & Lõi AI Agent](https://github.com/ZaneC2122/project-qldacnttt/milestone/3) | 2026-12-23 |
-| [GĐ4 - Phát triển Ứng dụng Web & Tích hợp](https://github.com/ZaneC2122/project-qldacnttt/milestone/4) | 2026-12-23 |
-| [GĐ5 - Kiểm thử, Đánh giá & Bàn giao](https://github.com/ZaneC2122/project-qldacnttt/milestone/5) | 2026-12-27 |
+| [GĐ1 - Khởi tạo & Quản lý dự án](https://github.com/ZaneC2122/project-qldacnttt/milestone/1) | 2027-02-21 |
+| [GĐ2 - Phân tích nghiệp vụ & Thiết kế hệ thống](https://github.com/ZaneC2122/project-qldacnttt/milestone/2) | 2026-12-22 |
+| [GĐ3 - Dữ liệu thị trường & Lõi AI Agent](https://github.com/ZaneC2122/project-qldacnttt/milestone/3) | 2027-01-30 |
+| [GĐ4 - Phát triển Ứng dụng Web & Tích hợp](https://github.com/ZaneC2122/project-qldacnttt/milestone/4) | 2027-02-11 |
+| [GĐ5 - Kiểm thử, Đánh giá & Bàn giao](https://github.com/ZaneC2122/project-qldacnttt/milestone/5) | 2027-02-21 |
 
-Hạn mỗi Milestone lấy theo ngày muộn nhất của các thẻ trong nhóm. Khởi tạo xong theo kế hoạch vào 03/12, riêng #4 theo dõi tới 27/12. Lõi AI dự kiến xong ngày 16/12, còn #13 là phần mở rộng. Ảnh Task 02 ghi nhận cấu hình lúc chụp. Xem [ma trận hiện hành](02_bang_anh_xa_wbs_issues.md) để đối chiếu ngày.
+Hạn kế hoạch lấy theo gói kết thúc muộn nhất trong mỗi nhóm. GĐ1 bao gồm #4 họp đến 21/02/2027. Ảnh ghi nhận cấu hình cũ. [GitHub Project](https://github.com/users/ZaneC2122/projects/2) cần đối chiếu 22 cặp ngày, Estimate #4 là 22,53 giờ và 5 hạn Milestone theo lịch mới. Trạng thái Issue phản ánh tiến độ riêng.
 
 ## Labels
 
