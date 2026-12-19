@@ -4,7 +4,7 @@
 
 Dự án AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên
 
-**Nhóm dự kiến cần 301,08 giờ công cho 22 gói.** Tính thêm 15% dự phòng trước khi làm tròn, kế hoạch cần **346,25 giờ**. Với giả định mỗi người có 75 giờ hiệu dụng, nhóm còn 28,75 giờ. Quỹ giờ của từng thành viên vẫn cần xác nhận.
+**Nhóm dự kiến cần 301,08 giờ công cho 22 gói.** Tính thêm 15% dự phòng trước khi làm tròn, kế hoạch cần **346,25 giờ**. Với giả định mỗi người có 72 giờ hiệu dụng trong bốn tuần, nhóm còn 13,75 giờ. Quỹ giờ của từng thành viên vẫn cần xác nhận.
 
 ## 1. Phạm vi, cách tính và ngưỡng cảnh báo
 
@@ -35,7 +35,7 @@ Cột R ghi tài khoản GitHub của người phụ trách. Đơn vị h là gi
 | `0.1.1` | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Tổng quan, SMART và phạm vi | ZaneC2122 / Vi1004 | 10,00 | 12,00 | 16,00 | **12,33** | 1,00 | 1,0000 | Thường | 2 tài liệu × 4 h + 2 h đối chiếu 22 hạng mục + 2 h rà chéo |
 | `0.1.2` | [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | WBS, RACI và thay đổi | thanhdo-1301 / Duonghttt2 / ThuyTram06 | 5,00 | 6,00 | 9,00 | **6,33** | 0,67 | 0,4444 | Thường | 22 mã × 10 phút cho WBS và RACI + 80 phút viết quy trình CR + 1 h kiểm tra |
 | `0.1.3` | [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | Kho Git và quy ước nhóm | ZaneC2122 | 4,00 | 6,00 | 10,00 | **6,33** | 1,00 | 1,0000 | Thường | 2 h tạo cấu trúc + 1,5 h viết quy ước + 5 lượt kiểm tra commit × 0,5 h |
-| `0.1.4` | [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | Họp tuần và quản lý rủi ro | ZaneC2122 / Vi1004 | 13,00 | 17,50 | 30,00 | **18,83** | 2,83 | 8,0278 | **Cao** | 10 tuần × (5 người × 0,25 h họp + 2 người × 0,25 h chuẩn bị và ghi sổ) |
+| `0.1.4` | [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | Họp tuần và quản lý rủi ro | ZaneC2122 / Vi1004 | 13,00 | 17,50 | 30,00 | **18,83** | 2,83 | 8,0278 | **Cao** | 10 buổi × (5 người × 0,25 h họp + 2 người × 0,25 h chuẩn bị và ghi sổ) |
 | `0.2.1` | [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | Khảo sát và User Stories | Vi1004 | 8,00 | 10,00 | 14,00 | **10,33** | 1,00 | 1,0000 | Thường | 2 nhóm × 1,5 h tổng hợp + 11 story × 0,5 h + 1,5 h truy vết HM–US–WBS |
 | `0.2.2` | [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | Luồng UX và wireframe | ThuyTram06 | 10,00 | 12,00 | 18,00 | **12,67** | 1,33 | 1,7778 | Thường | 4 màn hình (vai trò, hồ sơ, bảng biểu, chat) × 2 kích thước × 1 h + 2 luồng × 2 h |
 | `0.2.3` | [#7](https://github.com/ZaneC2122/project-qldacnttt/issues/7) | Kiến trúc Web, API và AI | ZaneC2122 / thanhdo-1301 | 12,00 | 16,00 | 24,00 | **16,67** | 2,00 | 4,0000 | **Cao** | 1 sơ đồ × 4 h + 3 hợp đồng API × 2 h + 2 luồng RAG/công cụ × 2 h + 2 h rà phiên và quyền |
@@ -90,7 +90,7 @@ Hai cột chênh lệch tính theo giờ công. Lấy M trừ phần tiết ki�
 
 | Công việc | Đã tính trong gói | Cách kiểm tra và tránh tính hai lần |
 | --- | --- | --- |
-| Họp và rủi ro | #4 | 10 buổi có 5 người tham dự. Cường chuẩn bị nội dung, Vi ghi biên bản và cập nhật sổ rủi ro. |
+| Họp và rủi ro | #4 | Trong 4 tuần, dự kiến 4 buổi họp tuần và 6 buổi rà soát bàn giao, chia lần lượt 2, 3, 3, 2 buổi. Mỗi buổi có 5 người tham dự. Cường chuẩn bị nội dung, Vi ghi biên bản và cập nhật sổ rủi ro. |
 | Thu thập, làm sạch, gán nhãn | #9 | Mỗi bản ghi có nhãn kỹ năng và nguồn. #13 chỉ tính lần cập nhật định kỳ. |
 | Tích hợp | #10, #14, #16, #17 | Tách chỉ mục, kết nối Agent, giao diện và dữ liệu biểu đồ. |
 | Kiểm thử, sửa lỗi và tài liệu | #19, #20, #21 | #19 thiết kế 20 ca và 20 câu hỏi, #20 chạy thử và sửa lỗi, #21 kiểm tra hướng dẫn ở môi trường demo. |
@@ -123,7 +123,7 @@ So với [bản trước khi tính lại](https://github.com/ZaneC2122/project-q
 | `5.0` | [Kiểm thử, đánh giá và bàn giao](https://github.com/ZaneC2122/project-qldacnttt/milestone/5) | 4 | 36,00 | 50,00 | 79,00 | 52,50 | 14,4722 | 3,80 | Sửa lỗi có thể kéo theo sửa báo cáo. |
 | **Tổng cơ sở** | Toàn bộ phạm vi | 22 | 210,00 | 287,50 | 446,50 | 301,08 | 80,3403 | 8,96 | 10 gói cảnh báo cao. |
 | **Dự phòng** | Contingency Reserve 15% | — | — | — | — | 45,16 | — | — | Quản lý riêng ở cấp dự án. |
-| **Tổng kế hoạch** | Cơ sở + dự phòng | 22 | — | — | — | **346,25** | — | — | So với 375,00 giờ giả định. |
+| **Tổng kế hoạch** | Cơ sở + dự phòng | 22 | — | — | — | **346,25** | — | — | So với 360,00 giờ giả định. |
 
 **Từ một gói đến một giai đoạn.** Gói #9 ở mục 2.2 đóng góp 16,83 giờ và 6,2500 giờ² vào giai đoạn 3. Cộng năm gói #9–#13 được ΣO = 45,00, ΣM = 66,00 và ΣP = 107,00 giờ. Do đó E của giai đoạn bằng (45 + 4 × 66 + 107) / 6 ≈ 69,33 giờ. Các biên độ P − O lần lượt là 15, 14, 13, 11 và 9 giờ, nên ΣV = (15² + 14² + 13² + 11² + 9²) / 36 = 22,00 giờ² và σ = √22 ≈ 4,69 giờ.
 
@@ -135,15 +135,15 @@ So với [bản trước khi tính lại](https://github.com/ZaneC2122/project-q
 
 ### 4.1. Tổng giờ công
 
-Dùng xấp xỉ chuẩn cho tổng nỗ lực. Mỗi khoảng hai phía dưới đây so với 5 người × 10 tuần × 10 giờ rảnh/tuần × 0,75 = **375,00 giờ** theo [kịch bản năng lực](01_co_cau_va_nang_luc_nguon_luc.md). Khoảng tính trên E cơ sở, chưa cộng dự phòng.
+Dùng xấp xỉ chuẩn cho tổng nỗ lực. Mỗi khoảng hai phía dưới đây so với 5 người × 4 tuần × 24 giờ rảnh/tuần × 0,75 = **360,00 giờ** theo [kịch bản năng lực](01_co_cau_va_nang_luc_nguon_luc.md). Khoảng tính trên E cơ sở, chưa cộng dự phòng.
 
-| Mức tin cậy | Công thức | Khoảng nỗ lực (h) | Quỹ 375 h trừ cận trên | Kết luận trong kịch bản |
+| Mức tin cậy | Công thức | Khoảng nỗ lực (h) | Quỹ 360 h trừ cận trên | Kết luận trong kịch bản |
 | --- | --- | --- | ---: | --- |
-| 68,26% | E ± 1σ | [292,12 … 310,05] | 64,95 h | Đủ tổng giờ |
-| 95,45% | E ± 2σ | [283,16 … 319,01] | 55,99 h | Đủ tổng giờ |
-| 99,73% | E ± 3σ | [274,19 … 327,97] | 47,03 h | Đủ tổng giờ |
+| 68,26% | E ± 1σ | [292,12 … 310,05] | 49,95 h | Đủ tổng giờ |
+| 95,45% | E ± 2σ | [283,16 … 319,01] | 40,99 h | Đủ tổng giờ |
+| 99,73% | E ± 3σ | [274,19 … 327,97] | 32,03 h | Đủ tổng giờ |
 
-Với dự phòng, mức sử dụng quỹ nhóm là 92,33%. Nếu mỗi người chỉ có 9 giờ rảnh/tuần, quỹ giảm còn 337,50 giờ và **thiếu 8,75 giờ**. Cần rà lại lịch cá nhân trước khi chốt ngày bàn giao.
+Với dự phòng, mức sử dụng quỹ nhóm là 96,18%. Ở 23 giờ rảnh/người/tuần, quỹ chỉ đạt 345 giờ, thiếu 1,25 giờ. Các khoảng trên đo độ bất định của khối lượng, chưa xét khả năng bố trí đúng người theo tuần.
 
 ### 4.2. Z-score trên chuỗi phụ thuộc dài nhất
 
@@ -151,15 +151,16 @@ Dùng cột *Depends on* trong [ma trận WBS và Issue](../02-github-projects/0
 
 **Đường găng trong mô hình** gồm #1 → #5 → #7 → #8 → #9 → #10 → #11 → #12 → #14 → #16 → #20 → #21 → #22.
 
-Tổng trên chuỗi là E_CP = 185,92 giờ công, ΣV_CP = 50,5903 giờ² và σ_CP = 7,11 giờ công. Giả sử nhóm có thể dành đều 2,50 giờ công mỗi ngày lịch cho gói đang chạy trên chuỗi. Trong 70 ngày từ 07/12/2026 đến 14/02/2027, ngân sách thời gian tương đương T = 175,00 giờ công. Quy đổi cùng đơn vị trước khi tính Z = (T − E_CP) / σ_CP.
+Tổng trên chuỗi là E_CP = 185,92 giờ công, ΣV_CP = 50,5903 giờ² và σ_CP = 7,11 giờ công. Trong 28 ngày từ 30/11 đến 27/12/2026, gọi v là tổng giờ hiệu dụng mỗi ngày mà những người đang phụ trách có thể dành riêng cho chuỗi. T = 28 × v và Z = (T − E_CP) / σ_CP. Tính từ số chưa làm tròn.
 
-| Kịch bản 70 ngày | T (giờ công) | Z | Φ(Z) ước tính cho chuỗi |
+| Kịch bản 28 ngày | T (giờ công) | Z | Φ(Z) ước tính cho chuỗi |
 | --- | ---: | ---: | ---: |
-| 2,50 h/ngày | 175,00 | -1,535 | 6,24% |
-| 2,75 h/ngày | 192,50 | 0,926 | 82,27% |
-| 3,00 h/ngày | 210,00 | 3,386 | 99,96% |
+| 6,00 h/ngày | 168,00 | -2,519 | 0,59% |
+| 6,50 h/ngày | 182,00 | -0,551 | 29,09% |
+| 7,00 h/ngày | 196,00 | 1,418 | 92,19% |
+| 7,50 h/ngày | 210,00 | 3,386 | 99,96% |
 
-**Điểm cần xử lý.** Tốc độ trung bình để đạt đúng kỳ vọng của chuỗi là 2,656 giờ công/ngày. Với 2,50 giờ/ngày, chuỗi cần khoảng 74,37 ngày dù quỹ toàn nhóm đủ. Ưu tiên kiểm chứng khả năng bố trí người cho #9–#12 và #14 trước khi chốt ngày bàn giao. Xác suất trên chỉ áp dụng cho chuỗi cố định trong giả định đã nêu. Chưa thể suy ra xác suất giao đúng hạn thực tế khi lịch cá nhân, các gói song song và ngày của #10–#12, #15 chưa chốt.
+Cần bình quân 6,64 giờ công/ngày cho chuỗi để đạt kỳ vọng. Đây là mô hình tốc độ đều cho một chuỗi cố định. Trên lịch chi tiết, riêng #14 cần 22,67 giờ trong hai ngày. Nhóm cần kiểm tra từng lần bàn giao, kể cả công việc song song. Xác suất của chuỗi chưa thể đại diện cho xác suất giao dự án đúng hạn.
 
 ## 5. Gói rủi ro cao và biện pháp kiểm soát
 
@@ -199,6 +200,27 @@ Dùng đơn giá quy đổi thực hành **50.000 đồng/giờ** cho mọi vai 
 | **Tổng nhân công dự kiến** | **346,25** | **17.312.292** |
 
 Chi phí dịch vụ thực tế cần cộng riêng sau khi chốt nhà cung cấp. Dự toán nhân công không phải cam kết thanh toán.
+
+### Tổng hợp số lượng và chi phí theo nguồn lực
+
+Đơn giá tính bằng đồng trên một đơn vị. Với thiết bị có sẵn và dịch vụ có hạn mức miễn phí, bảng chỉ tính phần chi tăng thêm nếu đáp ứng đủ các điều kiện. Các khoản quy đổi dùng số giờ chưa làm tròn.
+
+| Nguồn lực | Đơn vị | Số lượng | Đơn giá (đ) | Thành tiền (đ) | Căn cứ và điều kiện |
+| --- | --- | ---: | ---: | ---: | --- |
+| Nhân công 5 người | giờ công | 301,083333… | 50.000 | 15.054.167 | 22 gói, gồm họp và xử lý dữ liệu |
+| Dự phòng nhân công | giờ công | 45,1625 | 50.000 | 2.258.125 | 15% cơ sở, quản lý chung |
+| Máy phát triển và mạng | bộ | 5 | 0 | 0 | Dùng máy và đường truyền hiện có, kiểm thử một máy trước khi triển khai |
+| GPU huấn luyện | giờ | 0 | — | 0 | Dùng mô hình có sẵn |
+| Nguồn dữ liệu | nguồn | 2 | 0 | 0 | Chỉ dùng nguồn cho phép tái sử dụng miễn phí, 20 bản ghi đã tính công ở #9 |
+| Lưu trữ | GB | 1 | 0 | 0 | Dùng dung lượng trống của nhóm |
+| GitHub và công cụ lập trình | tài khoản | 5 | 0 | 0 | Hạn mức sẵn có, một Project chung |
+| CSDL và chỉ mục | bộ | 1 | 0 | 0 | Chạy cục bộ |
+| API mô hình | lượt | 100 | 0 | 0 | Phải đủ 150.000 token vào và 50.000 ra trong hạn mức |
+| Hosting và tên miền | tháng | 1 | 0 | 0 | Môi trường demo miễn phí và địa chỉ có sẵn |
+| Khảo sát và báo cáo | bộ | 1 | 0 | 0 | Thu trực tuyến, nộp bản điện tử |
+| **Tổng quy đổi** | | | | **17.312.292** | Chi trực tiếp dự kiến **0 đồng** nếu đủ điều kiện |
+
+**Nếu hết hạn mức**, ưu tiên 60 lượt đánh giá thật, dùng phản hồi mẫu khi phát triển giao diện và chạy demo cục bộ khi được phép. Ví dụ thử độ nhạy với đơn giá giả định 100.000 đ/triệu token vào, 300.000 đ/triệu token ra và 100.000 đ/tháng hosting. Nếu tính phí toàn bộ, chi thêm 15.000 + 15.000 + 100.000 = 130.000 đồng, tổng quy đổi là **17.442.292 đồng**. Đây là kịch bản tính thử. PM cần báo giá và duyệt trước khi chi.
 
 ## 7. Đối chiếu P01–P10
 

@@ -52,19 +52,41 @@ Mỗi người thay “Chưa tự chấm” ở cột mình bằng 1–5 và th�
 
 ## 5. Quỹ giờ khả dụng
 
-Thời lượng kế hoạch ban đầu theo Task 02 là 2026-12-07 đến 2027-02-14, xấp xỉ 10 tuần. Chưa có lịch học, lịch thi hoặc lịch bận cá nhân của thành viên nên chưa thể tính Available Hours thực tế.
+Kế hoạch điều chỉnh từ **30/11 đến 27/12/2026**, tính cả hai đầu mốc, gồm 28 ngày và 4 tuần. Đây là lịch mục tiêu thay thế thời lượng ban đầu ở Task 01. Chưa có lịch học, lịch thi hoặc lịch bận cá nhân của thành viên nên chưa thể tính Available Hours thực tế.
 
 Công thức: Available Hours = số tuần × giờ rảnh/tuần sau khi trừ lịch học/thi/bận cá nhân × Focus Factor. Mốc mô phỏng ở Task 03 dùng Focus Factor 0,75 (nằm trong khoảng 0,70–0,80), nhưng giờ rảnh/tuần dưới đây chỉ là kịch bản để kiểm tra độ nhạy, không phải dữ liệu cá nhân đã xác nhận.
 
 | Thành viên | Số tuần | Giờ rảnh/tuần đã trừ lịch học/thi — cần tự điền | Focus Factor tạm dùng | Available Hours thực tế |
 | --- | ---: | ---: | ---: | ---: |
-| Cường | 10 | Chưa xác nhận | 0,75 | Chưa tính |
-| Đô | 10 | Chưa xác nhận | 0,75 | Chưa tính |
-| Dương | 10 | Chưa xác nhận | 0,75 | Chưa tính |
-| Trâm | 10 | Chưa xác nhận | 0,75 | Chưa tính |
-| Vi | 10 | Chưa xác nhận | 0,75 | Chưa tính |
+| Cường | 4 | Chưa xác nhận | 0,75 | Chưa tính |
+| Đô | 4 | Chưa xác nhận | 0,75 | Chưa tính |
+| Dương | 4 | Chưa xác nhận | 0,75 | Chưa tính |
+| Trâm | 4 | Chưa xác nhận | 0,75 | Chưa tính |
+| Vi | 4 | Chưa xác nhận | 0,75 | Chưa tính |
 
-Kịch bản tham chiếu để đọc tài liệu 03: nếu mỗi người xác nhận có 10 giờ rảnh mỗi tuần sau lịch học/thi thì năng lực hiệu dụng là 10 × 10 × 0,75 = 75 giờ/người. Không dùng kịch bản này thay cho câu trả lời của thành viên.
+### Các mức quỹ giờ trong bốn tuần
+
+| Giờ rảnh mỗi người mỗi tuần | Hiệu dụng mỗi người (h) | Hiệu dụng cả nhóm (h) | Dư hoặc thiếu so với 346,25 h |
+| ---: | ---: | ---: | ---: |
+| 10 | 30 | 150 | −196,25 |
+| 20 | 60 | 300 | −46,25 |
+| 22 | 66 | 330 | −16,25 |
+| 23 | 69 | 345 | −1,25 |
+| **24** | **72** | **360** | **+13,75** |
+
+Mỗi giờ rảnh tăng thêm mỗi tuần ở cả năm người tạo thêm 15 giờ hiệu dụng cho toàn kỳ. Ngưỡng bình quân là 346,245833 / (5 × 4 × 0,75) ≈ 23,0831 giờ. Chọn 24 để thử phương án tròn giờ. Đây là yêu cầu về năng lực của phương án đủ 22 gói. Từng người cần đối chiếu với lịch học trước khi cam kết.
+
+### Xác nhận cá nhân trên nhánh nhóm
+
+Điền sáu điểm và minh chứng ở mục 4, giờ khả dụng tại mục 5 và một dòng dưới đây. Chỉ ghi tổng giờ sau khi trừ lịch bận. Nếu quỹ giờ thay đổi theo tuần, lấy tổng giờ rảnh bốn tuần nhân hệ số tập trung. Đối chiếu [phân bổ cuối theo Issue](03_danh_gia_va_can_bang_nguon_luc.md) và nêu rõ phần ước lượng mình đồng ý hoặc đề xuất sửa, kèm lý do.
+
+| Người | 30/11–06/12 | 07–13/12 | 14–20/12 | 21–27/12 | Issue, O/M/P hoặc giờ hỗ trợ và căn cứ |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Cường | — | — | — | — | Chờ xác nhận |
+| Đô | — | — | — | — | Chờ xác nhận |
+| Dương | — | — | — | — | Chờ xác nhận |
+| Trâm | — | — | — | — | Chờ xác nhận |
+| Vi | — | — | — | — | Chờ xác nhận |
 
 ## 6. Kiểm kê phi nhân lực cần chốt
 

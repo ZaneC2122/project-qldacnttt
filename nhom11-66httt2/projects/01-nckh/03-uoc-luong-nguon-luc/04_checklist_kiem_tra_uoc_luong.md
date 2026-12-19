@@ -21,12 +21,14 @@
 ## C. Năng lực và cân bằng
 
 - [ ] **C09.** Cần từng người xác nhận giờ rảnh đã trừ lịch học, thi và lịch bận tại mục 5 tệp 01.
-- [ ] **C10.** Mục 2–3 tệp 03 cho tải sau điều chỉnh từ 75,9% đến 84,7%, chênh 8,8 điểm phần trăm trong kịch bản 75 giờ/người. Cần xác nhận giờ thật và giải quyết quá tải tuần ở #9, #16 và lịch trùng #17.
+- [ ] **C10.** [Bảng cân bằng](03_danh_gia_va_can_bang_nguon_luc.md) mô phỏng 72 giờ/người và hai bước chia việc. Chênh lệch tải còn 14,7 điểm phần trăm, mức cao nhất 17,57 giờ/tuần. Cần xác nhận giờ thật và phần hỗ trợ.
+
 - [ ] **C11.** Cần hoàn tất điểm tự chấm và minh chứng ở mục 4 tệp 01 trước khi xác nhận khoảng trống kỹ năng và người dự phòng ở mục 4 tệp 03.
 - [ ] **C12.** Mục 6 tệp 02 và mục 5 tệp 03 đã lập dự toán và phương án thay thế. Cần nguồn và điều kiện sử dụng dữ liệu, cấu hình và kết quả chạy thử, hạn mức hoặc báo giá dịch vụ.
 
 ## D. GitHub Projects và kỷ luật Git
 
-- [ ] **C13.** Đã đối chiếu **22/22 Estimate** trên [GitHub Project của nhóm](https://github.com/users/ZaneC2122/projects/2) với mục 3.1 tệp 03. Cần bổ sung ngày của #10–#12 và #15, rà hạn #1, #3, thời lượng #4 và cập nhật lịch sau khi cân bằng theo tuần.
+- [x] **C13.** Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và đối chiếu 22/22 cặp ngày với [ma trận](../02-github-projects/02_bang_anh_xa_wbs_issues.md) trong 30/11–27/12/2026. Tổng 22 Estimate là 301,08 giờ. Hai bước điều phối giữ nguyên giờ từng gói.
+
 - [ ] **C14.** Có các commit [8ae75e7](https://github.com/ZaneC2122/project-qldacnttt/commit/8ae75e7) và [160ef1b](https://github.com/ZaneC2122/project-qldacnttt/commit/160ef1b) của Cường. Đô, Dương, Trâm và Vi cần tự xác nhận phần ước lượng của mình và có commit `[task03]` trong hồ sơ nguồn lực bằng tài khoản cá nhân.
 - [x] **C15.** Làm việc trên `nhom11-66httt2`. Các thay đổi giới hạn trong tài liệu Task 03 và phần đồng bộ Task 02, không sửa tệp gốc hoặc thêm tệp tạm vào bài nộp.
