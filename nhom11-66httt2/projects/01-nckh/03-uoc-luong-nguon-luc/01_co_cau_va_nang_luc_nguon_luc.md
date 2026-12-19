@@ -2,7 +2,7 @@
 
 - Nhóm: 11 — nhánh nhom11-66httt2
 - Đề tài: Xây dựng hệ thống AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên
-- Ngày lập bản kế hoạch: 2026-12-16
+- Ngày lập bản kế hoạch: 2026-12-19
 - Căn cứ: danhsachnhom.md, WBS và RACI Task 01, danh mục Issue/Estimate sơ bộ Task 02.
 - Trạng thái: bản kế hoạch định lượng ban đầu; các thành viên cần xác nhận phần giờ, kỹ năng và năng lực thực tế của mình trước khi xem là đường cơ sở.
 
@@ -10,11 +10,11 @@
 
 WBS cấp 3 gồm 22 gói, tương ứng Issue #1–#22. Kế hoạch này tính cả gói Should have 3.5 và 4.5 để khớp WBS/Issue hiện có; chỉ loại CR-01 #23 về ứng dụng Android/iOS native do đã được ghi nhận ngoài phạm vi. Giờ nhân lực là person-hours; Focus Factor không làm giảm E PERT mà dùng riêng khi tính năng lực khả dụng.
 
-Ở lần lập kế hoạch đầu tiên, Task 02 có giờ sơ bộ cho 18/22 gói. Bản bổ sung đã tính lại từng gói theo khối lượng và rủi ro cụ thể. Tổng cơ sở là **301,08 giờ công**, gồm cả thời gian họp của 5 thành viên. Xem [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) để đối chiếu từng Issue. Mức 346,25 giờ sau dự phòng được so với quỹ hiệu dụng giả định ở mục 5.
+Ở lần lập kế hoạch đầu tiên, Task 02 có giờ sơ bộ cho 18/22 gói. Bản bổ sung đã tính lại từng gói theo khối lượng và rủi ro cụ thể. Tổng cơ sở là **304,78 giờ công**, gồm cả thời gian họp của 5 thành viên. Xem [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) để đối chiếu từng Issue. Mức 350,50 giờ sau dự phòng được so với quỹ hiệu dụng giả định ở mục 5.
 
 ## 2. Cơ cấu phân rã nguồn lực (RBS)
 
-**Web MVP · 30/11–27/12/2026 · 22 gói WBS.** Bảng phân rã dưới đây cho biết mỗi gói cần dùng nguồn lực nào, ai kiểm tra và mức nào là đủ. Mã RBS phân loại nguồn lực. Mã # dẫn tới công việc trong [ma trận WBS và Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+**Web MVP · 30/11/2026–21/02/2027 · 22 gói WBS.** Bảng phân rã dưới đây cho biết mỗi gói cần dùng nguồn lực nào, ai kiểm tra và mức nào là đủ. Mã RBS phân loại nguồn lực. Mã # dẫn tới công việc trong [ma trận WBS và Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 | Mã | Nhóm nguồn lực | Các thành phần | Đầu mối |
 | --- | --- | --- | --- |
@@ -29,24 +29,24 @@ WBS cấp 3 gồm 22 gói, tương ứng Issue #1–#22. Kế hoạch này tính
 
 | Thành viên | Vai trò và kỹ năng trọng tâm | Issue tiêu biểu | Giờ sau cân bằng | Tuần cao nhất | Giờ cao nhất |
 | --- | --- | --- | ---: | ---: | ---: |
-| Cường | PM, kiến trúc và tích hợp API | #1, #7, #14, #21 | 59,19 | 1 | 17,42 |
-| Đô | Dev backend, RAG và kiểm thử API | #10–#12, #15 | 59,00 | 3 | 17,35 |
-| Dương | Kỹ sư dữ liệu, SQL và xác minh nguồn | #8, #9, #13, #17 | 55,39 | 2 | 17,51 |
-| Trâm | Dev frontend, UX và biểu đồ | #6, #16–#18 | 61,51 | 3 | 17,48 |
-| Vi | BA, QA, tiêu chí nghiệm thu và tài liệu | #5, #19, #20, #22 | 65,99 | 1 | 17,57 |
-| **Tổng giờ công cơ sở** | **5 người** | **22 gói** | **301,08** | | |
+| Cường | PM, kiến trúc và tích hợp API | #1, #7, #14, #21 | 60,24 | 1 | 9,04 |
+| Đô | Dev backend, RAG và kiểm thử API | #10–#12, #15 | 59,53 | 5 | 9,94 |
+| Dương | Kỹ sư dữ liệu, SQL và xác minh nguồn | #8, #9, #13, #17 | 55,92 | 6 | 11,67 |
+| Trâm | Dev frontend, UX và biểu đồ | #6, #16–#18 | 62,04 | 3 | 8,06 |
+| Vi | BA, QA, tiêu chí nghiệm thu và tài liệu | #5, #19, #20, #22 | 67,05 | 12 | 10,83 |
+| **Tổng giờ công cơ sở** | **5 người** | **22 gói** | **304,78** | | |
 
-**1.2. Quỹ giờ rảnh.** Mỗi người trừ lịch học, thi và việc riêng trước khi điền từng tuần tại mục 5. Kịch bản đề xuất cần 24 giờ rảnh/người/tuần. Xem [tải trước và sau khi chia việc](03_danh_gia_va_can_bang_nguon_luc.md#tải-từng-tuần-trước-và-sau-bước-2).
+**1.2. Quỹ giờ rảnh.** Mỗi người trừ lịch học, thi và việc riêng trước khi điền từng tuần tại mục 5. Kịch bản đề xuất cần trung bình 8 giờ rảnh/người/tuần. Xem [tải trước và sau khi chia việc](03_danh_gia_va_can_bang_nguon_luc.md#tải-từng-tuần-trước-và-sau-bước-2).
 
-**1.3. Hệ số tập trung.** Tính quỹ hiệu dụng bằng tổng giờ rảnh nhân hệ số tập trung. Bảng giữ nguyên 24 giờ rảnh/người/tuần để kiểm tra độ nhạy.
+**1.3. Hệ số tập trung.** Tính quỹ hiệu dụng bằng tổng giờ rảnh nhân hệ số tập trung. Bảng giữ nguyên trung bình 8 giờ rảnh/người/tuần để kiểm tra độ nhạy.
 
-| Hệ số | Giờ hiệu dụng/người/tuần | Giờ/người trong 4 tuần | Quỹ nhóm (giờ) | So với 346,25 giờ gồm dự phòng |
+| Hệ số | Giờ hiệu dụng/người/tuần | Giờ/người trong 12 tuần | Quỹ nhóm (giờ) | So với 350,50 giờ gồm dự phòng |
 | ---: | ---: | ---: | ---: | ---: |
-| 0,70 | 16,80 | 67,20 | 336,00 | Thiếu 10,25 |
-| **0,75** | **18,00** | **72,00** | **360,00** | **Dư 13,75** |
-| 0,80 | 19,20 | 76,80 | 384,00 | Dư 37,75 |
+| 0,70 | 5,60 | 67,20 | 336,00 | Thiếu 14,50 |
+| **0,75** | 6,00 | **72,00** | **360,00** | Dư 9,50 |
+| 0,80 | 6,40 | 76,80 | 384,00 | Dư 33,50 |
 
-Với hệ số 0,75, tuần đầu Vi chỉ còn 0,43 giờ. Nếu quỹ giờ thực tế thấp hơn nhu cầu, Cường rà phần tài liệu có thể nhận thêm trước khi xét hoãn #13 và #18. Chỉ điều chỉnh phạm vi sau khi nhóm phê duyệt.
+Mức 6 giờ hiệu dụng là trung bình. Dương cần 11,67 giờ tuần 6, tức khoảng 15,56 giờ rảnh. Xem [Lịch 84 ngày và ngân sách từng gói](05_lich_va_ngan_sach_12_tuan.md).
 
 ### 2.2. Hạ tầng và thiết bị
 
@@ -57,7 +57,7 @@ Các mức sau là nhu cầu dự kiến. Mục 6 dành cho kết quả đo và 
 | 2.1 | 5 máy cá nhân có mạng, trong đó 1 máy thử #10 dự kiến có 4 lõi CPU, 8 GB RAM và 5 GB trống | Ghi CPU, RAM, GPU, VRAM và dung lượng trống của từng máy. Dùng CPU cho chỉ mục nhỏ, gọi LLM qua API. Dự kiến 0 giờ huấn luyện GPU, không yêu cầu VRAM riêng cho phương án này | Đô giảm số bản ghi mỗi lô, thử lại trên máy đủ RAM và ghi thời gian phản hồi |
 | 2.2 | Dự kiến thử bằng CPU cục bộ. Nếu cần, dùng 1 notebook Colab trong tối đa 2 phiên × 1 giờ để thử embedding #10. Không dự trù thuê VPS hoặc dùng Kaggle | [Colab miễn phí](https://research.google.com/colaboratory/faq.html) phân bổ tài nguyên linh hoạt, không bảo đảm GPU, VRAM hay thời lượng phiên. Hai giờ là mức nhóm dự kiến dùng | Lưu kết quả sau từng lô, tải bản sao về máy. Khi mất phiên hoặc không có GPU, chạy tiếp trên CPU |
 | 2.3 | Đề xuất 1 CSDL PostgreSQL và 1 chỉ mục pgvector cho #8–#11. Dành 1 GB gồm 0,10 GB dữ liệu, 0,40 GB chỉ mục và 0,50 GB bản sao | Dương kiểm tra kích thước sau khi nạp mẫu và phục hồi thử. Dung lượng phụ thuộc ổ đĩa máy, ngưỡng rà soát nội bộ là 0,80 GB | Loại bản trùng, dựng lại chỉ mục từ dữ liệu đã kiểm tra, chuyển bản sao sang máy dự phòng |
-| 2.4 | 1 dịch vụ web demo #21 trong tháng 12. Cửa sổ 24–27/12 cần tối đa 96 giờ nếu chạy liên tục | [Render Free](https://render.com/docs/free) có 750 giờ máy/tháng dùng chung cho workspace. Dịch vụ ngủ sau 15 phút không có yêu cầu đến. Tệp ghi cục bộ có thể mất khi khởi động lại | Cường kiểm tra số giờ còn lại, thử khởi động trước demo và giữ dữ liệu gốc ngoài dịch vụ. Nếu thiếu quota, chạy demo cục bộ. Nếu phải có URL công khai, xin duyệt hosting trước khi nghiệm thu |
+| 2.4 | 1 dịch vụ web demo #21 trong tháng 02/2027. Cửa sổ 12–21/02 cần tối đa 240 giờ nếu chạy liên tục | [Render Free](https://render.com/docs/free) có 750 giờ máy/tháng dùng chung cho workspace. Dịch vụ ngủ sau 15 phút không có yêu cầu đến. Tệp ghi cục bộ có thể mất khi khởi động lại | Cường kiểm tra số giờ còn lại, thử khởi động trước demo và giữ dữ liệu gốc ngoài dịch vụ. Nếu thiếu quota, chạy demo cục bộ. Nếu phải có URL công khai, xin duyệt hosting trước khi nghiệm thu |
 
 ### 2.3. Phần mềm, API và dữ liệu
 
@@ -92,14 +92,14 @@ Dùng tệp tải về theo phiên bản, không phụ thuộc lượt gọi tr�
 
 | Mã | Khoản mục | Căn cứ | Giá trị dự kiến (VNĐ) |
 | --- | --- | --- | ---: |
-| 4.1 | Nhân công quy đổi | 301,083333… giờ × 50.000 VNĐ/giờ | 15.054.167 |
+| 4.1 | Nhân công quy đổi | 304,783333… giờ × 50.000 VNĐ/giờ | 15.239.167 |
 | 4.2a | Máy, mạng, Cloud và CSDL | Thiết bị có sẵn, 0 giờ GPU thuê, không thuê VPS, 1 GB cục bộ | 0 |
 | 4.2b | Phần mềm, API và dữ liệu | 5 bộ công cụ, 100 lượt trong hạn mức, 2 nguồn đủ điều kiện | 0 |
 | 4.2c | Hosting, tên miền, khảo sát và báo cáo | 1 môi trường demo trong 1 tháng, địa chỉ có sẵn, nộp điện tử | 0 |
-| 4.3 | Dự phòng nhân công 15% | 45,1625 giờ × 50.000 VNĐ/giờ | 2.258.125 |
-| | **Tổng quy đổi gồm dự phòng** | **346,25 giờ sau làm tròn** | **17.312.292** |
+| 4.3 | Dự phòng nhân công 15% | 45,7175 giờ × 50.000 VNĐ/giờ | 2.285.875 |
+| | **Tổng quy đổi gồm dự phòng** | **350,50 giờ sau làm tròn** | **17.525.042** |
 
-Chi trực tiếp dự kiến **0 VNĐ** nếu đủ hạn mức. Nếu phải trả toàn bộ phí API và hosting theo kịch bản thử ở báo cáo PERT, chi thêm 130.000 VNĐ, tổng quy đổi lên 17.442.292 VNĐ. Chi phí phát sinh khác cần báo giá riêng. PM ghi lý do, số tiền, số giờ và người duyệt trước khi sử dụng dự phòng. Khoản 2.258.125 VNĐ đã nằm trong tổng quy đổi, không cộng thêm 15% lần nữa.
+Chi trực tiếp dự kiến **0 VNĐ** nếu đủ hạn mức. Nếu phải trả toàn bộ phí API và hosting theo kịch bản thử ở báo cáo PERT, chi thêm 130.000 VNĐ, tổng quy đổi lên 17.655.042 VNĐ. Chi phí phát sinh khác cần báo giá riêng. PM ghi lý do, số tiền, số giờ và người duyệt trước khi sử dụng dự phòng. Khoản 2.285.875 VNĐ đã nằm trong tổng quy đổi, không cộng thêm 15% lần nữa.
 
 ## 3. Nhân lực theo RACI
 
@@ -132,41 +132,36 @@ Mỗi người thay “Chưa tự chấm” ở cột mình bằng 1–5 và th�
 
 ## 5. Quỹ giờ khả dụng
 
-Kế hoạch điều chỉnh từ **30/11 đến 27/12/2026**, tính cả hai đầu mốc, gồm 28 ngày và 4 tuần. Đây là lịch mục tiêu thay thế thời lượng ban đầu ở Task 01. Chưa có lịch học, lịch thi hoặc lịch bận cá nhân của thành viên nên chưa thể tính Available Hours thực tế.
+Sau 15% dự phòng, nhóm cần **350,50 giờ**, tương đương **17.525.042 VNĐ**. Nếu mỗi người có trung bình 8 giờ rảnh/tuần và hệ số tập trung 0,75, nhóm có 360 giờ, dư 9,50 giờ. Cần xác nhận lịch học, thi và nghỉ từng tuần.
 
-Công thức: Available Hours = số tuần × giờ rảnh/tuần sau khi trừ lịch học/thi/bận cá nhân × Focus Factor. Mốc mô phỏng ở Task 03 dùng Focus Factor 0,75 (nằm trong khoảng 0,70–0,80), nhưng giờ rảnh/tuần dưới đây chỉ là kịch bản để kiểm tra độ nhạy, không phải dữ liệu cá nhân đã xác nhận.
-
-| Thành viên | Số tuần | Giờ rảnh/tuần đã trừ lịch học/thi — cần tự điền | Focus Factor tạm dùng | Available Hours thực tế |
-| --- | ---: | ---: | ---: | ---: |
-| Cường | 4 | Chưa xác nhận | 0,75 | Chưa tính |
-| Đô | 4 | Chưa xác nhận | 0,75 | Chưa tính |
-| Dương | 4 | Chưa xác nhận | 0,75 | Chưa tính |
-| Trâm | 4 | Chưa xác nhận | 0,75 | Chưa tính |
-| Vi | 4 | Chưa xác nhận | 0,75 | Chưa tính |
-
-### Các mức quỹ giờ trong bốn tuần
-
-| Giờ rảnh mỗi người mỗi tuần | Hiệu dụng mỗi người (h) | Hiệu dụng cả nhóm (h) | Dư hoặc thiếu so với 346,25 h |
-| ---: | ---: | ---: | ---: |
-| 10 | 30 | 150 | −196,25 |
-| 20 | 60 | 300 | −46,25 |
-| 22 | 66 | 330 | −16,25 |
-| 23 | 69 | 345 | −1,25 |
-| **24** | **72** | **360** | **+13,75** |
-
-Mỗi giờ rảnh tăng thêm mỗi tuần ở cả năm người tạo thêm 15 giờ hiệu dụng cho toàn kỳ. Ngưỡng bình quân là 346,245833 / (5 × 4 × 0,75) ≈ 23,0831 giờ. Chọn 24 để thử phương án tròn giờ. Đây là yêu cầu về năng lực của phương án đủ 22 gói. Từng người cần đối chiếu với lịch học trước khi cam kết.
+Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ số 0,75, mức hòa vốn là 7,79 giờ rảnh/người/tuần. Mỗi giờ rảnh tăng thêm mỗi tuần ở cả năm người tạo thêm 45 giờ hiệu dụng toàn kỳ.
 
 ### Xác nhận cá nhân trên nhánh nhóm
 
-Điền sáu điểm và minh chứng ở mục 4, giờ khả dụng tại mục 5 và một dòng dưới đây. Chỉ ghi tổng giờ sau khi trừ lịch bận. Nếu quỹ giờ thay đổi theo tuần, lấy tổng giờ rảnh bốn tuần nhân hệ số tập trung. Đối chiếu [phân bổ cuối theo Issue](03_danh_gia_va_can_bang_nguon_luc.md) và nêu rõ phần ước lượng mình đồng ý hoặc đề xuất sửa, kèm lý do.
+Điền giờ rảnh từng tuần sau khi trừ học, thi và việc riêng. Ghi thêm Issue, O/M/P hoặc phần hỗ trợ và căn cứ ước lượng.
 
-| Người | 30/11–06/12 | 07–13/12 | 14–20/12 | 21–27/12 | Issue, O/M/P hoặc giờ hỗ trợ và căn cứ |
-| --- | ---: | ---: | ---: | ---: | --- |
-| Cường | — | — | — | — | Chờ xác nhận |
-| Đô | — | — | — | — | Chờ xác nhận |
-| Dương | — | — | — | — | Chờ xác nhận |
-| Trâm | — | — | — | — | Chờ xác nhận |
-| Vi | — | — | — | — | Chờ xác nhận |
+| Tuần | Ngày | Cường | Đô | Dương | Trâm | Vi |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 30/11–06/12 | — | — | — | — | — |
+| 2 | 07/12–13/12 | — | — | — | — | — |
+| 3 | 14/12–20/12 | — | — | — | — | — |
+| 4 | 21/12–27/12 | — | — | — | — | — |
+| 5 | 28/12–03/01 | — | — | — | — | — |
+| 6 | 04/01–10/01 | — | — | — | — | — |
+| 7 | 11/01–17/01 | — | — | — | — | — |
+| 8 | 18/01–24/01 | — | — | — | — | — |
+| 9 | 25/01–31/01 | — | — | — | — | — |
+| 10 | 01/02–07/02 | — | — | — | — | — |
+| 11 | 08/02–14/02 | — | — | — | — | — |
+| 12 | 15/02–21/02 | — | — | — | — | — |
+
+| Thành viên | Tổng giờ rảnh | Hệ số dự kiến | Giờ hiệu dụng | Issue và căn cứ |
+| --- | --- | --- | --- | --- |
+| Cường | — | 0,75 | — | Chờ xác nhận |
+| Đô | — | 0,75 | — | Chờ xác nhận |
+| Dương | — | 0,75 | — | Chờ xác nhận |
+| Trâm | — | 0,75 | — | Chờ xác nhận |
+| Vi | — | 0,75 | — | Chờ xác nhận |
 
 ## 6. Sổ kiểm tra nguồn lực thực tế
 

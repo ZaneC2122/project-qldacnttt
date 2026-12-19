@@ -1,6 +1,6 @@
 # Tự kiểm tra ước lượng nguồn lực
 
-**Nhóm 11 · Task 03 · 16/12/2026**
+**Nhóm 11 · Task 03 · 19/12/2026**
 
 Đã kiểm tra phần tính PERT theo P01–P10 ở cuối [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md). Bảng dưới theo dõi 15 tiêu chí của toàn bộ Task 03. Các mục để trống cần thêm minh chứng thực tế.
 
@@ -16,19 +16,19 @@
 - [x] **C05.** Đủ 22 bộ O, M, P thỏa 0 < O ≤ M ≤ P. Mục 1–3 báo cáo PERT tính E, σ, V từng gói, tổng hợp 5 Milestone và căn tổng phương sai.
 - [x] **C06.** Mục 5 xác định 10 gói có σ ≥ 2,00 giờ, kèm nguyên nhân và cách giảm thiểu cho từng gói.
 - [x] **C07.** Mục 2.1–2.2 giải thích khối lượng, định mức và hai tình huống làm giảm hoặc tăng giờ. Xem ví dụ tính #9.
-- [x] **C08.** Hệ số hiệu suất giả định 0,75 tại mục 2 của [bảng phân bổ nguồn lực](03_danh_gia_va_can_bang_nguon_luc.md). Mục 3 báo cáo PERT tách 15% dự phòng (45,16 giờ) khỏi E cơ sở (301,08 giờ).
+- [x] **C08.** Hệ số hiệu suất giả định 0,75 tại mục 2 của [bảng phân bổ nguồn lực](03_danh_gia_va_can_bang_nguon_luc.md). Mục 3 báo cáo PERT tách 15% dự phòng (45,72 giờ) khỏi E cơ sở (304,78 giờ).
 
 ## C. Năng lực và cân bằng
 
 - [ ] **C09.** Cần từng người xác nhận giờ rảnh đã trừ lịch học, thi và lịch bận tại mục 5 tệp 01.
-- [ ] **C10.** [Bảng cân bằng](03_danh_gia_va_can_bang_nguon_luc.md) mô phỏng 72 giờ/người và hai bước chia việc. Chênh lệch tải còn 14,7 điểm phần trăm, mức cao nhất 17,57 giờ/tuần. Cần xác nhận giờ thật và phần hỗ trợ.
+- [ ] **C10.** [Bảng cân bằng](03_danh_gia_va_can_bang_nguon_luc.md) mô phỏng 72 giờ/người và hai bước chia việc. Chênh lệch tải còn 15,5 điểm phần trăm, mức cao nhất 11,67 giờ/tuần. Cần xác nhận giờ thật và phần hỗ trợ.
 
 - [ ] **C11.** Cần hoàn tất điểm tự chấm và minh chứng ở mục 4 tệp 01 trước khi xác nhận khoảng trống kỹ năng và người dự phòng ở mục 4 tệp 03.
 - [ ] **C12.** Đã đối chiếu hạn mức công bố và điều kiện sử dụng hai nguồn tham khảo. Cần [minh chứng thực tế tại mục 6](01_co_cau_va_nang_luc_nguon_luc.md#6-sổ-kiểm-tra-nguồn-lực-thực-tế) về dữ liệu mẫu, cấu hình máy, chạy thử, hạn mức tài khoản và chi phí nếu có.
 
 ## D. GitHub Projects và kỷ luật Git
 
-- [x] **C13.** Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và đối chiếu 22/22 cặp ngày với [ma trận](../02-github-projects/02_bang_anh_xa_wbs_issues.md) trong 30/11–27/12/2026. Tổng 22 Estimate là 301,08 giờ. Hai bước điều phối giữ nguyên giờ từng gói.
+- [ ] **C13.** [GitHub Project](https://github.com/users/ZaneC2122/projects/2) cần đối chiếu 22 cặp ngày, Estimate #4 là 22,53 giờ và 5 hạn Milestone theo lịch mới. Trạng thái Issue phản ánh tiến độ riêng.
 
 - [ ] **C14.** Có các commit [8ae75e7](https://github.com/ZaneC2122/project-qldacnttt/commit/8ae75e7) và [160ef1b](https://github.com/ZaneC2122/project-qldacnttt/commit/160ef1b) của Cường. Đô, Dương, Trâm và Vi cần tự xác nhận phần ước lượng của mình và có commit `[task03]` trong hồ sơ nguồn lực bằng tài khoản cá nhân.
 - [x] **C15.** Làm việc trên `nhom11-66httt2`. Các thay đổi giới hạn trong tài liệu Task 03 và phần đồng bộ Task 02, không sửa tệp gốc hoặc thêm tệp tạm vào bài nộp.

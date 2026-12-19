@@ -1,12 +1,16 @@
 # Đánh giá và cân bằng nguồn lực
 
-**Nhóm 11 · 66HTTT2 · 16/12/2026**
+**Nhóm 11 · 66HTTT2 · 19/12/2026**
 
-**Trong bốn tuần từ 30/11 đến 27/12/2026, nhóm cần 301,08 giờ cơ sở cho 22 gói và 346,25 giờ nếu dùng hết dự phòng.** Phương án 24 giờ rảnh/người/tuần với hệ số 0,75 tạo ra 360 giờ hiệu dụng, còn 13,75 giờ. Mức này cần cả năm người xác nhận. [Xem cách tính PERT và chi phí](02_bang_uoc_luong_pert_wbs.md).
+**30/11/2026 – 21/02/2027 · 12 tuần · 84 ngày lịch.** Nhóm phân bổ 304,78 giờ cơ sở cho 22 gói. Bình quân mỗi người làm 43,5 phút/ngày, giảm từ 129 phút/ngày của lịch 28 ngày. Ngày cao nhất cần 2,31 giờ cho một người. Các mức này chưa dùng dự phòng.
+
+Sau 15% dự phòng, nhóm cần **350,50 giờ**, tương đương **17.525.042 VNĐ**. Nếu mỗi người có trung bình 8 giờ rảnh/tuần và hệ số tập trung 0,75, nhóm có 360 giờ, dư 9,50 giờ. Cần xác nhận lịch học, thi và nghỉ từng tuần.
+
+[Lịch 84 ngày và ngân sách từng gói](05_lich_va_ngan_sach_12_tuan.md)
 
 ## 1. Cơ sở phân bổ
 
-Dùng đúng Estimate của [GitHub Project của nhóm](https://github.com/users/ZaneC2122/projects/2), làm tròn đến 0,01 giờ cho từng Issue. Với gói có nhiều người, chia theo trọng số rồi phân 0,01 giờ còn dư cho phần lẻ lớn nhất. Khi bằng nhau, ưu tiên theo thứ tự cột Cường, Đô, Dương, Trâm, Vi.
+Dùng Estimate dự kiến cho [GitHub Project của nhóm](https://github.com/users/ZaneC2122/projects/2), làm tròn đến 0,01 giờ cho từng Issue. Với gói có nhiều người, chia theo trọng số rồi phân 0,01 giờ còn dư cho phần lẻ lớn nhất. Khi bằng nhau, ưu tiên theo thứ tự cột Cường, Đô, Dương, Trâm, Vi. Riêng #4 phân 22,53 giờ theo 2:1:1:1:2, điều chỉnh 0,01 giờ ở Cường để bảo toàn tổng.
 
 - Chia đều #1, #2, #7, #17 và #18 giữa các R. Chia #14 theo tỷ lệ 10 phần Cường và 12 phần Đô.
 - Với #4, mỗi tuần Cường và Vi vừa dự họp vừa chuẩn bị hoặc ghi biên bản. Tỷ lệ giờ của 5 người lần lượt là 2, 1, 1, 1, 2. Ba thành viên được tham vấn chỉ tính giờ dự họp.
@@ -15,18 +19,18 @@ Dùng đúng Estimate của [GitHub Project của nhóm](https://github.com/user
 
 ## 2. Nhu cầu so với quỹ giờ
 
-Giả định mỗi người có 4 × 24 × 0,75 = 72 giờ hiệu dụng, tức 18 giờ mỗi tuần. Tải bằng giờ giao chia cho quỹ giờ. Từ 60% đến 85% là an toàn, trên 85% đến 100% là cận biên và trên 100% là quá tải. Dự phòng nằm ngoài giờ giao.
+Giả định mỗi người có 12 × 8 × 0,75 = 72 giờ hiệu dụng, tức trung bình 6 giờ mỗi tuần. Tải bằng giờ giao chia cho quỹ giờ. Từ 60% đến 85% là an toàn, trên 85% đến 100% là cận biên và trên 100% là quá tải. Dự phòng nằm ngoài giờ giao.
 
 | Thành viên | Quỹ (h) | Trước (h) | Tải trước | Thay đổi (h) | Sau cả hai bước (h) | Tải sau | Kết quả |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Cường | 72 | 47,19 | 65,5% | 12,00 | 59,19 | 82,2% | An toàn |
-| Đô | 72 | 87,50 | 121,5% | -28,50 | 59,00 | 81,9% | An toàn |
-| Dương | 72 | 52,89 | 73,5% | 2,50 | 55,39 | 76,9% | An toàn |
-| Trâm | 72 | 57,01 | 79,2% | 4,50 | 61,51 | 85,4% | Cận biên |
-| Vi | 72 | 56,49 | 78,5% | 9,50 | 65,99 | 91,7% | Cận biên |
-| **Nhóm** | **360** | **301,08** | **83,6%** | **0,00** | **301,08** | **83,6%** | **Chờ xác nhận** |
+| Cường | 72 | 48,24 | 67,0% | 12,00 | 60,24 | 83,7% | An toàn |
+| Đô | 72 | 88,03 | 122,3% | -28,50 | 59,53 | 82,7% | An toàn |
+| Dương | 72 | 53,42 | 74,2% | 2,50 | 55,92 | 77,7% | An toàn |
+| Trâm | 72 | 57,54 | 79,9% | 4,50 | 62,04 | 86,2% | Cận biên |
+| Vi | 72 | 57,55 | 79,9% | 9,50 | 67,05 | 93,1% | Cận biên |
+| **Nhóm** | **360** | **304,78** | **84,7%** | **0,00** | **304,78** | **84,7%** | **Chờ xác nhận** |
 
-Chênh lệch tải toàn kỳ giảm từ 56,0 xuống 14,7 điểm phần trăm. Với mức cũ 10 giờ rảnh/tuần, nhóm chỉ có 150 giờ. Chia lại việc giúp giảm quá tải cục bộ. Để đủ giờ toàn kỳ, nhóm còn cần xác nhận quỹ giờ cao hơn hoặc giảm phạm vi qua quy trình kiểm soát thay đổi.
+Chênh lệch tải giảm từ 55,3 xuống 15,5 điểm phần trăm. Vi có tải cao nhất toàn kỳ. Cần xác nhận giờ rảnh trước khi giao việc.
 
 ## 3. Hai bước cân bằng theo Issue
 
@@ -42,48 +46,56 @@ Chênh lệch tải toàn kỳ giảm từ 56,0 xuống 14,7 điểm phần tră
 | #7 | 1,50 giờ hoàn thiện kiến trúc và kiểm tra API contract | Cường | Hai người đã là R trên Issue #7 |
 | #18 | 1,50 giờ phối hợp giao diện/API | Trâm | Trâm là R giao diện trong RACI |
 
-**Bước 2.** Xếp từng phần việc theo ngày của [ma trận 22 Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.md), chia đều trong khoảng ngày tính cả hai đầu. Riêng #4 phân theo 2, 3, 3, 2 buổi. Khi làm tròn tới 0,01 giờ, lấy chênh lệch giữa hai tổng lũy kế liên tiếp. Chuyển thêm các phần việc dưới đây trong cùng tuần, giữ nguyên Estimate từng gói.
+**Bước 2.** Giữ phần hỗ trợ theo Issue, phân lại theo ngày. Cột tuần dưới đây là khoảng thực hiện mới. #4 họp mỗi Chủ nhật. Với các gói còn lại, chia giờ theo trọng số tuần rồi lần lượt ưu tiên ngày ít giờ nhất của từng người trong khoảng cho phép. Xem [Lịch 84 ngày và ngân sách từng gói](05_lich_va_ngan_sach_12_tuan.md).
 
 | Tuần | Issue | Từ | Sang | Giờ | Phần việc đề xuất |
 | --- | --- | --- | --- | ---: | --- |
-| 1 | #3 | Cường | Đô | 4,00 | Thiết lập và thử quy trình Git |
-| 1 | #7 | Cường | Dương | 2,00 | Rà lược đồ và luồng dữ liệu |
-| 2 | #9 | Dương | Trâm | 5,50 | Chuẩn hóa trường hiển thị của hồ sơ nghề |
-| 2 | #9 | Dương | Vi | 5,00 | Đối chiếu nguồn và đơn vị |
-| 2 | #8 | Dương | Cường | 2,00 | Kiểm tra khóa và ràng buộc |
-| 3 | #11 | Đô | Dương | 4,00 | Kiểm tra truy vấn trên dữ liệu mẫu |
-| 3 | #12 | Đô | Vi | 4,50 | Rà trích dẫn và thử bộ câu hỏi |
-| 3 | #15 | Đô | Vi | 3,00 | Kiểm thử đầu vào và giới hạn lượt gọi |
-| 3 | #14 | Đô | Dương | 1,00 | Đối chiếu dữ liệu API |
-| 3 | #14 | Cường | Dương | 1,50 | Kiểm tra ánh xạ trường dữ liệu |
-| 3 | #17 | Trâm | Dương | 1,00 | Đối chiếu số liệu biểu đồ |
-| 4 | #20 | Vi | Cường | 4,00 | Tái hiện lỗi tích hợp |
-| 4 | #20 | Vi | Đô | 4,00 | Sửa lỗi và chạy lại kiểm thử |
-| 4 | #18 | Trâm | Dương | 1,50 | Rà dữ liệu lịch sử và so sánh |
+| 1–1 | #3 | Cường | Đô | 4,00 | Thiết lập và thử quy trình Git |
+| 2–3 | #7 | Cường | Dương | 2,00 | Rà lược đồ và luồng dữ liệu |
+| 4–4 | #9 | Dương | Trâm | 5,50 | Chuẩn hóa trường hiển thị của hồ sơ nghề |
+| 4–4 | #9 | Dương | Vi | 5,00 | Đối chiếu nguồn và đơn vị |
+| 3–4 | #8 | Dương | Cường | 2,00 | Kiểm tra khóa và ràng buộc |
+| 6–6 | #11 | Đô | Dương | 4,00 | Kiểm tra truy vấn trên dữ liệu mẫu |
+| 6–7 | #12 | Đô | Vi | 4,50 | Rà trích dẫn và thử bộ câu hỏi |
+| 8–9 | #15 | Đô | Vi | 3,00 | Kiểm thử đầu vào và giới hạn lượt gọi |
+| 7–8 | #14 | Đô | Dương | 1,00 | Đối chiếu dữ liệu API |
+| 7–8 | #14 | Cường | Dương | 1,50 | Kiểm tra ánh xạ trường dữ liệu |
+| 5–7 | #17 | Trâm | Dương | 1,00 | Đối chiếu số liệu biểu đồ |
+| 10–11 | #20 | Vi | Cường | 4,00 | Tái hiện lỗi tích hợp |
+| 10–11 | #20 | Vi | Đô | 4,00 | Sửa lỗi và chạy lại kiểm thử |
+| 10–11 | #18 | Trâm | Dương | 1,50 | Rà dữ liệu lịch sử và so sánh |
 
 ### Tải từng tuần trước và sau bước 2
 
-Đơn vị là giờ hiệu dụng. Cột cuối là 90 giờ mỗi tuần trừ tổng giờ giao. Quỹ dự phòng dùng chung cho cả kỳ.
+Giờ hiệu dụng trước → sau bước 2. Nhóm phân bổ theo trọng số tuần từng gói. Các số sau bước 2 dưới đây cộng đúng theo ngày.
 
-| Tuần | Cường | Đô | Dương | Trâm | Vi | Tổng | Còn lại |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 30/11–06/12 | 23,42 → 17,42 | 9,48 → 13,48 | 7,86 → 9,86 | 10,25 → 10,25 | 17,57 → 17,57 | 68,58 | 21,42 |
-| 07–13/12 | 6,61 → 8,61 | 15,63 → 15,63 | 30,01 → 17,51 | 11,03 → 16,53 | 8,93 → 13,93 | 72,21 | 17,79 |
-| 14–20/12 | 18,91 → 17,41 | 29,85 → 17,35 | 7,98 → 15,48 | 18,48 → 17,48 | 9,62 → 17,12 | 84,84 | 5,16 |
-| 21–27/12 | 11,75 → 15,75 | 8,54 → 12,54 | 11,04 → 12,54 | 18,75 → 17,25 | 25,37 → 17,37 | 75,45 | 14,55 |
+| Tuần | Cường | Đô | Dương | Trâm | Vi | Tổng sau | Còn trên 30 h |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 13,04 → 9,04 | 2,38 → 6,38 | 2,38 → 2,38 | 2,38 → 2,38 | 8,18 → 8,18 | 28,36 | 1,64 |
+| 2 | 5,16 → 4,22 | 3,48 → 3,48 | 0,27 → 1,21 | 5,14 → 5,14 | 9,38 → 9,38 | 23,43 | 6,57 |
+| 3 | 5,75 → 5,69 | 3,88 → 3,88 | 5,47 → 5,53 | 8,06 → 8,06 | 3,64 → 3,64 | 26,80 | 3,20 |
+| 4 | 0,53 → 1,53 | 0,27 → 0,27 | 22,31 → 10,81 | 0,27 → 5,77 | 3,64 → 8,64 | 27,02 | 2,98 |
+| 5 | 5,54 → 5,54 | 9,94 → 9,94 | 3,37 → 3,67 | 3,37 → 3,07 | 3,63 → 3,63 | 25,85 | 4,15 |
+| 6 | 0,54 → 0,54 | 14,05 → 8,42 | 7,37 → 11,67 | 3,37 → 3,07 | 3,80 → 5,43 | 29,13 | 0,87 |
+| 7 | 7,99 → 7,21 | 10,69 → 7,30 | 4,41 → 6,11 | 4,40 → 4,00 | 1,81 → 4,68 | 29,30 | 0,70 |
+| 8 | 8,88 → 8,16 | 7,27 → 5,29 | 2,37 → 3,57 | 5,48 → 5,48 | 1,28 → 2,78 | 25,28 | 4,72 |
+| 9 | 2,03 → 2,03 | 3,27 → 1,77 | 8,67 → 8,67 | 7,56 → 7,56 | 1,29 → 2,79 | 22,82 | 7,18 |
+| 10 | 0,54 → 2,54 | 4,05 → 6,05 | 0,26 → 0,97 | 5,47 → 4,76 | 7,54 → 3,54 | 17,86 | 12,14 |
+| 11 | 6,93 → 8,93 | 4,48 → 6,48 | 0,27 → 1,06 | 6,06 → 5,27 | 7,53 → 3,53 | 25,27 | 4,73 |
+| 12 | 4,81 → 4,81 | 0,27 → 0,27 | 0,27 → 0,27 | 7,48 → 7,48 | 10,83 → 10,83 | 23,66 | 6,34 |
 
-Tuần 3 chỉ còn 5,16 giờ, ít nhất trong kỳ. Tuần 1 và tuần 4, Vi gần chạm giới hạn. Nếu Vi bận, Cường nhận thêm phần rà tài liệu và Đô hỗ trợ tái hiện lỗi. Không dùng số giờ dư của tuần đã qua để bù một việc chưa thể bắt đầu. PM cần rà giờ còn lại trước mỗi lần bàn giao.
+Tuần 7 cao nhất với 29,30 giờ. Quỹ dự phòng dùng chung cho toàn kỳ. Từng người cần linh hoạt đổi giờ giữa các tuần. Nếu lịch thực tế không cho phép, PM phải chia lại việc trước khi chốt.
 
 ### 3.1. Tải sau phân bổ, tính bằng giờ công
 
-Mỗi dòng cộng ngang bằng E trên GitHub Project. Dấu gạch ngang tương ứng với 0 giờ.
+Mỗi dòng cộng ngang bằng Estimate dự kiến cho GitHub Project. Dấu gạch ngang tương ứng với 0 giờ.
 
 | WBS | Issue | Estimate (h) | Cường | Đô | Dương | Trâm | Vi | Tổng giao (h) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `0.1.1` | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | 12,33 | 6,17 | — | — | — | 6,16 | 12,33 |
 | `0.1.2` | [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | 6,33 | — | 2,11 | 2,11 | 2,11 | — | 6,33 |
 | `0.1.3` | [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | 6,33 | 2,33 | 4,00 | — | — | — | 6,33 |
-| `0.1.4` | [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | 18,83 | 5,38 | 2,69 | 2,69 | 2,69 | 5,38 | 18,83 |
+| `0.1.4` | [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | 22,53 | 6,43 | 3,22 | 3,22 | 3,22 | 6,44 | 22,53 |
 | `0.2.1` | [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | 10,33 | — | — | — | — | 10,33 | 10,33 |
 | `0.2.2` | [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | 12,67 | — | — | — | 12,67 | — | 12,67 |
 | `0.2.3` | [#7](https://github.com/ZaneC2122/project-qldacnttt/issues/7) | 16,67 | 7,84 | 6,83 | 2,00 | — | — | 16,67 |
@@ -102,22 +114,22 @@ Mỗi dòng cộng ngang bằng E trên GitHub Project. Dấu gạch ngang tươ
 | `0.5.2` | [#20](https://github.com/ZaneC2122/project-qldacnttt/issues/20) | 14,00 | 4,00 | 4,00 | — | — | 6,00 | 14,00 |
 | `0.5.3` | [#21](https://github.com/ZaneC2122/project-qldacnttt/issues/21) | 10,67 | 10,67 | — | — | — | — | 10,67 |
 | `0.5.4` | [#22](https://github.com/ZaneC2122/project-qldacnttt/issues/22) | 17,50 | — | — | — | 7,21 | 10,29 | 17,50 |
-| **Tổng** | 22 | 301,08 | 59,19 | 59,00 | 55,39 | 61,51 | 65,99 | 301,08 |
+| **Tổng** | 22 | 304,78 | 60,24 | 59,53 | 55,92 | 62,04 | 67,05 | 304,78 |
 
 ### 3.2. Tải theo Milestone sau phân bổ
 
-Tổng theo hàng dùng số đã nhập lên Project. Báo cáo PERT cộng trước khi làm tròn, nên ở một số giai đoạn có thể lệch 0,01 giờ. Các giai đoạn chồng lấn và #4 trải dài nhiều tuần. Không cộng lặp quỹ giờ của cùng một tuần cho hai giai đoạn.
+Tổng theo hàng dùng số dự kiến trên Project. Báo cáo PERT cộng trước khi làm tròn, nên ở một số giai đoạn có thể lệch 0,01 giờ. Các giai đoạn chồng lấn và #4 trải dài nhiều tuần. Không cộng lặp quỹ giờ của cùng một tuần cho hai giai đoạn.
 
 | Milestone | Cường | Đô | Dương | Trâm | Vi | Tổng giao (h) | E gốc làm tròn (h) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| GĐ1 | 13,88 | 8,80 | 4,80 | 4,80 | 11,54 | 43,82 | 43,83 |
+| GĐ1 | 14,93 | 9,33 | 5,33 | 5,33 | 12,60 | 47,52 | 47,53 |
 | GĐ2 | 9,84 | 6,83 | 10,42 | 12,67 | 10,33 | 50,09 | 50,08 |
 | GĐ3 | 5,00 | 21,00 | 24,83 | 5,50 | 13,00 | 69,33 | 69,33 |
 | GĐ4 | 15,80 | 18,37 | 15,34 | 31,33 | 4,50 | 85,34 | 85,33 |
 | GĐ5 | 14,67 | 4,00 | 0,00 | 7,21 | 26,62 | 52,50 | 52,50 |
-| **Nhóm** | 59,19 | 59,00 | 55,39 | 61,51 | 65,99 | 301,08 | 301,08 |
+| **Nhóm** | 60,24 | 59,53 | 55,92 | 62,04 | 67,05 | 304,78 | 304,78 |
 
-**Mốc bàn giao.** Dữ liệu #9 chuyển sang #10 ngày 11/12. Trâm kết thúc #17 ngày 16/12 trước khi vào #16 ngày 19/12. Hai phần mở rộng #13 và #18 chỉ chạy từ 21 đến 23/12 nếu các chức năng chính đã ổn định. Việc hỗ trợ chưa thay đổi người chịu trách nhiệm chính.
+**Mốc bàn giao.** #9 xong 27/12, #10 bắt đầu 28/12. #12 kết thúc 12/01. #13 và #18 chỉ làm khi phần chính tương ứng đã ổn định. #20 kiểm tra lại sau khi tích hợp. #21 bắt đầu 12/02, #22 kết thúc 21/02.
 
 ## 4. Skill Gap và điểm nghẽn đơn điểm
 
@@ -141,13 +153,13 @@ Sau khi thành viên tự chấm kỹ năng, ghi rõ khoảng trống kỹ năng
 
 ## 6. Đồng bộ với Project
 
-Đã tải lại [GitHub Project](https://github.com/users/ZaneC2122/projects/2/views/1) và đối chiếu đủ 22 cặp Start Date và Target Date với [ma trận WBS](../02-github-projects/02_bang_anh_xa_wbs_issues.md). Tổng Estimate là 301,08 giờ, dự phòng quản lý riêng. Các mốc chỉ biểu thị kế hoạch. Công việc đã qua hạn cần xác nhận đầu ra thực tế trước khi đóng Issue.
+[GitHub Project](https://github.com/users/ZaneC2122/projects/2) cần đối chiếu 22 cặp ngày, Estimate #4 là 22,53 giờ và 5 hạn Milestone theo lịch mới. Trạng thái Issue phản ánh tiến độ riêng.
 
 ### Nhận xét về khả năng đạt mục tiêu
 
-Mục tiêu là bàn giao Web MVP có dữ liệu nghề truy xuất được nguồn, chức năng tư vấn và bộ kiểm thử trước khi kết thúc ngày 27/12. Kế hoạch đủ về tổng giờ **nếu** nhóm xác nhận được quỹ giờ và kỹ năng hỗ trợ. Dữ liệu phải qua đối chiếu mẫu, máy thử phải chạy được chỉ mục và hạn mức API phải đủ cho đánh giá thật. Chưa có căn cứ để cam kết ngày giao thực tế.
+Mục tiêu là bàn giao Web MVP có dữ liệu nghề truy xuất được nguồn, chức năng tư vấn và bộ kiểm thử trước khi kết thúc ngày 21/02/2027. Kế hoạch đủ về tổng giờ **nếu** nhóm xác nhận được quỹ giờ và kỹ năng hỗ trợ. Dữ liệu phải qua đối chiếu mẫu, máy thử phải chạy được chỉ mục và hạn mức API phải đủ cho đánh giá thật. Chưa có căn cứ để cam kết ngày giao thực tế.
 
-Nếu chỉ có 21 giờ rảnh/người/tuần, quỹ còn 315 giờ. PM có thể trình nhóm hoãn #13 và #18, giảm 29,50 giờ cơ sở. Khi đó còn 271,58 giờ cơ sở và 312,32 giờ gồm dự phòng, dư 2,68 giờ toàn kỳ. Cần cân bằng lại từng tuần và phê duyệt trước khi đổi phạm vi. Phương án này chưa áp dụng lên Project.
+Nếu hệ số giảm còn 0,70, nhóm có 336 giờ. Đề xuất hoãn #13 và #18 giảm 29,50 giờ cơ sở, còn 316,58 giờ sau dự phòng. Cần phê duyệt trước khi đổi phạm vi.
 
 ## 7. Quyết nghị cần ghi nhận
 
