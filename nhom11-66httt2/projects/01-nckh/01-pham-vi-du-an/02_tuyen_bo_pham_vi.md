@@ -14,7 +14,7 @@
 
 ## 1. Mục Đích Và Nguyên Tắc Chốt Phạm Vi
 
-Tài liệu này xác lập đường cơ sở phạm vi (*Scope Baseline*) cho phiên bản Web MVP của đề tài NCKH, làm căn cứ kiểm soát khối lượng công việc trong 10 tuần, xác định tiêu chí nghiệm thu từng sản phẩm bàn giao và ngăn ngừa phình to phạm vi (*Scope Creep*).
+Tài liệu này xác lập đường cơ sở phạm vi (*Scope Baseline*) cho phiên bản Web MVP của đề tài NCKH, làm căn cứ kiểm soát khối lượng công việc trong 12 tuần, xác định tiêu chí nghiệm thu từng sản phẩm bàn giao và ngăn ngừa phình to phạm vi (*Scope Creep*).
 
 Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo phương pháp **MoSCoW** (`HM-01` đến `HM-22`):
 - **Must have (9 hạng mục — Bắt buộc cho MVP):** `HM-02`, `HM-05`, `HM-07`, `HM-09`, `HM-10`, `HM-11`, `HM-15`, `HM-16`, `HM-17`.
@@ -57,7 +57,7 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 
 ## 4. Các Giả Định (Assumptions)
 
-1. **Giả định về hạ tầng LLM API:** Các LLM API bên thứ ba hoạt động ổn định trong suốt 10 tuần đồ án và hạn mức gói miễn phí/sinh viên đủ phục vụ quá trình phát triển, kiểm thử *Golden Evaluation Set* và buổi bảo vệ demo.
+1. **Giả định về hạ tầng LLM API:** Các LLM API bên thứ ba hoạt động ổn định trong suốt 12 tuần đồ án và hạn mức gói miễn phí/sinh viên đủ phục vụ quá trình phát triển, kiểm thử *Golden Evaluation Set* và buổi bảo vệ demo.
 2. **Giả định về dữ liệu đầu vào:** Có thể tổng hợp và đối chiếu đủ dữ liệu công khai hợp lệ (báo cáo thị trường lao động IT/kinh tế/kỹ thuật, khung năng lực tuyển dụng phổ biến tại Việt Nam) để chuẩn hóa tối thiểu 15–20 ngành/vị trí trước tuần 5.
 3. **Giả định về phối hợp nhân sự:** Cả 5 thành viên Nhóm 11 tham gia đầy đủ các buổi họp Sprint hàng tuần, hoàn thành công việc theo đúng lịch trình và tuân thủ quy trình Git trên nhánh nhóm `nhom11-66httt2`.
 4. **Giả định về môi trường người dùng:** Học sinh THPT và sinh viên thử nghiệm sản phẩm sử dụng trình duyệt Web hiện đại (Chrome, Edge, Safari) có kết nối Internet ổn định.
@@ -66,7 +66,7 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 
 ## 5. Các Ràng Buộc (Constraints)
 
-1. **Ràng buộc về thời gian:** Toàn bộ dự án gói gọn trong **1 học kỳ (~10 tuần)** chia làm 4 Sprint (*Sprint 0: Tuần 1–2; Sprint 1: Tuần 3–5; Sprint 2: Tuần 6–8; Sprint 3: Tuần 9–10*), bắt buộc đóng băng tính năng MVP (*Feature Freeze*) vào cuối Tuần 8 để dành 2 tuần cuối kiểm thử và hoàn thiện hồ sơ bảo vệ.
+1. **Ràng buộc về thời gian:** Toàn bộ dự án gói gọn trong **1 học kỳ (12 tuần, từ 30/11/2026 đến 21/02/2027)** chia làm 4 Sprint (*Sprint 0: Tuần 1–2; Sprint 1: Tuần 3–7; Sprint 2: Tuần 8–9; Sprint 3: Tuần 10–12*), bắt buộc đóng băng tính năng MVP (*Feature Freeze*) vào cuối Tuần 9 để dành 3 tuần cuối kiểm thử và hoàn thiện hồ sơ bảo vệ.
 2. **Ràng buộc về nhân lực:** Cố định **5 thành viên** Nhóm 11 làm việc song song theo 5 mảng chuyên trách (*PM/System Lead, AI/Backend, Data Engineer, Frontend/UI-UX, BA/QA*), không bổ sung nhân sự ngoài nhóm.
 3. **Ràng buộc về ngân sách:** Chi phí dự án tối ưu ở mức sinh viên (ưu tiên thư viện/CSDL mã nguồn mở, nền tảng deploy miễn phí/student tier), bắt buộc áp dụng *Rate Limiting* và giới hạn độ dài input (`<= 2.000` ký tự) để không vượt hạn mức gọi LLM API.
 4. **Ràng buộc về công nghệ & độ tin cậy AI:**

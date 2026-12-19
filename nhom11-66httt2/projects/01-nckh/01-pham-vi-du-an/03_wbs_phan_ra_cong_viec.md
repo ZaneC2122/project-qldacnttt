@@ -78,7 +78,7 @@ flowchart TD
 | **1.1** | Xác định tổng quan, mục tiêu SMART & tuyên bố phạm vi | Chuyển hóa đề tài NCKH thành mục tiêu SMART, danh sách Stakeholders, bảng Deliverables + Acceptance Criteria và ranh giới In/Out-of-Scope theo MoSCoW (`HM-01`..`HM-22`). | `01_tong_quan_va_muc_tieu.md` và `02_tuyen_bo_pham_vi.md` đã phê duyệt nội bộ. | **M** |
 | **1.2** | Xây dựng WBS 3 cấp, ma trận RACI & quy trình Change Control | Phân rã toàn bộ dự án thành 3 cấp (`0.0` -> `1.0`..`5.0` -> `1.1`..`5.4`), lập Từ điển WBS, ánh xạ RACI 5 thành viên và ban hành quy trình kiểm soát thay đổi phạm vi (CR). | `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`, `05_kiem_soat_thay_doi_pham_vi.md`. | **M** |
 | **1.3** | Thiết lập kho Git, chuẩn nhánh nhóm & quy ước làm việc | Cấu hình kho Fork `project-qldacnttt`, chuẩn hóa nhánh `nhom11-66httt2`, hoàn thiện `danhsachnhom.md` với thông tin thật và quy ước commit `[task01]`..`[taskN]`. | Repository chuẩn cấu trúc thư mục `nhom11-66httt2/`, 100% thành viên tham gia push hợp lệ. | **M** |
-| **1.4** | Theo dõi tiến độ Sprint, quản lý rủi ro & điều phối họp tuần | Tổ chức họp Sprint hàng tuần (Tuần 1–10), cập nhật tiến độ thực hiện các mốc `M1`–`M4`, nhận diện rủi ro (API timeout, thiếu dữ liệu, trễ deadline) và lưu nhật ký thay đổi. | Biên bản họp tuần, Bảng theo dõi tiến độ Sprint và Sổ theo dõi rủi ro. | **M** |
+| **1.4** | Theo dõi tiến độ Sprint, quản lý rủi ro & điều phối họp tuần | Tổ chức họp Sprint hàng tuần (Tuần 1–12), cập nhật tiến độ thực hiện các mốc `M1`–`M4`, nhận diện rủi ro (API timeout, thiếu dữ liệu, trễ deadline) và lưu nhật ký thay đổi. | Biên bản họp tuần, Bảng theo dõi tiến độ Sprint và Sổ theo dõi rủi ro. | **M** |
 
 ### Giai đoạn `2.0`: Phân tích nghiệp vụ & Thiết kế hệ thống
 

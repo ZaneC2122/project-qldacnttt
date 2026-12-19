@@ -70,7 +70,7 @@ Mọi hoạt động phát triển và kiểm thử đều phải đối chiếu
 
 ### 3.2. Nguyên tắc kiểm soát và phòng chống phình to phạm vi (*Scope Creep*)
 1. **Khóa danh mục *Must have* làm ưu tiên số 1:** Tuyệt đối không bắt đầu làm hạng mục *Should have* (`3.5`, `4.5`) hoặc *Could have* (`HM-04`, `12`, `13`) khi các gói *Must have* trong Sprint hiện tại chưa hoàn thành và kiểm thử đạt chuẩn.
-2. **Bảo vệ ranh giới *Won't have*:** Bất kỳ đề xuất nào liên quan đến Mobile App native, cổng thanh toán, tuyển dụng việc làm, video call 1-1 hoặc tự *pre-train* LLM đều bị từ chối mặc định khỏi phạm vi đồ án để bảo toàn tiến độ 10 tuần.
-3. **Xác minh phạm vi theo mốc (*Validate Scope*):** Cuối mỗi Sprint (`M1` Tuần 2, `M2` Tuần 5, `M3` Tuần 8, `M4` Tuần 10), người giữ vai trò `A` cùng QA Lead rà soát sản phẩm bàn giao so với *Acceptance Criteria* trong Tuyên bố phạm vi trước khi chuyển sang giai đoạn tiếp theo.
+2. **Bảo vệ ranh giới *Won't have*:** Bất kỳ đề xuất nào liên quan đến Mobile App native, cổng thanh toán, tuyển dụng việc làm, video call 1-1 hoặc tự *pre-train* LLM đều bị từ chối mặc định khỏi phạm vi đồ án để bảo toàn tiến độ 12 tuần.
+3. **Xác minh phạm vi theo mốc (*Validate Scope*):** Cuối mỗi Sprint (`M1` Tuần 2, `M2` Tuần 7, `M3` Tuần 9, `M4` Tuần 12), người giữ vai trò `A` cùng QA Lead rà soát sản phẩm bàn giao so với *Acceptance Criteria* trong Tuyên bố phạm vi trước khi chuyển sang giai đoạn tiếp theo.
 4. **Kênh tiếp nhận và phê duyệt thay đổi bắt buộc:** Mọi thay đổi phát sinh (thêm/bớt tính năng, đổi công nghệ lõi, điều chỉnh tiêu chí nghiệm thu hoặc thay đổi phân công WBS) đều không được tự ý chỉnh sửa trực tiếp vào mã nguồn/tài liệu mà phải đi qua **Quy trình xử lý Yêu cầu thay đổi phạm vi (Change Request)** được quy định chi tiết tại [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md).
 ****

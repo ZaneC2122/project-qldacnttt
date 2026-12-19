@@ -13,12 +13,12 @@
 
 ## 1. Mục Đích Và Nguyên Tắc Vận Hành
 
-Tài liệu này quy định chi tiết quy trình đề xuất, đánh giá tác động, phê duyệt và lưu vết mọi yêu cầu thay đổi phạm vi (**Change Request - CR**) phát sinh trong suốt 10 tuần triển khai dự án. Mục tiêu cốt lõi là bảo vệ mốc đóng băng tính năng MVP (*Feature Freeze* cuối Tuần 8), kiểm soát chi phí gọi LLM API và giữ đồng bộ tài liệu – mã nguồn của cả 5 thành viên trên nhánh `nhom11-66httt2`.
+Tài liệu này quy định chi tiết quy trình đề xuất, đánh giá tác động, phê duyệt và lưu vết mọi yêu cầu thay đổi phạm vi (**Change Request - CR**) phát sinh trong suốt 12 tuần triển khai dự án. Mục tiêu cốt lõi là bảo vệ mốc đóng băng tính năng MVP (*Feature Freeze* cuối Tuần 9), kiểm soát chi phí gọi LLM API và giữ đồng bộ tài liệu – mã nguồn của cả 5 thành viên trên nhánh `nhom11-66httt2`.
 
 ### Nguyên tắc bắt buộc
 1. Mọi thay đổi tác động tới **Scope Baseline** (Tuyên bố phạm vi, MoSCoW, WBS, RACI hoặc tiêu chí nghiệm thu) đều phải lập phiếu **CR** trước khi chỉnh sửa mã nguồn/CSDL.
 2. Không chấp nhận thay đổi thuộc danh mục **Out-of-Scope / Won't have** (`HM-18`..`HM-22`) nếu không có chỉ đạo trực tiếp từ Giảng viên hướng dẫn.
-3. Thay đổi lớn sau mốc *Feature Freeze* (Tuần 8) mặc định bị từ chối hoặc hoãn sang phiên bản kế tiếp, trừ lỗi nghiêm trọng (*Critical/High*) hoặc yêu cầu bắt buộc phục vụ bảo vệ đồ án.
+3. Thay đổi lớn sau mốc *Feature Freeze* (Tuần 9) mặc định bị từ chối hoặc hoãn sang phiên bản kế tiếp, trừ lỗi nghiêm trọng (*Critical/High*) hoặc yêu cầu bắt buộc phục vụ bảo vệ đồ án.
 
 ---
 
@@ -70,7 +70,7 @@ Mỗi CR hợp lệ trước khi duyệt phải được đánh giá đủ 5 chi
 | Chiều tác động | Câu hỏi thẩm định bắt buộc | Ngưỡng cảnh báo (Cần cân nhắc hoãn/từ chối) |
 | :--- | :--- | :--- |
 | **1. Phạm vi (Scope)** | CR có ảnh hưởng đến 9 hạng mục *Must have* hoặc tạo thêm gói WBS mới không? | Phát sinh > 1 gói công việc mới hoặc làm giảm độ bao phủ *Must have*. |
-| **2. Tiến độ (Schedule)** | Cần thêm bao nhiêu giờ/ngày công? Có làm trễ mốc `M1`–`M4` hoặc *Feature Freeze* Tuần 8 không? | Làm trễ mốc Sprint hiện tại > 3 ngày hoặc chạm vào Tuần 9–10 (tuần kiểm thử). |
+| **2. Tiến độ (Schedule)** | Cần thêm bao nhiêu giờ/ngày công? Có làm trễ mốc `M1`–`M4` hoặc *Feature Freeze* Tuần 9 không? | Làm trễ mốc Sprint hiện tại > 3 ngày hoặc chạm vào Tuần 10–12 (tuần kiểm thử). |
 | **3. Chi phí / Quota AI** | Có làm tăng số lần gọi LLM API trên mỗi lượt chat, tăng kích thước prompt/token hoặc phát sinh phí dịch vụ mới không? | Phát sinh chi phí ngoài gói miễn phí/sinh viên hoặc vượt ngưỡng *Rate Limiting*. |
 | **4. Kỹ thuật & Dữ liệu** | Có phải sửa lược đồ CSDL chuẩn hóa (`2.4`), re-index Vector Store (`3.2`) hoặc thay đổi cấu trúc API contract (`2.3`) không? | Đòi hỏi viết lại nhiều module đã ổn định ở Sprint trước. |
 | **5. Chất lượng & Rủi ro** | Có cần viết bổ sung Test Case mới và cập nhật *Golden Evaluation Set* (`5.1`) không? Có phát sinh rủi ro bảo mật/hallucination không? | Làm tăng nguy cơ bịa số liệu hoặc bỏ sót kiểm thử trước nghiệm thu. |
