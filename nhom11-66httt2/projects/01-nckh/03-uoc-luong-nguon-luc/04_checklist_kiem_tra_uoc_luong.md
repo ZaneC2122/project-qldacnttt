@@ -9,7 +9,7 @@
 - [x] **C01.** Bao phủ 22/22 gói cấp 3 và các Issue tương ứng. Đối chiếu mục 2.1 của [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) với [ma trận WBS và Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 - [x] **C02.** Mục 2.3 truy vết sáu nhóm việc ẩn tới #4, #9, #10, #14, #16, #17 và #19–#22.
 - [x] **C03.** Đã loại yêu cầu ngoài phạm vi CR-01 [#23](https://github.com/ZaneC2122/project-qldacnttt/issues/23). Hai gói Should have vẫn trong WBS.
-- [x] **C04.** [Cơ cấu nguồn lực](01_co_cau_va_nang_luc_nguon_luc.md) phân loại 4 nhóm. Mục 6 báo cáo PERT định lượng máy, RAM, lưu trữ, dữ liệu, token, môi trường và tiền, tách khỏi giờ công. Xác minh khả thi thực tế thuộc C12.
+- [x] **C04.** [RBS mục 2](01_co_cau_va_nang_luc_nguon_luc.md#2-cơ-cấu-phân-rã-nguồn-lực-rbs) tách 4 nhóm, có đơn vị đo, đầu mối, giới hạn miễn phí và phương án thay thế. Chi tiết đơn giá ở mục 6 báo cáo PERT.
 
 ## B. Phương pháp và độ tin cậy
 
@@ -24,7 +24,7 @@
 - [ ] **C10.** [Bảng cân bằng](03_danh_gia_va_can_bang_nguon_luc.md) mô phỏng 72 giờ/người và hai bước chia việc. Chênh lệch tải còn 14,7 điểm phần trăm, mức cao nhất 17,57 giờ/tuần. Cần xác nhận giờ thật và phần hỗ trợ.
 
 - [ ] **C11.** Cần hoàn tất điểm tự chấm và minh chứng ở mục 4 tệp 01 trước khi xác nhận khoảng trống kỹ năng và người dự phòng ở mục 4 tệp 03.
-- [ ] **C12.** Mục 6 tệp 02 và mục 5 tệp 03 đã lập dự toán và phương án thay thế. Cần nguồn và điều kiện sử dụng dữ liệu, cấu hình và kết quả chạy thử, hạn mức hoặc báo giá dịch vụ.
+- [ ] **C12.** Đã đối chiếu hạn mức công bố và điều kiện sử dụng hai nguồn tham khảo. Cần [minh chứng thực tế tại mục 6](01_co_cau_va_nang_luc_nguon_luc.md#6-sổ-kiểm-tra-nguồn-lực-thực-tế) về dữ liệu mẫu, cấu hình máy, chạy thử, hạn mức tài khoản và chi phí nếu có.
 
 ## D. GitHub Projects và kỷ luật Git
 

@@ -6,6 +6,17 @@ Dự án xây dựng Web MVP dùng AI Agent phân tích xu hướng ngành ngh�
 
 **Lịch điều chỉnh từ 30/11 đến 27/12/2026.** Bốn tuần thay cho thời lượng trong hồ sơ phạm vi ban đầu. Nhóm cần 301,08 giờ cho 22 gói, tương đương 346,25 giờ khi tính thêm 15% dự phòng. Phương án 24 giờ rảnh mỗi người mỗi tuần tạo ra 360 giờ hiệu dụng. Phần dư 13,75 giờ phụ thuộc vào xác nhận của từng người.
 
+## Bốn nhóm nguồn lực
+
+| Nhóm | Nội dung tra cứu |
+| --- | --- |
+| [1. Nhân lực](01_co_cau_va_nang_luc_nguon_luc.md#21-nhân-lực) | Vai trò, kỹ năng, tải từng người và độ nhạy với hệ số tập trung 0,70–0,80 |
+| [2. Hạ tầng và thiết bị](01_co_cau_va_nang_luc_nguon_luc.md#22-hạ-tầng-và-thiết-bị) | Máy cá nhân, GPU/VRAM, Cloud, CSDL, lưu trữ và môi trường demo |
+| [3. Phần mềm, API và dữ liệu](01_co_cau_va_nang_luc_nguon_luc.md#23-phần-mềm-api-và-dữ-liệu) | Công cụ, hạn mức, tốc độ gọi, nguồn dữ liệu, giấy phép và phương án thay thế |
+| [4. Ngân sách và dự phòng](01_co_cau_va_nang_luc_nguon_luc.md#24-ngân-sách-và-dự-phòng) | Nhân công, chi trực tiếp, dự phòng 15% và tình huống vượt hạn mức |
+
+[Kiểm kê máy và minh chứng thực tế](01_co_cau_va_nang_luc_nguon_luc.md#6-sổ-kiểm-tra-nguồn-lực-thực-tế) cần được bổ sung trước khi xác nhận C12.
+
 ## Đối chiếu ba yêu cầu
 
 | Yêu cầu | Minh chứng | Kết quả chính |
