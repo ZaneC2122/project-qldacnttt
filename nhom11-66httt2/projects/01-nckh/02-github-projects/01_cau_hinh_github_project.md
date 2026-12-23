@@ -14,7 +14,7 @@
 | [GĐ4 - Phát triển Ứng dụng Web & Tích hợp](https://github.com/ZaneC2122/project-qldacnttt/milestone/4) | 2027-02-11 |
 | [GĐ5 - Kiểm thử, Đánh giá & Bàn giao](https://github.com/ZaneC2122/project-qldacnttt/milestone/5) | 2027-02-21 |
 
-Hạn kế hoạch lấy theo gói kết thúc muộn nhất trong mỗi nhóm. GĐ1 bao gồm #4 họp đến 21/02/2027. Ảnh ghi nhận cấu hình cũ. [GitHub Project](https://github.com/users/ZaneC2122/projects/2) cần đối chiếu 22 cặp ngày, Estimate #4 là 22,53 giờ và 5 hạn Milestone theo lịch mới. Trạng thái Issue phản ánh tiến độ riêng.
+Ảnh minh chứng ghi nhận cấu hình ban đầu. Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
 
 ## Labels
 

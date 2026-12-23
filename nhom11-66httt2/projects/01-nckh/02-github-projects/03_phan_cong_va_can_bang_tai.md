@@ -2,18 +2,18 @@
 
 ## 1. Tải công việc theo RACI
 
-Dữ liệu cập nhật theo [báo cáo PERT ngày 19/12/2026](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md). Mỗi người đồng phụ trách được tính một lượt R. Giờ thực hiện được chia giữa các thành viên, kể cả giờ tham dự họp #4. Việc nhận hỗ trợ chưa làm thay đổi vai trò R.
+Giờ kế hoạch kể cả hỗ trợ. Mỗi đồng phụ trách tính một lượt R. [Xem cách phân bổ](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md).
 
-| Thành viên | GitHub | Số gói R | Trước (h) | Sau đề xuất (h) | Tải nếu có 72 h/người |
+| Thành viên | GitHub | Số gói R | Trước (h) | Sau đề xuất (h) | Tải nếu có 144 h/người |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Phạm Quốc Cường | @ZaneC2122 | 6 | 48,24 | 60,24 | 83,7% |
-| Nguyễn Thành Đô | @thanhdo-1301 | 8 | 88,03 | 59,53 | 82,7% |
-| Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 53,42 | 55,92 | 77,7% |
-| Tăng Thùy Trâm | @ThuyTram06 | 6 | 57,54 | 62,04 | 86,2% |
-| Lê Yến Vi | @Vi1004 | 6 | 57,55 | 67,05 | 93,1% |
-| **Tổng** | 5 người | 22 gói riêng biệt | 304,78 | 304,78 | 84,7% |
+| Phạm Quốc Cường | @ZaneC2122 | 6 | 112 | 124 | 86,1% |
+| Nguyễn Thành Đô | @thanhdo-1301 | 8 | 167 | 127 | 88,2% |
+| Phạm Huỳnh Đăng Dương | @Duonghttt2 | 5 | 104 | 118 | 81,9% |
+| Tăng Thùy Trâm | @ThuyTram06 | 6 | 119 | 119 | 82,6% |
+| Lê Yến Vi | @Vi1004 | 6 | 98 | 112 | 77,8% |
+| Tổng | 5 người | 22 gói riêng biệt | 600 | 600 | 83,3% |
 
-[Phân bổ chi tiết](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md) giữ nguyên RACI. Chênh lệch tải giảm từ 55,3 xuống 15,5 điểm phần trăm.
+Đô giảm từ 167 xuống 127 giờ. Nhóm giữ nguyên tổng giờ từng Issue và vai trò RACI.
 
 ## 2. Mô phỏng vòng đời Issue
 
