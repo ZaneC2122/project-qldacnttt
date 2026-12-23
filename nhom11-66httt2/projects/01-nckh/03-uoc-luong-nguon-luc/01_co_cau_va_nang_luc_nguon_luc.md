@@ -2,7 +2,7 @@
 
 - Nhóm: 11 — nhánh nhom11-66httt2
 - Đề tài: Xây dựng hệ thống AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên
-- Ngày lập bản kế hoạch: 2026-12-19
+- Ngày lập bản kế hoạch: 2026-12-23
 - Căn cứ: danhsachnhom.md, WBS và RACI Task 01, danh mục Issue/Estimate sơ bộ Task 02.
 - Trạng thái: bản kế hoạch định lượng ban đầu; các thành viên cần xác nhận phần giờ, kỹ năng và năng lực thực tế của mình trước khi xem là đường cơ sở.
 
@@ -10,7 +10,7 @@
 
 WBS cấp 3 gồm 22 gói, tương ứng Issue #1–#22. Kế hoạch này tính cả gói Should have 3.5 và 4.5 để khớp WBS/Issue hiện có; chỉ loại CR-01 #23 về ứng dụng Android/iOS native do đã được ghi nhận ngoài phạm vi. Giờ nhân lực là person-hours; Focus Factor không làm giảm E PERT mà dùng riêng khi tính năng lực khả dụng.
 
-Ở lần lập kế hoạch đầu tiên, Task 02 có giờ sơ bộ cho 18/22 gói. Bản bổ sung đã tính lại từng gói theo khối lượng và rủi ro cụ thể. Tổng cơ sở là **304,78 giờ công**, gồm cả thời gian họp của 5 thành viên. Xem [báo cáo PERT](02_bang_uoc_luong_pert_wbs.md) để đối chiếu từng Issue. Mức 350,50 giờ sau dự phòng được so với quỹ hiệu dụng giả định ở mục 5.
+**30/11/2026 – 21/02/2027 · 12 tuần.** Nhóm phân bổ 600 giờ cơ sở cho 22 gói. Bình quân mỗi người làm 10 giờ/tuần, tương đương 86 phút/ngày nếu tính cả cuối tuần. Ngày cao nhất cần 2,73 giờ cho một người. Ngày và giờ trên Issue là kế hoạch, kể cả với thẻ Done. Xem [căn cứ hiệu chỉnh](02_bang_uoc_luong_pert_wbs.md).
 
 ## 2. Cơ cấu phân rã nguồn lực (RBS)
 
@@ -29,24 +29,24 @@ WBS cấp 3 gồm 22 gói, tương ứng Issue #1–#22. Kế hoạch này tính
 
 | Thành viên | Vai trò và kỹ năng trọng tâm | Issue tiêu biểu | Giờ sau cân bằng | Tuần cao nhất | Giờ cao nhất |
 | --- | --- | --- | ---: | ---: | ---: |
-| Cường | PM, kiến trúc và tích hợp API | #1, #7, #14, #21 | 60,24 | 1 | 9,04 |
-| Đô | Dev backend, RAG và kiểm thử API | #10–#12, #15 | 59,53 | 5 | 9,94 |
-| Dương | Kỹ sư dữ liệu, SQL và xác minh nguồn | #8, #9, #13, #17 | 55,92 | 6 | 11,67 |
-| Trâm | Dev frontend, UX và biểu đồ | #6, #16–#18 | 62,04 | 3 | 8,06 |
-| Vi | BA, QA, tiêu chí nghiệm thu và tài liệu | #5, #19, #20, #22 | 67,05 | 12 | 10,83 |
-| **Tổng giờ công cơ sở** | **5 người** | **22 gói** | **304,78** | | |
+| Cường | PM, kiến trúc và tích hợp API | #1, #7, #14, #21 | 124 | 1 | 13,29 |
+| Đô | Dev backend, RAG và kiểm thử API | #10–#12, #15 | 127 | 5 | 15,70 |
+| Dương | Kỹ sư dữ liệu, SQL và xác minh nguồn | #8, #9, #13, #17 | 118 | 4 | 16,70 |
+| Trâm | Dev frontend, UX và biểu đồ | #6, #16–#18 | 119 | 3 | 14,01 |
+| Vi | BA, QA, tiêu chí nghiệm thu và tài liệu | #5, #19, #20, #22 | 112 | 12 | 13,80 |
+| **Tổng giờ công cơ sở** | **5 người** | **22 gói** | **600** | | |
 
-**1.2. Quỹ giờ rảnh.** Mỗi người trừ lịch học, thi và việc riêng trước khi điền từng tuần tại mục 5. Kịch bản đề xuất cần trung bình 8 giờ rảnh/người/tuần. Xem [tải trước và sau khi chia việc](03_danh_gia_va_can_bang_nguon_luc.md#tải-từng-tuần-trước-và-sau-bước-2).
+**1.2. Quỹ giờ rảnh.** Mỗi người trừ lịch học, thi và việc riêng trước khi điền từng tuần tại mục 5. Kịch bản đề xuất cần trung bình 16 giờ rảnh/người/tuần. Xem [tải trước và sau khi chia việc](03_danh_gia_va_can_bang_nguon_luc.md#tải-từng-tuần-trước-và-sau-bước-2).
 
-**1.3. Hệ số tập trung.** Tính quỹ hiệu dụng bằng tổng giờ rảnh nhân hệ số tập trung. Bảng giữ nguyên trung bình 8 giờ rảnh/người/tuần để kiểm tra độ nhạy.
+**1.3. Hệ số tập trung.** Tính quỹ hiệu dụng bằng tổng giờ rảnh nhân hệ số tập trung. Bảng giữ nguyên trung bình 16 giờ rảnh/người/tuần để kiểm tra độ nhạy.
 
-| Hệ số | Giờ hiệu dụng/người/tuần | Giờ/người trong 12 tuần | Quỹ nhóm (giờ) | So với 350,50 giờ gồm dự phòng |
+| Hệ số | Giờ hiệu dụng/người/tuần | Giờ/người trong 12 tuần | Quỹ nhóm (giờ) | So với 690 giờ gồm dự phòng |
 | ---: | ---: | ---: | ---: | ---: |
-| 0,70 | 5,60 | 67,20 | 336,00 | Thiếu 14,50 |
-| **0,75** | 6,00 | **72,00** | **360,00** | Dư 9,50 |
-| 0,80 | 6,40 | 76,80 | 384,00 | Dư 33,50 |
+| 0,70 | 11,20 | 134,40 | 672 | Thiếu 18 |
+| 0,75 | 12,00 | 144,00 | 720 | Dư 30 |
+| 0,80 | 12,80 | 153,60 | 768 | Dư 78 |
 
-Mức 6 giờ hiệu dụng là trung bình. Dương cần 11,67 giờ tuần 6, tức khoảng 15,56 giờ rảnh. Xem [Lịch 84 ngày và ngân sách từng gói](05_lich_va_ngan_sach_12_tuan.md).
+Quỹ 12 giờ hiệu dụng mỗi tuần là trung bình. Dương cần 16,70 giờ ở tuần 4, tương đương 22,27 giờ rảnh. [Lịch chi tiết](05_lich_va_ngan_sach_12_tuan.md).
 
 ### 2.2. Hạ tầng và thiết bị
 
@@ -92,14 +92,14 @@ Dùng tệp tải về theo phiên bản, không phụ thuộc lượt gọi tr�
 
 | Mã | Khoản mục | Căn cứ | Giá trị dự kiến (VNĐ) |
 | --- | --- | --- | ---: |
-| 4.1 | Nhân công quy đổi | 304,783333… giờ × 50.000 VNĐ/giờ | 15.239.167 |
+| 4.1 | Nhân công quy đổi | 600 giờ × 50.000 VNĐ/giờ | 30.000.000 |
 | 4.2a | Máy, mạng, Cloud và CSDL | Thiết bị có sẵn, 0 giờ GPU thuê, không thuê VPS, 1 GB cục bộ | 0 |
 | 4.2b | Phần mềm, API và dữ liệu | 5 bộ công cụ, 100 lượt trong hạn mức, 2 nguồn đủ điều kiện | 0 |
 | 4.2c | Hosting, tên miền, khảo sát và báo cáo | 1 môi trường demo trong 1 tháng, địa chỉ có sẵn, nộp điện tử | 0 |
-| 4.3 | Dự phòng nhân công 15% | 45,7175 giờ × 50.000 VNĐ/giờ | 2.285.875 |
-| | **Tổng quy đổi gồm dự phòng** | **350,50 giờ sau làm tròn** | **17.525.042** |
+| 4.3 | Dự phòng nhân công 15% | 90 giờ × 50.000 VNĐ/giờ | 4.500.000 |
+| | **Tổng quy đổi gồm dự phòng** | **690 giờ sau làm tròn** | **34.500.000** |
 
-Chi trực tiếp dự kiến **0 VNĐ** nếu đủ hạn mức. Nếu phải trả toàn bộ phí API và hosting theo kịch bản thử ở báo cáo PERT, chi thêm 130.000 VNĐ, tổng quy đổi lên 17.655.042 VNĐ. Chi phí phát sinh khác cần báo giá riêng. PM ghi lý do, số tiền, số giờ và người duyệt trước khi sử dụng dự phòng. Khoản 2.285.875 VNĐ đã nằm trong tổng quy đổi, không cộng thêm 15% lần nữa.
+Chi trực tiếp dự kiến **0 VNĐ** nếu đủ hạn mức. Nếu phải trả toàn bộ phí API và hosting theo kịch bản thử ở báo cáo PERT, chi thêm 130.000 VNĐ, tổng quy đổi lên 34.630.000 VNĐ. Chi phí phát sinh khác cần báo giá riêng. PM ghi lý do, số tiền, số giờ và người duyệt trước khi sử dụng dự phòng. Khoản 4.500.000 VNĐ đã nằm trong tổng quy đổi, không cộng thêm 15% lần nữa.
 
 ## 3. Nhân lực theo RACI
 
@@ -132,9 +132,9 @@ Mỗi người thay “Chưa tự chấm” ở cột mình bằng 1–5 và th�
 
 ## 5. Quỹ giờ khả dụng
 
-Sau 15% dự phòng, nhóm cần **350,50 giờ**, tương đương **17.525.042 VNĐ**. Nếu mỗi người có trung bình 8 giờ rảnh/tuần và hệ số tập trung 0,75, nhóm có 360 giờ, dư 9,50 giờ. Cần xác nhận lịch học, thi và nghỉ từng tuần.
+**Dự toán 34.500.000 đồng** gồm 600 giờ × 50.000 đồng và 90 giờ dự phòng (15%). Giả định mỗi người rảnh trung bình 16 giờ/tuần, hệ số tập trung 0,75. Nhóm có 720 giờ hiệu dụng, dư 30 giờ sau dự phòng. Từng người cần xác nhận lịch thực tế.
 
-Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ số 0,75, mức hòa vốn là 7,79 giờ rảnh/người/tuần. Mỗi giờ rảnh tăng thêm mỗi tuần ở cả năm người tạo thêm 45 giờ hiệu dụng toàn kỳ.
+Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ số 0,75, mức hòa vốn là 15,34 giờ rảnh/người/tuần. Mỗi giờ rảnh tăng thêm mỗi tuần ở cả năm người tạo thêm 45 giờ hiệu dụng toàn kỳ.
 
 ### Xác nhận cá nhân trên nhánh nhóm
 
