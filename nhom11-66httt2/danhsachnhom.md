@@ -30,13 +30,15 @@ nhom11-66httt2/
 ├── danhsachnhom.md                                  # Thông tin thành viên, vai trò và phân công nhiệm vụ
 └── projects/                                        # Ngăn chứa toàn bộ các dự án của học phần
     └── 01-nckh/                                     # Dự án 01: Đề tài NCKH của nhóm
-        └── 01-pham-vi-du-an/                        # Hồ sơ nộp bài Nhiệm vụ 01 (Xác định phạm vi dự án)
-            ├── 01_tong_quan_va_muc_tieu.md          # Tổng quan, bài toán, mục tiêu SMART, sản phẩm cốt lõi, Stakeholders
-            ├── 02_tuyen_bo_pham_vi.md               # Tuyên bố phạm vi, Deliverables, tiêu chí nghiệm thu, In/Out-of-Scope
-            ├── 03_wbs_phan_ra_cong_viec.md          # Sơ đồ cây WBS 3 cấp và Từ điển WBS
-            ├── 04_raci_va_kiem_soat_pham_vi.md      # Ma trận RACI ánh xạ WBS và khung kiểm soát phạm vi
-            ├── 05_kiem_soat_thay_doi_pham_vi.md     # Quy trình đề xuất, đánh giá tác động và phê duyệt Change Request
-            └── tai_lieu_nckh_goc/                   # (Tùy chọn) Đề cương/bài báo NCKH đầu vào (PDF/DOCX)
+        ├── 01-pham-vi-du-an/                        # Hồ sơ nộp bài Nhiệm vụ 01 (Xác định phạm vi dự án)
+        │   ├── 01_tong_quan_va_muc_tieu.md          # Tổng quan, bài toán, mục tiêu SMART, sản phẩm cốt lõi, Stakeholders
+        │   ├── 02_tuyen_bo_pham_vi.md               # Tuyên bố phạm vi, Deliverables, tiêu chí nghiệm thu, In/Out-of-Scope
+        │   ├── 03_wbs_phan_ra_cong_viec.md          # Sơ đồ cây WBS 3 cấp và Từ điển WBS
+        │   ├── 04_raci_va_kiem_soat_pham_vi.md      # Ma trận RACI ánh xạ WBS và khung kiểm soát phạm vi
+        │   └── 05_kiem_soat_thay_doi_pham_vi.md     # Quy trình đề xuất, đánh giá tác động và phê duyệt Change Request
+        ├── 02-github-projects/                      # Hồ sơ nộp bài Nhiệm vụ 02 (GitHub Projects & theo dõi Issues)
+        ├── 03-uoc-luong-nguon-luc/                  # Hồ sơ nộp bài Nhiệm vụ 03 (RBS, PERT & cân bằng nguồn lực)
+        └── 04-lap-lich-cpm/                         # Hồ sơ nộp bài Nhiệm vụ 04 (Lập lịch biểu, sơ đồ mạng AON & CPM)
 ```
 
 ---
