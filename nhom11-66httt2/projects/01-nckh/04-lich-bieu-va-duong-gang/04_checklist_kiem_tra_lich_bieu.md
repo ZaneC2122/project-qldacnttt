@@ -48,3 +48,35 @@ Bảng 01 đủ #1–#22, tổng E=600h. Mạng sản phẩm 21 nút có đườ
 | #22 | 32 | 17/02/2027 | 21/02/2027 | Có |
 
 Nguồn trực tiếp: https://github.com/users/ZaneC2122/projects/2 ; bảng WBS–Issue, Task 03 và Task 04 trên nhánh nhóm. Không tự đổi ngày, nhãn và Estimate khi chưa duyệt baseline mới. Refs #1, #4, #5, #19, #20, #22.
+
+
+## 4. Bảng QA kiểm tra lại CPM toàn mạng 22 nút (không thay baseline)
+
+Nguồn: [bảng 01 hiện tại](../04-lap-lich-cpm/01_danh_sach_cong_viec_va_phu_thuoc.md). D tính theo ngày lịch (không phải E giờ PERT). Quy ước mốc bắt đầu 0, Finish chung nối #4, #13, #18, #22; EF=ES+D, ES=max(EF tiền nhiệm), LF=min(LS kế nhiệm), LS=LF−D, TF=LS−ES, FF=min(ES kế nhiệm)−EF. Các nút cuối dùng mốc Finish=84.
+
+| Issue | Tiền nhiệm | D | ES | EF | LS | LF | TF | FF |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| #1 | — | 3 | 0 | 3 | 0 | 3 | 0 | 0 |
+| #2 | #1 | 3 | 3 | 6 | 3 | 6 | 0 | 0 |
+| #3 | — | 5 | 0 | 5 | 1 | 6 | 1 | 1 |
+| #4 | #2, #3 | 78 | 6 | 84 | 6 | 84 | 0 | 0 |
+| #5 | #1 | 5 | 3 | 8 | 8 | 13 | 5 | 0 |
+| #6 | #5 | 10 | 8 | 18 | 35 | 45 | 27 | 7 |
+| #7 | #5 | 7 | 8 | 15 | 13 | 20 | 5 | 0 |
+| #8 | #7 | 5 | 15 | 20 | 20 | 25 | 5 | 0 |
+| #9 | #8 | 5 | 20 | 25 | 25 | 30 | 5 | 0 |
+| #10 | #9 | 7 | 25 | 32 | 30 | 37 | 5 | 0 |
+| #11 | #9, #10 | 5 | 32 | 37 | 37 | 42 | 5 | 0 |
+| #12 | #10, #11 | 4 | 37 | 41 | 42 | 46 | 5 | 0 |
+| #13 | #9, #10 | 13 | 32 | 45 | 71 | 84 | 39 | 39 |
+| #14 | #7, #11, #12 | 8 | 41 | 49 | 46 | 54 | 5 | 0 |
+| #15 | #14 | 7 | 49 | 56 | 56 | 63 | 7 | 2 |
+| #16 | #6, #14 | 9 | 49 | 58 | 54 | 63 | 5 | 0 |
+| #17 | #6, #9 | 18 | 25 | 43 | 45 | 63 | 20 | 15 |
+| #18 | #15, #16, #17 | 11 | 58 | 69 | 73 | 84 | 15 | 15 |
+| #19 | #5 | 25 | 8 | 33 | 38 | 63 | 30 | 25 |
+| #20 | #15, #16, #17, #19 | 11 | 58 | 69 | 63 | 74 | 5 | 0 |
+| #21 | #20 | 5 | 69 | 74 | 74 | 79 | 5 | 0 |
+| #22 | #20, #21 | 5 | 74 | 79 | 79 | 84 | 5 | 5 |
+
+**Kết luận:** đủ 22/22 nút kiểm tra, EF lớn nhất 84, không có TF hoặc FF âm. Toàn mạng có đường găng #1 → #2 → #4, với #4 thuộc LOE quản trị; mạng sản phẩm tách LOE có đường găng 13 nút, 79 ngày như mục 2. Float của mạng sản phẩm và toàn mạng khác nhau (ví dụ #19 TF 25 so với TF 30), không dùng lẫn. Các ngày CPM sớm/muộn là kết quả lý thuyết, không ghi đè ngày baseline đã cân bằng nguồn lực trên Project. Bảng này là minh chứng QA của Vi, không thay thế file CPM chính thức 22 dòng do PM hoàn thiện; giữ S tương ứng chờ file đúng tên, Gantt, nhãn và ảnh baseline theo TH4.
