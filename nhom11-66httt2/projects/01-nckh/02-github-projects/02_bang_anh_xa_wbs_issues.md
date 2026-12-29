@@ -34,3 +34,20 @@ Estimate là giờ kế hoạch đã hiệu chỉnh theo mục tiêu 600 giờ. 
 Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
 
 [Phân bổ và chi phí](../03-uoc-luong-nguon-luc/05_lich_va_ngan_sach_12_tuan.md)
+
+
+## QA đối chiếu GitHub Projects — Vi1004 (29/12/2026)
+
+Đối chiếu trực tiếp view Danh mục WBS chi tiết: 22/22 dòng WBS 0.1.1–0.5.4 có Issue tương ứng #1–#22, đúng Assignee, Estimate (ΣE = 600h), Start/Target Date, Status và Milestone. #23 là Change Request, không đưa vào 22 gói In-Scope.
+
+| Status | Issue | Số lượng |
+|---|---|---:|
+| Done | #1, #2, #3, #6 | 4 |
+| In Progress | #4, #11, #13, #14, #15 | 5 |
+| In Review | #5, #7, #8, #9, #10, #12, #19 | 7 |
+| Todo | #16, #17, #18, #20, #21, #22 | 6 |
+
+- #1: có Scope Statement và commit 22d90fc; đã tick tiêu chí về tuyên bố phạm vi; còn tiêu chí tổng quan SMART và phê duyệt của A cần xác nhận.
+- #4, #5, #19, #20, #22: đã cập nhật comment nhận việc/trạng thái; chưa tick AC khi chưa đủ bằng chứng đầu ra.
+- Với 16 Issue còn lại, đối chiếu dữ liệu quản lý đã khớp nhưng chưa xác nhận chất lượng từng sản phẩm; người R gửi minh chứng và người A review/tick trước khi Done. Không tự đóng issue hoặc giả lập phê duyệt.
+- Link đối chiếu: https://github.com/users/ZaneC2122/projects/2 .
