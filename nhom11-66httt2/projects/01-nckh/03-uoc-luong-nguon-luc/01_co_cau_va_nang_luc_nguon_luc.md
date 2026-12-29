@@ -119,14 +119,16 @@ Quy ước: 1 = mới làm quen, 2 = cơ bản, 3 = tự làm được việc v�
 
 | Kỹ năng | Cường | Đô | Dương | Trâm | Vi | Minh chứng cần ghi |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Repo, issue, kế hoạch đã làm |
-| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Mã hoặc bài tập liên quan |
-| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | API, kiểm thử hoặc triển khai đã làm |
-| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Schema, pipeline hoặc dữ liệu đã làm |
-| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Wireframe, giao diện hoặc biểu đồ |
-| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Test case, báo cáo hoặc khảo sát |
+| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Repo, issue, kế hoạch đã làm |
+| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Mã hoặc bài tập liên quan |
+| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | API, kiểm thử hoặc triển khai đã làm |
+| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Schema, pipeline hoặc dữ liệu đã làm |
+| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Wireframe, giao diện hoặc biểu đồ |
+| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 4 (dự kiến) | Test case, báo cáo hoặc khảo sát |
 
 ### Hướng dẫn thành viên hoàn tất
+
+**Vi (29/12/2026):** điểm dự kiến 3/3/3/3/3/4 theo thứ tự trên, được Vi đồng ý dùng mức trung bình hợp lý để lập kế hoạch. Minh chứng Git/QA: commit `22d90fc`, `a47e0f6`, `dc5f97d`, `3a773b0`, `ebd42d5` và comment Issue #1, #4, #5, #19, #20, #22. Các kỹ năng kỹ thuật 3 là giả định lập kế hoạch, chưa có bài đo riêng; cần PM xác nhận. Không xem là năng lực đã kiểm định.
 
 Mỗi người thay “Chưa tự chấm” ở cột mình bằng 1–5 và thêm minh chứng ở mục này hoặc bình luận trong Issue tương ứng. Sau khi điền, nhóm trưởng đối chiếu điểm với độ khó WBS để chốt Skill Gap và người dự phòng trong tài liệu 03.
 
@@ -138,22 +140,22 @@ Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ s
 
 ### Xác nhận cá nhân trên nhánh nhóm
 
-Điền giờ rảnh từng tuần sau khi trừ học, thi và việc riêng. Ghi thêm Issue, O/M/P hoặc phần hỗ trợ và căn cứ ước lượng.
+Vi dùng kịch bản dự kiến theo tải PERT từng tuần, tổng 192h rảnh (16h/tuần bình quân), không phải lịch rảnh đã đo. Căn cứ bảng ngày trong [05_lich_va_ngan_sach_12_tuan.md](05_lich_va_ngan_sach_12_tuan.md). Điền giờ rảnh từng tuần sau khi trừ học, thi và việc riêng. Ghi thêm Issue, O/M/P hoặc phần hỗ trợ và căn cứ ước lượng.
 
 | Tuần | Ngày | Cường | Đô | Dương | Trâm | Vi |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 30/11–06/12 | — | — | — | — | — |
-| 2 | 07/12–13/12 | — | — | — | — | — |
-| 3 | 14/12–20/12 | — | — | — | — | — |
-| 4 | 21/12–27/12 | — | — | — | — | — |
-| 5 | 28/12–03/01 | — | — | — | — | — |
-| 6 | 04/01–10/01 | — | — | — | — | — |
-| 7 | 11/01–17/01 | — | — | — | — | — |
-| 8 | 18/01–24/01 | — | — | — | — | — |
-| 9 | 25/01–31/01 | — | — | — | — | — |
-| 10 | 01/02–07/02 | — | — | — | — | — |
-| 11 | 08/02–14/02 | — | — | — | — | — |
-| 12 | 15/02–21/02 | — | — | — | — | — |
+| 1 | 30/11–06/12 | — | — | — | — | 18 (dự kiến) |
+| 2 | 07/12–13/12 | — | — | — | — | 19 (dự kiến) |
+| 3 | 14/12–20/12 | — | — | — | — | 13 (dự kiến) |
+| 4 | 21/12–27/12 | — | — | — | — | 19 (dự kiến) |
+| 5 | 28/12–03/01 | — | — | — | — | 11 (dự kiến) |
+| 6 | 04/01–10/01 | — | — | — | — | 21 (dự kiến) |
+| 7 | 11/01–17/01 | — | — | — | — | 17 (dự kiến) |
+| 8 | 18/01–24/01 | — | — | — | — | 13 (dự kiến) |
+| 9 | 25/01–31/01 | — | — | — | — | 11 (dự kiến) |
+| 10 | 01/02–07/02 | — | — | — | — | 12 (dự kiến) |
+| 11 | 08/02–14/02 | — | — | — | — | 14 (dự kiến) |
+| 12 | 15/02–21/02 | — | — | — | — | 24 (dự kiến) |
 
 | Thành viên | Tổng giờ rảnh | Hệ số dự kiến | Giờ hiệu dụng | Issue và căn cứ |
 | --- | --- | --- | --- | --- |
@@ -161,7 +163,7 @@ Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ s
 | Đô | — | 0,75 | — | Chờ xác nhận |
 | Dương | — | 0,75 | — | Chờ xác nhận |
 | Trâm | — | 0,75 | — | Chờ xác nhận |
-| Vi | — | 0,75 | — | Chờ xác nhận |
+| Vi | 192 (dự kiến) | 0,75 | 144 | 112h theo PERT và lịch 12 tuần; 77,78% utilization; chờ kiểm chứng lịch cá nhân |
 
 ## 6. Sổ kiểm tra nguồn lực thực tế
 
@@ -205,7 +207,29 @@ Năm thành viên xác nhận kỹ năng và giờ rảnh trong mục 4–5 theo
 | #20 | 27 | 31 | 41 | 32 | 2,33 | Khớp; kiểm thử chức năng, 400/429, hồi quy |
 | #22 | 25,50 | 31,50 | 40,50 | 32 | 2,50 | Khớp; báo cáo, slide và diễn tập |
 
-E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi). Giữ nguyên phân bổ sau cân bằng 112h. Với giả định 12 tuần × 16h × 0,75 = 144h, utilization = 112/144 × 100% = 77,78% (tối ưu theo TH3). Mức giờ rảnh tối thiểu trung bình để không quá tải = 112/(12 × 0,75) = 12,44h/tuần; chưa phải giờ rảnh thực tế. Tuần 12 cần 13,80h hiệu dụng (18,40h rảnh). Chờ xác nhận lịch từng tuần và tự chấm 6 kỹ năng; không tick C09–C11 trước khi đủ dữ liệu cả nhóm.
+E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi). Giữ nguyên phân bổ sau cân bằng 112h. Với giả định 12 tuần × 16h × 0,75 = 144h, utilization = 112/144 × 100% = 77,78% (tối ưu theo TH3). Mức giờ rảnh tối thiểu trung bình để không quá tải = 112/(12 × 0,75) = 12,44h/tuần; chưa phải giờ rảnh thực tế. Tuần 12 cần 13,80h hiệu dụng (18,40h rảnh). Đã điền kịch bản điểm kỹ năng và quỹ giờ dự kiến của Vi tại mục 4–5. Chưa xác nhận lịch thực tế; không tick C09–C11 trước khi đủ dữ liệu cả nhóm.
+
+
+
+**Kiểm tra tải Vi theo tuần (kịch bản dự kiến):**
+
+| Tuần | PERT phân bổ (h) | Giờ rảnh dự kiến (h) | Hiệu dụng (h, FF=0,75) | Utilization |
+|---:|---:|---:|---:|---:|
+| 1 | 10.43 | 18 | 13.50 | 77.26% |
+| 2 | 11.11 | 19 | 14.25 | 77.96% |
+| 3 | 7.66 | 13 | 9.75 | 78.56% |
+| 4 | 11.20 | 19 | 14.25 | 78.60% |
+| 5 | 6.40 | 11 | 8.25 | 77.58% |
+| 6 | 12.51 | 21 | 15.75 | 79.43% |
+| 7 | 9.78 | 17 | 12.75 | 76.71% |
+| 8 | 7.74 | 13 | 9.75 | 79.38% |
+| 9 | 6.17 | 11 | 8.25 | 74.79% |
+| 10 | 6.95 | 12 | 9.00 | 77.22% |
+| 11 | 8.25 | 14 | 10.50 | 78.57% |
+| 12 | 13.80 | 24 | 18.00 | 76.67% |
+| Tổng | 112,00 | 192 | 144,00 | 77,78% |
+
+Điều chỉnh quỹ giờ dự kiến theo tải, không thay O/M/P hoặc Estimate của nhóm. Tuần 12 cao nhất 13,80h PERT, bố trí 24h rảnh để có 18h hiệu dụng. Các tuần đều không quá tải; cần Vi đối chiếu với lịch học thật và PM chốt.
 
 ### C12 — kiểm tra kế hoạch API, chi phí, dữ liệu và khảo sát
 
@@ -216,4 +240,4 @@ E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi)
 | Mẫu dữ liệu | Đối chiếu 5 mẫu với Dương: nguồn, năm, giấy phép, dung lượng và trường bắt buộc | Chưa nhận bộ mẫu; chỉ công nhận đạt khi truy vết đủ nguồn và không có dữ liệu cá nhân trái phép. |
 | Khảo sát | Hai đối tượng THPT/SV; truy vết HM–US–WBS (#5) | Chờ phiếu phản hồi thực tế/kết quả tổng hợp; không tạo số liệu khảo sát giả. |
 
-C12 giữ trạng thái chưa đạt minh chứng; sau khi nhận log, mẫu và khảo sát, ghi link và ngày xác nhận rồi đề nghị PM cập nhật checklist. Refs #1, #4, #5, #19, #20, #22.
+Đã tìm trong nhánh nhom11-66httt2: thư mục 01-pham-vi-du-an chỉ có 5 tài liệu phạm vi/WBS/RACI/thay đổi; 03-uoc-luong-nguon-luc chỉ có tài liệu kế hoạch, PERT, cân bằng, checklist và lịch/ngân sách. Issue #8 và #9 có comment nhận việc và liên kết commit c7a5fa18 nhưng chưa thấy link bộ dữ liệu mẫu/seed chạy thật; #12 chưa có comment hoặc log token/quota/chi phí. Các tài liệu hiện có là căn cứ dự toán, chưa phải kết quả đo. C12 giữ trạng thái chưa đạt minh chứng; sau khi nhận log, mẫu và khảo sát, ghi link và ngày xác nhận rồi đề nghị PM cập nhật checklist. Refs #1, #4, #5, #19, #20, #22.
