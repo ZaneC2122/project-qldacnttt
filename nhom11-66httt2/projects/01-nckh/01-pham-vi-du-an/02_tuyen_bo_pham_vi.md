@@ -72,3 +72,21 @@ Toàn bộ yêu cầu kỹ thuật của hệ thống được phân loại theo
 4. **Ràng buộc về công nghệ & độ tin cậy AI:**
    - Khóa API và thông tin cấu hình nhạy cảm chỉ nằm ở biến môi trường máy chủ (`.env`), tuyệt đối không commit lên GitHub.
    - Hệ thống không được tự bịa số liệu thống kê; mọi khuyến nghị nghề nghiệp phải đi kèm trích dẫn nguồn và thông báo miễn trừ trách nhiệm (*AI Disclaimer*).
+
+
+## Đối chiếu phạm vi và trách nhiệm BA/QA (29/12/2026)
+
+- Baseline gồm 22 gói WBS cấp 3; không bổ sung công việc ngoài phạm vi nếu chưa có Change Request được phê duyệt.
+- Quy ước truy vết: mã tài liệu `x.y` tương ứng mã GitHub `0.x.y`; dùng bảng ánh xạ Task 02 để đối chiếu Issue, không đổi phạm vi.
+
+| WBS | Issue | Trách nhiệm của BA/QA | Minh chứng nghiệm thu cần kiểm tra |
+|---|---|---|---|
+| 1.1 | #1 | Tuyên bố phạm vi | Scope Statement, mục tiêu SMART, In/Out-of-Scope |
+| 1.4 | #4 | Thư ký/QA | Biên bản họp, cập nhật tiến độ và rủi ro |
+| 2.1 | #5 | Khảo sát và User Stories | Kết quả khảo sát, đặc tả và AC |
+| 5.1 | #19 | Bộ Test Case và Golden Evaluation Set | Bộ ca thử nghiệm và dữ liệu đánh giá |
+| 5.2 | #20 | Kiểm thử tích hợp, QA | Kết quả Pass/Fail, lỗi và bằng chứng kiểm tra lại |
+| 5.3 | #21 | Tham vấn, kiểm tra URL demo | Link demo và hướng dẫn sử dụng |
+| 5.4 | #22 | Biên tập báo cáo | Báo cáo và slide theo yêu cầu |
+
+Chỉ tick Acceptance Criteria sau khi có đủ bằng chứng; chuyển Done khi người có vai trò A phê duyệt. Đính chính commit `ab37977` (sai scope) và `55b88e6` (thiếu tag, sai email lịch sử) bằng commit mới đúng chuẩn, không sửa lịch sử Git.
