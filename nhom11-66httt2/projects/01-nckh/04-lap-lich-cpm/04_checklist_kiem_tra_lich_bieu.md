@@ -6,20 +6,20 @@ Căn cứ Bài thực hành 04 (TH4), Task 03, bảng WBS–Issue và Project li
 
 ## 1. Checklist nghiệm thu
 
-- [ ] **S01.** 100% gói WBS cấp 3 In-Scope có trong bảng quy đổi Effort → Duration và bảng CPM, không chứa Out-of-Scope. **Minh chứng:** bảng 01 đủ 22 dòng; CPM 21 dòng mạng sản phẩm và LOE #4 tách riêng. Cần hợp nhất và quy đổi thời lượng; loại CR #23.
+- [ ] **S01.** 100% gói WBS cấp 3 In-Scope có trong bảng quy đổi Effort → Duration và bảng CPM, không chứa Out-of-Scope. **Minh chứng:** bảng 01 và bảng QA kiểm tra lại tại mục 4 đủ 22/22 Issue In-Scope, loại CR #23. CPM chính thức vẫn tách 21 dòng sản phẩm và LOE #4; chờ PM hợp nhất và duyệt quy đổi Duration.
 - [ ] **S02.** Quy đổi E từ Task 03 sang Duration bằng quỹ giờ khả dụng thực tế, không chia 8h/ngày. **Minh chứng:** bảng 01 hiện dùng Target − Start + 1; cần tính D=ceil(E/(giờ khả dụng/tuần) × 7), quy đổi theo phân công R và lịch thực tế.
 - [ ] **S03.** Tính ảnh hưởng lịch thi/tuần bận. **Minh chứng:** Task 03 còn chờ xác nhận giờ rảnh từng tuần, chưa có capacity thực tế.
 - [ ] **S04.** Các quan hệ FS/SS/FF/SF, Lead/Lag có giải trình kỹ thuật; mạng DAG không vòng lặp/nút mồ côi. **Minh chứng:** bảng 01 có 22 gói, các tiền nhiệm có mã nhỏ hơn kế nhiệm; cần rà giải trình từng cạnh và lag.
-- [ ] **S05.** Duyệt xuôi ES, EF đúng 100% gói. **Minh chứng:** CPM kỹ thuật 21 dòng đúng theo bảng hiện tại; cần bảng đủ 22 gói sau cập nhật Duration.
-- [ ] **S06.** Duyệt ngược LS, LF đúng 100% gói. **Minh chứng:** 21 dòng tính theo T=79; cần đối chiếu toàn mạng T=84 sau cập nhật Duration.
-- [ ] **S07.** Total Float, Free Float đúng, FF ≤ TF ở mọi gói. **Minh chứng:** 21 dòng hiện tại thỏa điều kiện, #15 TF=FF=2; cần đủ 22 gói.
+- [ ] **S05.** Duyệt xuôi ES, EF đúng 100% gói. **Minh chứng:** Vi đã kiểm tra duyệt xuôi ES/EF cho 22/22 nút tại mục 4, EF kết thúc = 84 ngày. Kết quả QA khớp mạng hiện tại; chờ PM đưa vào bảng chính thức sau khi duyệt Duration.
+- [ ] **S06.** Duyệt ngược LS, LF đúng 100% gói. **Minh chứng:** Vi đã kiểm tra duyệt ngược LS/LF cho đủ 22/22 nút tại mục 4 với T=84 ngày; mạng sản phẩm T=79 tính riêng. Chờ PM hợp nhất bảng chính thức.
+- [ ] **S07.** Total Float, Free Float đúng, FF ≤ TF ở mọi gói. **Minh chứng:** Bảng QA mục 4 đã kiểm chứng 22/22 nút: 0 ≤ FF ≤ TF, không Float âm; #15 toàn mạng TF=7, FF=2, mạng sản phẩm TF=FF=2. Chờ PM duyệt bảng chính thức.
 - [x] **S08.** Đường găng liên tục TF=0 và tô nổi bật trên Mermaid PDM. **Minh chứng:** file 02 sơ đồ AON có mạng 22 gói và sơ đồ riêng 13 gói găng kỹ thuật, CPM T=79 ngày.
 - [ ] **S09.** Tính D_CP, σ_CP=√Σσ²_D, xác suất đúng hạn qua Z-score. **Minh chứng:** D_CP=79 ngày, E đường găng=362h, σ effort=7,11h; cần quy đổi σ từng gói sang ngày và tính Z, xác suất.
 - [ ] **S10.** Gantt Mermaid khớp 100% ngày bắt đầu, thời lượng và crit. **Minh chứng:** Gantt trong file 02; cần chuyển file 03 và kiểm lại khi Duration được duyệt.
 - [ ] **S11.** Fast Tracking và Crashing trên đường găng; phân tích rework, utilization, đường găng mới. **Minh chứng:** thiếu hai kịch bản nén cho trễ 7 ngày, chi phí/ngày, kiểm tra #15 cận găng.
 - [ ] **S12.** Schedule Baseline trong khung học phần, khớp milestone. **Minh chứng:** 30/11/2026–21/02/2027 đúng khung; 22/22 ngày Project khớp bảng hiện tại; cần bảng baseline chính thức, due date milestone và giải trình 5 ngày đệm.
-- [ ] **S13.** 100% Issue khớp Start/Target, gắn critical-path và có images/roadmap_baseline.png. **Minh chứng:** 22/22 ngày đã khớp; chưa có nhãn critical-path và ảnh baseline.
-- [ ] **S14.** 100% thành viên tự tham gia và có commit [task04] cá nhân. **Minh chứng:** Cường có 87800ba; Vi bổ sung checklist bằng commit [task04]; cần kiểm tra Đô, Dương, Trâm.
+- [ ] **S13.** 100% Issue khớp Start/Target, gắn critical-path và có images/roadmap_baseline.png. **Minh chứng:** Đã tải lại Project và đối chiếu 22/22 cặp Start/Target, Estimate 600h; chưa có label critical-path trên gói nào và chưa có ảnh images/roadmap_baseline.png. Chờ PM thực hiện.
+- [ ] **S14.** 100% thành viên tự tham gia và có commit [task04] cá nhân. **Minh chứng:** Vi có commit [task04] hợp lệ 3a773b0 và kiểm tra bổ sung 6019fda, chuyển checklist cef0a12; Cường có 87800ba. Phần Vi hoàn thành; chờ xác nhận commit của Đô, Dương, Trâm.
 - [ ] **S15.** Không commit main, không sửa tệp gốc, không đẩy tệp rác. **Minh chứng:** lần sửa của Vi đúng nhánh và thư mục nhóm, PDF ghi main sạch; PM cần rà toàn bộ diff cuối kỳ.
 
 ## 2. Rà CPM và cấu trúc
