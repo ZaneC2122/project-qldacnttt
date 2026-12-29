@@ -28,7 +28,7 @@ Tài liệu này quy định chi tiết quy trình đề xuất, đánh giá tá
 | :---: | :--- | :--- | :--- |
 | **Loại 1 (Nhỏ)** | Thay đổi chi tiết UI/UX, tối ưu câu chữ prompt hoặc cấu trúc nội bộ không đổi đầu ra/tiến độ Sprint. | Đổi bố cục card gợi ý ngành trên màn hình Chat; tinh chỉnh câu văn *AI Disclaimer* dễ đọc hơn. | **PM** (Phạm Quốc Cường) + **Thành viên phụ trách mảng liên quan** |
 | **Loại 2 (Trung bình)** | Thêm/bớt hạng mục giữa *Should have* và *Could have*, đổi thư viện biểu đồ/Vector Store, hoặc điều chỉnh schema CSDL/API. | Nâng hạng mục `HM-12` (Xuất PDF) vào Sprint 2 nếu xong sớm; hoặc hoãn `HM-08` (So sánh ngành) sang sau khi xong MVP. | **Hội đồng thay đổi nhóm (CCB Nhóm 11 - 5 thành viên)** họp và PM ký duyệt |
-| **Loại 3 (Lớn)** | Thay đổi mục tiêu đề tài, phạm vi *Must have*, đối tượng sử dụng chính hoặc dời mốc nghiệm thu cuối kỳ. | Đổi đề tài NCKH; thu hẹp nhóm đối tượng khỏi THPT/Sinh viên; thay đổi tiêu chí nghiệm thu cuối kỳ. | **Giảng viên hướng dẫn** (Đỗ Oánh Cường) phê duyệt trên cơ sở đề xuất của nhóm |
+| **Loại 3 (Lớn)** | Thay đổi mục tiêu đề tài, phạm vi *Must have*, đối tượng sử dụng chính hoặc dời mốc nghiệm thu cuối kỳ. | Đổi đề tài NCKH; thu hẹp nhóm đối tượng khỏi THPT/Sinh viên; thay đổi tiêu chí nghiệm thu cuối kỳ. | **Giảng viên hướng dẫn** (Đỗ Oanh Cường) phê duyệt trên cơ sở đề xuất của nhóm |
 
 ---
 
@@ -110,4 +110,16 @@ Mỗi CR hợp lệ trước khi duyệt phải được đánh giá đủ 5 chi
 
 | Mã CR | Ngày | Người đề xuất | Nội dung tóm tắt | Cấp độ | Tác động chính | Trạng thái | Người duyệt |
 | :---: | :---: | :--- | :--- | :---: | :--- | :---: | :--- |
-| **CR-000** | 2026-12-05 | Phạm Quốc Cường | Thiết lập và đóng gói đường cơ sở phạm vi `v1.0` cho Dự án 01 (`01-nckh`) theo quy chuẩn cấu trúc `nhom11-66httt2/projects/01-nckh/01-pham-vi-du-an/`. | Khởi tạo | Chốt 9 mục *Must have*, 21 gói WBS cấp 3, Ma trận RACI 5 thành viên và Quy trình CR. | **Approved (Baseline v1.0)** | Nhóm 11 *(Chốt nội bộ)* |
+| **CR-000** | 2026-12-05 | Phạm Quốc Cường | Thiết lập và đóng gói đường cơ sở phạm vi `v1.0` cho Dự án 01 (`01-nckh`) theo quy chuẩn cấu trúc `nhom11-66httt2/projects/01-nckh/01-pham-vi-du-an/`. | Khởi tạo | Chốt 9 mục *Must have*, 22 gói WBS cấp 3, Ma trận RACI 5 thành viên và Quy trình CR. | **Approved (Baseline v1.0)** | Nhóm 11 *(Chốt nội bộ)* |
+
+---
+
+## 7. Đối Chiếu WBS, RACI, Change Control Và Đính Chính Commit Task 01 (29/12/2026)
+
+- **Thành viên xác nhận:** Tăng Thùy Trâm (`@ThuyTram06` — Frontend & UI/UX Developer).
+- **Xác nhận đường cơ sở phạm vi:** Đường cơ sở gồm **22 gói WBS cấp 3** (20 gói *Must have* và 2 gói *Should have* là `3.5`/`0.3.5` và `4.5`/`0.4.5`). Mã tài liệu Task 01 (`1.1`–`5.4`) tương ứng trực tiếp với mã trên GitHub (`0.1.1`–`0.5.4`).
+- **Xác nhận trách nhiệm RACI & Change Control của Trâm:** Trâm giữ vai trò `R` ở 6 gói (`1.2` → `#2`, `2.2` → `#6`, `4.3` → `#16`, `4.4` → `#17`, `4.5` → `#18`, `5.4` → `#22`); quy trình kiểm soát thay đổi gồm đủ 6 bước (đề xuất → sàng lọc → đánh giá tác động 5 chiều → phê duyệt theo cấp → cập nhật baseline & Change Log → triển khai & đóng CR), đồng bộ với nhãn `type:change-request` trên GitHub.
+- **Đính chính lịch sử commit Task 01 (không rewrite lịch sử Git):**
+  - `7bd00dc` (08/12/2026): thiếu tag `[task01]`, đặt nhầm đường dẫn tệp và dùng sai email cấu hình ban đầu.
+  - `ce521c5` (12/12/2026): sai scope `nhom11-httt2` (thiếu `66`) và có dấu ngoặc kép thừa quanh subject.
+  - `2af740f` (12/12/2026): sai scope `nhom11-httt2` (thiếu `66`).
