@@ -28,7 +28,7 @@ Bảng 01 đủ #1–#22, tổng E=600h. Mạng sản phẩm 21 nút có đườ
 
 | Hạng mục | Hiện trạng | Yêu cầu TH4 |
 |---|---|---|
-| Thư mục | 04-lap-lich-cpm/ | 04-lich-bieu-va-duong-gang/ (PM chuyển các tệp cũ; checklist nằm tại thư mục đích) |
+| Thư mục | 04-lap-lich-cpm/ | 04-lich-bieu-va-duong-gang/ (tên chuẩn TH4; chờ PM đổi tên thư mục hiện có, checklist được đặt cùng các tệp 01–03 theo yêu cầu của Vi) |
 | File 01 | 01_danh_sach_cong_viec_va_phu_thuoc.md | 01_quan_he_phu_thuoc_va_thoi_luong.md |
 | File 02 | 02_so_do_mang_cong_viec.md + 03_tinh_toan_cpm_va_duong_gang.md | 02_mang_cong_viec_va_duong_gang_cpm.md, bảng CPM 22 dòng |
 | File 03 | Gantt trong file 02 | 03_bieu_do_gantt_va_toi_uu_tien_do.md, Z-score, nén, baseline |
@@ -52,7 +52,7 @@ Nguồn trực tiếp: https://github.com/users/ZaneC2122/projects/2 ; bảng WB
 
 ## 4. Bảng QA kiểm tra lại CPM toàn mạng 22 nút (không thay baseline)
 
-Nguồn: [bảng 01 hiện tại](../04-lap-lich-cpm/01_danh_sach_cong_viec_va_phu_thuoc.md). D tính theo ngày lịch (không phải E giờ PERT). Quy ước mốc bắt đầu 0, Finish chung nối #4, #13, #18, #22; EF=ES+D, ES=max(EF tiền nhiệm), LF=min(LS kế nhiệm), LS=LF−D, TF=LS−ES, FF=min(ES kế nhiệm)−EF. Các nút cuối dùng mốc Finish=84.
+Nguồn: [bảng 01 hiện tại](01_danh_sach_cong_viec_va_phu_thuoc.md). D tính theo ngày lịch (không phải E giờ PERT). Quy ước mốc bắt đầu 0, Finish chung nối #4, #13, #18, #22; EF=ES+D, ES=max(EF tiền nhiệm), LF=min(LS kế nhiệm), LS=LF−D, TF=LS−ES, FF=min(ES kế nhiệm)−EF. Các nút cuối dùng mốc Finish=84.
 
 | Issue | Tiền nhiệm | D | ES | EF | LS | LF | TF | FF |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
