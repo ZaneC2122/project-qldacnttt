@@ -53,31 +53,33 @@ Estimate là giờ kế hoạch đã hiệu chỉnh theo mục tiêu 600 giờ. 
 - Link đối chiếu: https://github.com/users/ZaneC2122/projects/2 .
 
 
-### Kiểm tra trực tiếp checklist nghiệm thu từng Issue (29/12/2026)
+### Kiểm tra trực tiếp checklist nghiệm thu từng Issue (cập nhật 29/12/2026)
 
-| Issue | Status trên Project | AC đã tick / tổng | Comment | Liên kết truy vết trong phần trao đổi | Kết luận QA |
-|---|---|---:|---:|---:|---|
-| [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Done | 1/2 | 2 | 10 | Có Scope; còn 1 AC và phê duyệt A |
-| [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | Done | 0/3 | 2 | 9 | Done nhưng AC chưa tick; cần A xác nhận |
-| [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | Done | 0/2 | 0 | 0 | Done nhưng AC chưa tick; cần A xác nhận |
-| [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | In Progress | 0/2 | 3 | 12 | Đang thực hiện; chưa đủ AC |
-| [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | In Review | 0/2 | 1 | 4 | Chờ minh chứng và A review |
-| [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | Done | 0/2 | 0 | 0 | Done nhưng AC chưa tick; cần A xác nhận |
-| [#7](https://github.com/ZaneC2122/project-qldacnttt/issues/7) | In Review | 0/2 | 0 | 0 | Chờ minh chứng và A review |
-| [#8](https://github.com/ZaneC2122/project-qldacnttt/issues/8) | In Review | 0/3 | 1 | 1 | Chờ minh chứng và A review |
-| [#9](https://github.com/ZaneC2122/project-qldacnttt/issues/9) | In Review | 0/3 | 1 | 1 | Chờ minh chứng và A review |
-| [#10](https://github.com/ZaneC2122/project-qldacnttt/issues/10) | In Review | 0/2 | 0 | 0 | Chờ minh chứng và A review |
-| [#11](https://github.com/ZaneC2122/project-qldacnttt/issues/11) | In Progress | 0/2 | 0 | 0 | Đang thực hiện; chưa đủ AC |
-| [#12](https://github.com/ZaneC2122/project-qldacnttt/issues/12) | In Review | 0/2 | 0 | 0 | Chờ minh chứng và A review |
-| [#13](https://github.com/ZaneC2122/project-qldacnttt/issues/13) | In Progress | 0/3 | 1 | 2 | Đang thực hiện; chưa đủ AC |
-| [#14](https://github.com/ZaneC2122/project-qldacnttt/issues/14) | In Progress | 0/2 | 0 | 0 | Đang thực hiện; chưa đủ AC |
-| [#15](https://github.com/ZaneC2122/project-qldacnttt/issues/15) | In Progress | 0/2 | 0 | 0 | Đang thực hiện; chưa đủ AC |
-| [#16](https://github.com/ZaneC2122/project-qldacnttt/issues/16) | Todo | 0/2 | 0 | 0 | Chưa nghiệm thu theo kế hoạch |
-| [#17](https://github.com/ZaneC2122/project-qldacnttt/issues/17) | Todo | 0/3 | 1 | 2 | Chưa nghiệm thu theo kế hoạch |
-| [#18](https://github.com/ZaneC2122/project-qldacnttt/issues/18) | Todo | 0/2 | 0 | 0 | Chưa nghiệm thu theo kế hoạch |
-| [#19](https://github.com/ZaneC2122/project-qldacnttt/issues/19) | In Review | 0/2 | 1 | 4 | Chờ minh chứng và A review |
-| [#20](https://github.com/ZaneC2122/project-qldacnttt/issues/20) | Todo | 0/2 | 1 | 5 | Chưa nghiệm thu theo kế hoạch |
-| [#21](https://github.com/ZaneC2122/project-qldacnttt/issues/21) | Todo | 0/2 | 0 | 2 | Chưa nghiệm thu theo kế hoạch |
-| [#22](https://github.com/ZaneC2122/project-qldacnttt/issues/22) | Todo | 0/2 | 1 | 4 | Chưa nghiệm thu theo kế hoạch |
+Đối chiếu Project live và checklist/trao đổi trực tiếp của #1–#22. Cột minh chứng nêu đầu ra đã thấy hoặc còn cần kiểm tra, không đồng nhất comment nhận việc với phê duyệt nghiệm thu.
 
-Tổng: 22/22 Issue đã rà trực tiếp, 1/49 AC được tick; 48/49 chưa tick. Số liên kết truy vết (blob/commit) chỉ phản ánh liên kết xuất hiện trong phần trao đổi, không đồng nghĩa minh chứng đạt AC. Đặc biệt #1, #2, #3, #6 đang Done nhưng chưa hoàn tất checklist. Vi đã comment trên 6 Issue được phân công (#1, #4, #5, #19, #20, #22); không tự phê duyệt thay người A. R bổ sung minh chứng gắn từng AC; A review, xác nhận checklist và cập nhật trạng thái theo quy trình TH2. #22 chỉ rà metadata/checklist theo TH2, không triển khai đồ án cuối kỳ.
+| Issue | Status Project | AC đã tick / tổng | Comment | Trao đổi mới nhất | Minh chứng và việc cần kiểm tra |
+|---|---|---:|---:|---|---|
+| [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Done | 1/2 | 2 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/1#issuecomment-8187495149) | Có [Scope](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md) và [SMART](../01-pham-vi-du-an/01_tong_quan_va_muc_tieu.md); AC Scope đã tick, chờ A nghiệm thu SMART. |
+| [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | Done | 1/3 | 3 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/2#issuecomment-8189538278) | Có [WBS](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), [RACI](../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md), [CR](../01-pham-vi-du-an/05_kiem_soat_thay_doi_pham_vi.md); AC RACI/CR đã tick, còn 2 AC cần A review. |
+| [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | Done | 0/2 | 0 | Chưa có | Đã thấy nhánh và thư mục nhóm cùng danh sách thành viên; cần A kiểm tra commit hợp lệ 5 người. |
+| [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | In Progress | 0/2 | 4 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/4#issuecomment-8188525279) | Có kế hoạch 12 tuần, phản hồi nguồn lực #4; chưa thấy biên bản họp và sổ rủi ro đầy đủ. |
+| [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | In Review | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/5#issuecomment-8187514847) | Có yêu cầu MoSCoW/DEL-02 trong Scope; chưa thấy bộ User Stories, Given–When–Then, truy vết HM–US–WBS và khảo sát thực tế hoàn chỉnh. |
+| [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | Done | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/6#issuecomment-8189565211) | Có comment nhận việc của Trâm; chưa thấy wireframe 4 màn hình và 2 vai trò, desktop/mobile. |
+| [#7](https://github.com/ZaneC2122/project-qldacnttt/issues/7) | In Review | 0/2 | 0 | Chưa có | Chưa thấy sơ đồ kiến trúc Web/API/RAG/LLM, API contract. |
+| [#8](https://github.com/ZaneC2122/project-qldacnttt/issues/8) | In Review | 0/3 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/8#issuecomment-7647453266) | Dương đã nhận việc; thiếu ERD, PK/FK, truy nguồn số liệu và phiên chat. |
+| [#9](https://github.com/ZaneC2122/project-qldacnttt/issues/9) | In Review | 0/3 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/9#issuecomment-7647454199) | Dương đã nhận việc; thiếu bộ 15–20 mẫu nguồn và seed script chạy thật. |
+| [#10](https://github.com/ZaneC2122/project-qldacnttt/issues/10) | In Review | 0/2 | 0 | Chưa có | Thiếu module chỉ mục và truy vấn top-k kèm metadata. |
+| [#11](https://github.com/ZaneC2122/project-qldacnttt/issues/11) | In Progress | 0/2 | 0 | Chưa có | Thiếu tool trả gợi ý 3–5 nhóm ngành, Skill Gap 3 phần và log gọi tool. |
+| [#12](https://github.com/ZaneC2122/project-qldacnttt/issues/12) | In Review | 0/2 | 0 | Chưa có | Thiếu system prompt hai vai trò, trích dẫn và disclaimer. |
+| [#13](https://github.com/ZaneC2122/project-qldacnttt/issues/13) | In Progress | 0/3 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/13#issuecomment-7647455229) | Dương đã nhận việc; thiếu pipeline, cấu hình và log định kỳ. |
+| [#14](https://github.com/ZaneC2122/project-qldacnttt/issues/14) | In Progress | 0/2 | 0 | Chưa có | Thiếu API hồ sơ/phiên và minh chứng kết quả trích dẫn tới UI. |
+| [#15](https://github.com/ZaneC2122/project-qldacnttt/issues/15) | In Progress | 0/2 | 0 | Chưa có | Thiếu log HTTP 400/429 và kiểm chứng khóa giữ trên máy chủ. |
+| [#16](https://github.com/ZaneC2122/project-qldacnttt/issues/16) | Todo | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/16#issuecomment-8189594816) | Trâm đã nhận việc; thiếu Form/Chat responsive và bằng chứng loading/streaming. |
+| [#17](https://github.com/ZaneC2122/project-qldacnttt/issues/17) | Todo | 0/3 | 2 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/17#issuecomment-8189626592) | Có nhận việc Dương/Trâm; thiếu hai biểu đồ dữ liệu thật, API/filter dưới 2s. |
+| [#18](https://github.com/ZaneC2122/project-qldacnttt/issues/18) | Todo | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/18#issuecomment-8189656786) | Trâm nhận việc; thiếu minh chứng các luồng Should have và phân quyền. |
+| [#19](https://github.com/ZaneC2122/project-qldacnttt/issues/19) | In Review | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/19#issuecomment-8187515318) | Vi đã rà yêu cầu DEL-09; thiếu test case US01–10 và Golden Set/rubric 15–20 câu đã hoàn thiện. |
+| [#20](https://github.com/ZaneC2122/project-qldacnttt/issues/20) | Todo | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/20#issuecomment-8187515773) | Vi đã nhận việc; chưa chạy test, thiếu báo cáo HTTP 400/429, kết quả AI và retest lỗi Critical/High. |
+| [#21](https://github.com/ZaneC2122/project-qldacnttt/issues/21) | Todo | 0/2 | 0 | Chưa có | Chưa có URL demo đã kiểm tra và README tái lập. |
+| [#22](https://github.com/ZaneC2122/project-qldacnttt/issues/22) | Todo | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/22#issuecomment-8187516275) | Đã nhận việc theo WBS; chỉ kiểm tra metadata, chờ thời điểm triển khai và đầu vào #20/#21. |
+
+**Tổng: 22/22 Issue rà trực tiếp; 2/49 AC đã tick (#1 và #2), 47/49 chưa tick; 21 comment.** 4 Done (#1, #2, #3, #6), 5 In Progress, 7 In Review, 6 Todo. 4 Issue Done đều còn AC chưa hoàn tất; cần người A review/phê duyệt theo TH2. Vi đã comment đủ 6 Issue được giao; không tự tick/phê duyệt thay A. Không đổi Estimate, baseline, trạng thái, assignee hoặc nội dung của thành viên khác. Ảnh Task 02 do PM quản lý (table_view, board_view, roadmap_view, issue_review_sample); không tạo ảnh mới ngoài phân công.
