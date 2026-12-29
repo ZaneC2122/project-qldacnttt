@@ -190,3 +190,30 @@ Mỗi người điền cấu hình thực tế. Nếu dùng đồ họa tích h�
 ## 7. Điều kiện chốt kế hoạch
 
 Năm thành viên xác nhận kỹ năng và giờ rảnh trong mục 4–5 theo [yêu cầu tại Issue #4](https://github.com/ZaneC2122/project-qldacnttt/issues/4#issuecomment-7864654524). Sau khi có minh chứng ở mục 6, nhóm trưởng tính lại tải từng tuần, cập nhật các khoản phát sinh và đối chiếu [checklist Task 03](04_checklist_kiem_tra_uoc_luong.md). Nếu thay đổi ước lượng hoặc lịch, cập nhật cả báo cáo PERT, ma trận WBS và GitHub Project.
+
+
+## 7. Đối chiếu PERT và minh chứng BA/QA — Vi1004 (29/12/2026)
+
+Đối chiếu bảng 02 của Task 03 bằng E = (O + 4M + P)/6, σ = (P − O)/6. Sai khác dưới 0,01h do O/M/P đã làm tròn 2 chữ số.
+
+| Issue | O(h) | M(h) | P(h) | E(h) | σ(h) | Kết quả rà soát và cơ sở |
+|---|---:|---:|---:|---:|---:|---|
+| #1 | 17,67 | 19,67 | 23,67 | 20 | 1,00 | Khớp; 2 tài liệu và rà phạm vi |
+| #4 | 32 | 42 | 52 | 42 | 3,33 | Khớp; 12 buổi họp, cần kiểm soát thời lượng |
+| #5 | 17,67 | 19,67 | 23,67 | 20 | 1,00 | Khớp; 2 nhóm đối tượng và 11 User Stories |
+| #19 | 21,67 | 23,67 | 27,67 | 24 | 1,00 | Khớp; 20 ca kiểm thử, 20 câu hỏi, rubric |
+| #20 | 27 | 31 | 41 | 32 | 2,33 | Khớp; kiểm thử chức năng, 400/429, hồi quy |
+| #22 | 25,50 | 31,50 | 40,50 | 32 | 2,50 | Khớp; báo cáo, slide và diễn tập |
+
+E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi). Giữ nguyên phân bổ sau cân bằng 112h. Với giả định 12 tuần × 16h × 0,75 = 144h, utilization = 112/144 × 100% = 77,78% (tối ưu theo TH3). Mức giờ rảnh tối thiểu trung bình để không quá tải = 112/(12 × 0,75) = 12,44h/tuần; chưa phải giờ rảnh thực tế. Tuần 12 cần 13,80h hiệu dụng (18,40h rảnh). Chờ xác nhận lịch từng tuần và tự chấm 6 kỹ năng; không tick C09–C11 trước khi đủ dữ liệu cả nhóm.
+
+### C12 — kiểm tra kế hoạch API, chi phí, dữ liệu và khảo sát
+
+| Minh chứng | Giá trị kế hoạch đối chiếu | Kết quả thực tế / hành động |
+|---|---|---|
+| Hạn mức LLM API | 100 lượt, 150.000 token vào, 50.000 token ra; tổng 200.000 token | Chưa chạy thử; Đô phối hợp Vi ghi thời gian, model, request thành công/429, token vào/ra và log (không chứa API key). Chia theo ngày nếu chạm giới hạn. |
+| Chi phí | 34.500.000 VNĐ nhân công quy đổi gồm 15% dự phòng; kịch bản trả phí API/hosting thêm 130.000 VNĐ | Chưa có hóa đơn/hạn mức tài khoản xác nhận; không ghi nhận chi thực tế giả định. |
+| Mẫu dữ liệu | Đối chiếu 5 mẫu với Dương: nguồn, năm, giấy phép, dung lượng và trường bắt buộc | Chưa nhận bộ mẫu; chỉ công nhận đạt khi truy vết đủ nguồn và không có dữ liệu cá nhân trái phép. |
+| Khảo sát | Hai đối tượng THPT/SV; truy vết HM–US–WBS (#5) | Chờ phiếu phản hồi thực tế/kết quả tổng hợp; không tạo số liệu khảo sát giả. |
+
+C12 giữ trạng thái chưa đạt minh chứng; sau khi nhận log, mẫu và khảo sát, ghi link và ngày xác nhận rồi đề nghị PM cập nhật checklist. Refs #1, #4, #5, #19, #20, #22.
