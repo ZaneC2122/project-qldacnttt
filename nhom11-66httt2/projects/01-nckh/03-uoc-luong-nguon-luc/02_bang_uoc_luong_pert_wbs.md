@@ -228,3 +228,19 @@ Chi phí dịch vụ thực tế cần cộng riêng sau khi chốt nhà cung c�
 - [x] **P10** · Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
 
 P10 chỉ kiểm tra nỗ lực. Xem [checklist Task 03](04_checklist_kiem_tra_uoc_luong.md) để theo dõi ngày triển khai, năng lực thật và commit cá nhân.
+
+
+## Rà soát PERT phần Frontend/UI-UX (30/12/2026)
+
+Đối chiếu cơ sở ba điểm với Task 02 và phân bổ mục 3.1. Tất cả là ước lượng kế hoạch, không phải giờ đã thực hiện. Không thay E, O/M/P hoặc Reserve khi chưa có đo thực tế và CR của PM.
+
+| Issue | O | M | P | E toàn gói | σ | V | Giờ phân bổ Trâm | Căn cứ rà soát / kiểm soát |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| #2 | 12,67 | 13,67 | 16,67 | 14,00 | 0,67 | 0,4444 | 5 | WBS/RACI/CR 22 mã; review chéo |
+| #6 | 21,33 | 23,33 | 29,33 | 24,00 | 1,33 | 1,7778 | 20 | 4 loại màn hình × 2 kích thước, hai vai trò |
+| #16 | 22,50 | 25,50 | 31,50 | 26,00 | 1,50 | 2,2500 | 18 | 2 form, UI chat + nguồn/loading; dùng API mock trước, kiểm tra lỗi thật sau tích hợp |
+| #17 | 35,33 | 39,33 | 47,33 | 40,00 | 2,00 | 4,0000 | 16 | 2 biểu đồ, 2 bộ lọc; thống nhất schema và đo <2s |
+| #18 | 31,00 | 37,00 | 49,00 | 38,00 | 3,00 | 9,0000 | 12 | 4 nhóm tính năng Should have, kiểm tra quyền; triển khai sau lõi |
+| #22 | 25,50 | 31,50 | 40,50 | 32,00 | 2,50 | 6,2500 | 10 | 4 phần báo cáo và 10 slide; chờ minh chứng kiểm thử/demo |
+
+Sáu Issue R: 81h trực tiếp Trâm; 38h còn lại là họp/hỗ trợ phân bổ, tổng 119h. #17, #18, #22 đạt ngưỡng σ ≥ 2h: khóa API contract, dùng dữ liệu mẫu ghi rõ chưa kiểm chứng, review theo mốc và giữ phạm vi Should. #9 hỗ trợ làm sạch/đối chiếu nguồn 8h; cần Dương cung cấp mẫu thật trước khi khẳng định hoàn tất. Các tổng 600h, 83,4234h², σ≈9,13h, dự phòng 90h giữ nguyên. Cần PM cập nhật kế hoạch sử dụng quỹ giờ khi chốt tuần bận.
