@@ -119,12 +119,12 @@ Quy ước: 1 = mới làm quen, 2 = cơ bản, 3 = tự làm được việc v�
 
 | Kỹ năng | Cường | Đô | Dương | Trâm | Vi | Minh chứng cần ghi |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Repo, issue, kế hoạch đã làm |
-| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Mã hoặc bài tập liên quan |
-| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | API, kiểm thử hoặc triển khai đã làm |
-| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Schema, pipeline hoặc dữ liệu đã làm |
-| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 3 (dự kiến) | Wireframe, giao diện hoặc biểu đồ |
-| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | Chưa tự chấm | 4 (dự kiến) | Test case, báo cáo hoặc khảo sát |
+| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Repo, issue, kế hoạch đã làm |
+| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Mã hoặc bài tập liên quan |
+| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | API, kiểm thử hoặc triển khai đã làm |
+| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Schema, pipeline hoặc dữ liệu đã làm |
+| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Wireframe, giao diện hoặc biểu đồ |
+| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 4 (dự kiến) | Test case, báo cáo hoặc khảo sát |
 
 ### Hướng dẫn thành viên hoàn tất
 
@@ -146,24 +146,24 @@ Vi dùng kịch bản dự kiến theo tải PERT từng tuần, tổng 192h r�
 
 | Tuần | Ngày | Cường | Đô | Dương | Trâm | Vi |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 30/11–06/12 | — | — | — | — | 18 (dự kiến) |
-| 2 | 07/12–13/12 | — | — | — | — | 19 (dự kiến) |
-| 3 | 14/12–20/12 | — | — | — | — | 13 (dự kiến) |
-| 4 | 21/12–27/12 | — | — | — | — | 19 (dự kiến) |
-| 5 | 28/12–03/01 | — | — | — | — | 11 (dự kiến) |
-| 6 | 04/01–10/01 | — | — | — | — | 21 (dự kiến) |
-| 7 | 11/01–17/01 | — | — | — | — | 17 (dự kiến) |
-| 8 | 18/01–24/01 | — | — | — | — | 13 (dự kiến) |
-| 9 | 25/01–31/01 | — | — | — | — | 11 (dự kiến) |
-| 10 | 01/02–07/02 | — | — | — | — | 12 (dự kiến) |
-| 11 | 08/02–14/02 | — | — | — | — | 14 (dự kiến) |
-| 12 | 15/02–21/02 | — | — | — | — | 24 (dự kiến) |
+| 1 | 30/11–06/12 | — | — | 21 | — | 18 (dự kiến) |
+| 2 | 07/12–13/12 | — | — | 21 | — | 19 (dự kiến) |
+| 3 | 14/12–20/12 | — | — | 21 | — | 13 (dự kiến) |
+| 4 | 21/12–27/12 | — | — | 21 | — | 19 (dự kiến) |
+| 5 | 28/12–03/01 | — | — | 21 | — | 11 (dự kiến) |
+| 6 | 04/01–10/01 | — | — | 21 | — | 21 (dự kiến) |
+| 7 | 11/01–17/01 | — | — | 21 | — | 17 (dự kiến) |
+| 8 | 18/01–24/01 | — | — | 21 | — | 13 (dự kiến) |
+| 9 | 25/01–31/01 | — | — | 21 | — | 11 (dự kiến) |
+| 10 | 01/02–07/02 | — | — | 21 | — | 12 (dự kiến) |
+| 11 | 08/02–14/02 | — | — | 21 | — | 14 (dự kiến) |
+| 12 | 15/02–21/02 | — | — | 21 | — | 24 (dự kiến) |
 
 | Thành viên | Tổng giờ rảnh | Hệ số dự kiến | Giờ hiệu dụng | Issue và căn cứ |
 | --- | --- | --- | --- | --- |
 | Cường | — | 0,75 | — | Chờ xác nhận |
 | Đô | — | 0,75 | — | Chờ xác nhận |
-| Dương | — | 0,75 | — | Chờ xác nhận |
+| Dương | 252 | 0,75 | 189 | #4 · 118/189 = 62,43%, còn 71h |
 | Trâm | 161 (kịch bản dự kiến) | 0,75 | 120,75 | 119h theo PERT; tải 98,55%; còn 1,75h. 14h/tuần thông thường, hai mức tuần bận 10h và 11h; chưa chốt số tuần. |
 | Vi | 192 (dự kiến) | 0,75 | 144 | 112h theo PERT và lịch 12 tuần; 77,78% utilization; chờ kiểm chứng lịch cá nhân |
 
@@ -189,7 +189,7 @@ Mỗi người điền cấu hình thực tế. Nếu dùng đồ họa tích h�
 
 | Phụ trách | Kiểm tra trước khi nghiệm thu | Bằng chứng cần ghi vào Issue | Trạng thái |
 | --- | --- | --- | --- |
-| Dương · #8, #9 | Thử 5 hồ sơ, kiểm tra quyền tái sử dụng và kích thước sau lọc | URL, giấy phép và ngày lấy từng nguồn, số MB, phút/hồ sơ, kết quả nạp và phục hồi | Đã chọn nguồn tham khảo, chưa kiểm chứng mẫu |
+| Dương · #8, #9 | Thử 5 hồ sơ, kiểm tra quyền tái sử dụng và kích thước sau lọc | URL, giấy phép và ngày lấy từng nguồn, số MB, phút/hồ sơ, kết quả nạp và phục hồi | [20 mẫu và kết quả phục hồi](../02-github-projects/minh-chung/08_du_lieu.md), chờ Vi rà soát |
 | Đô · #10 | Dựng chỉ mục trên máy thử, đo tài nguyên | Cấu hình, số bản ghi, RAM cao nhất, dung lượng chỉ mục và thời gian truy vấn | Chưa đo |
 | Đô và Vi · #12, #19, #20 | Kiểm tra hạn mức, chạy thử câu hỏi và đếm token | Tên mô hình, hạn mức thực, lượt thành công, token thực dùng và số lần bị giới hạn. Che khóa API | Chưa có nhật ký |
 | Trâm và Cường · #16, #21 | Kiểm tra thư viện và chạy lại demo sau khi khởi động lại | Phiên bản, giấy phép, URL demo, số giờ dịch vụ còn lại, kết quả phục hồi | Chưa chạy thử |
@@ -247,3 +247,19 @@ E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi)
 | Khảo sát | Hai đối tượng THPT/SV; truy vết HM–US–WBS (#5) | Chờ phiếu phản hồi thực tế/kết quả tổng hợp; không tạo số liệu khảo sát giả. |
 
 Đã tìm trong nhánh nhom11-66httt2: thư mục 01-pham-vi-du-an chỉ có 5 tài liệu phạm vi/WBS/RACI/thay đổi; 03-uoc-luong-nguon-luc chỉ có tài liệu kế hoạch, PERT, cân bằng, checklist và lịch/ngân sách. Issue #8 và #9 có comment nhận việc và liên kết commit c7a5fa18 nhưng chưa thấy link bộ dữ liệu mẫu/seed chạy thật; #12 chưa có comment hoặc log token/quota/chi phí. Các tài liệu hiện có là căn cứ dự toán, chưa phải kết quả đo. C12 giữ trạng thái chưa đạt minh chứng; sau khi nhận log, mẫu và khảo sát, ghi link và ngày xác nhận rồi đề nghị PM cập nhật checklist. Refs #1, #4, #5, #19, #20, #22.
+
+### Dương · Xác nhận ngày 30/12/2026 · #4
+
+Tự chấm 5/5 cho sáu kỹ năng. Minh chứng PM/Git và QA gồm RACI (1cd6545), đối chiếu 22 mã (b3f53e1), kiểm thử dữ liệu Python/SQL và hàm truy vấn cho biểu đồ (0e03072). Đây là điểm tự đánh giá. Chưa kiểm định riêng năng lực hướng dẫn về RAG, bảo mật API và UX.
+
+Khoảng 3h/ngày × 7 ngày × 12 tuần = 252h rảnh. Hệ số 0,75 cho 15,75h/tuần. Tuần 4 cần 16,70h (106,03%). Đề nghị PM giao Đô 1h kiểm tra nguồn trước #10 nếu Đô đồng ý. Khi đó tải tuần của Dương còn 15,70h, Đô tăng từ 7,10 lên 8,10h. Giữ nguyên baseline đến khi duyệt.
+
+| Issue | O | M | P | E làm tròn (h) | Căn cứ rà soát |
+|---|---:|---:|---:|---:|---|
+| #2 | 12,67 | 13,67 | 16,67 | 14 | Khớp 22 mã RACI và WBS |
+| #8 | 16,58 | 19,58 | 25,08 | 20 | Tách hồ sơ và phiên, thử khóa ngoại trên 9 bảng |
+| #9 | 28,17 | 33,17 | 43,17 | 34 | 20 vị trí, còn rủi ro thiếu nguồn thu nhập |
+| #13 | 18,50 | 21,50 | 27,50 | 22 | Thử nạp lại, cần kiểm tra cập nhật chỉ mục RAG |
+| #17 | 35,33 | 39,33 | 47,33 | 40 | Hai truy vấn và kiểm tra bộ lọc cùng Trâm |
+
+Xác nhận E = (O + 4M + P)/6 theo số làm tròn trong bảng PERT. Tổng 130h là công của cả năm gói, gồm cả người phối hợp. Tải cá nhân 118h tính trên toàn bộ phân công sau cân bằng.

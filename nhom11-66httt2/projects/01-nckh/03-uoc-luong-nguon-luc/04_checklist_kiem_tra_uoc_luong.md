@@ -30,5 +30,5 @@
 
 - [x] **C13.** Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
 
-- [ ] **C14.** Đã xác minh commit đúng scope và tag trên nhánh nhóm cho Cường (`58a09ea`), Vi (`dc5f97d`) và Trâm (`37b1f6a`). Đô và Dương còn thiếu commit Task 03 đúng quy ước. Mỗi người cần bổ sung giờ rảnh, kỹ năng và minh chứng của mình rồi tự commit với `[task03]` và `Refs #4`.
+- [ ] **C14.** Đã xác minh commit đúng scope và tag trên nhánh nhóm cho Cường (`58a09ea`), Vi (`dc5f97d`) và Trâm (`37b1f6a`). Dương đã có 3ca58e4. Đô còn thiếu commit Task 03 đúng quy ước. Mỗi người cần bổ sung giờ rảnh, kỹ năng và minh chứng của mình rồi tự commit với `[task03]` và `Refs #4`.
 - [x] **C15.** Làm việc trên `nhom11-66httt2`. Các thay đổi giới hạn trong tài liệu Task 03 và phần đồng bộ Task 02, không sửa tệp gốc hoặc thêm tệp tạm vào bài nộp.
