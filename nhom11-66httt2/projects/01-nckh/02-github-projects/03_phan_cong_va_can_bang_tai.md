@@ -34,3 +34,14 @@ Issue [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) đã closed/
 - Đề xuất: Hoãn ứng dụng mobile độc lập để giữ phạm vi Web MVP.
 - Quyết định của PM: Hoãn ứng dụng Android và iOS độc lập sang giai đoạn sau. Phạm vi hiện tại là Web MVP chạy trên trình duyệt desktop và điện thoại.
 - Bằng chứng: [CR-01 #23](https://github.com/ZaneC2122/project-qldacnttt/issues/23) đã gắn nhãn `out-of-scope` và đóng với lý do `not_planned`. [Bình luận ghi quyết định của PM](https://github.com/ZaneC2122/project-qldacnttt/issues/23#issuecomment-7667622255).
+
+## Kết quả đối chiếu sau các lượt review trên
+
+| Issue đã đóng | AC trên GitHub | Bằng chứng đã đối chiếu | Việc còn lại |
+| --- | ---: | --- | --- |
+| [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | 2/2 | Tệp tổng quan ghi mục tiêu SMART cho THPT và sinh viên. Scope Statement có bảng đầu ra, AC và ranh giới phạm vi. | A ghi quyết định nghiệm thu. |
+| [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | 3/3 | Từ điển 22 gói, bảng rà WBS–RACI–Assignees và nhật ký CR-000 thống nhất số gói. | A ghi quyết định nghiệm thu. |
+| [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | 1/2 | Đúng nhánh, đúng thư mục và danh sách năm thành viên có phân công. | Đô cần commit đúng scope để A kiểm tra tiêu chí đóng góp của cả 5 người. |
+| [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | 2/2 | Wireframe có bốn loại màn hình, hai luồng người dùng và bố cục desktop/mobile. | A ghi quyết định nghiệm thu thiết kế. |
+
+Các lượt kiểm tra này diễn ra sau khi bốn issue đã đóng. Thời điểm nghiệm thu của A cần ghi theo ngày quyết định thực tế.

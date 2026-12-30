@@ -100,3 +100,7 @@ Estimate là giờ kế hoạch đã hiệu chỉnh theo mục tiêu 600 giờ. 
 | #22 | Slide/visual | 10/32 | 17–21/02/2027 | Chờ #20/#21; rà bố cục slide và demo |
 
 Tổng 81h trực tiếp sáu Issue R và 38h hỗ trợ/họp = 119h; không đổi Estimate hoặc mốc baseline. Không tự đóng #16–#18/#22, không tick AC chức năng chưa triển khai.
+
+### Kết quả kiểm tra sau khi bổ sung minh chứng
+
+Bốn issue Done hiện có 8/9 AC được đánh dấu (#1: 2/2, #2: 3/3, #3: 1/2, #6: 2/2). Trong toàn bộ 22 gói, tổng là 8/49 AC. Điều kiện còn mở ở #3 là commit cá nhân hợp lệ của đủ 5 thành viên. [Xem bằng chứng từng issue và phần chờ người A quyết định](03_phan_cong_va_can_bang_tai.md).

@@ -14,7 +14,7 @@
 | [GĐ4 - Phát triển Ứng dụng Web & Tích hợp](https://github.com/ZaneC2122/project-qldacnttt/milestone/4) | 2027-02-11 |
 | [GĐ5 - Kiểm thử, Đánh giá & Bàn giao](https://github.com/ZaneC2122/project-qldacnttt/milestone/5) | 2027-02-21 |
 
-Ảnh minh chứng ghi nhận cấu hình ban đầu. Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
+Ảnh minh chứng ghi nhận ba view trong lần đối chiếu cuối tháng 12. Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
 
 ## Labels
 
@@ -39,7 +39,7 @@
 - **Kanban - Theo dõi tiến độ** — Board theo Status với bốn cột chuẩn.
 - **Biểu đồ tiến độ** — Roadmap theo Start Date và Target Date.
 
-Ảnh minh chứng từ ba view của GitHub Project và kết quả xử lý CR-01.
+Ảnh minh chứng từ ba view của GitHub Project và Issue #2 dùng để truy vết review.
 
 ![Table nhóm theo Milestone](images/table_view.png)
 
@@ -47,7 +47,7 @@
 
 ![Roadmap theo Start Date và Target Date](images/roadmap_view.png)
 
-![CR-01 có nhãn out-of-scope và đã đóng Not planned](images/issue_review_sample.png)
+![Issue #2 – hồ sơ WBS, RACI và kiểm soát thay đổi](images/issue_review_sample.png)
 
 ## Biểu mẫu Issue
 
