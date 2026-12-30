@@ -126,3 +126,20 @@ Giả lập trên D lịch (không phải D_cap 92), #14 tăng từ 8→15 ngày
 ![Roadmap baseline của Nhóm 11](images/roadmap_baseline.png)
 
 [13 issue có nhãn critical-path](https://github.com/ZaneC2122/project-qldacnttt/issues?q=is%3Aissue%20label%3Acritical-path) tương ứng với chuỗi sản phẩm ở mục 3. #4 thuộc nhánh LOE, #15 có TF bằng 2 ngày ở lịch cơ sở.
+
+## Rà soát của Dương ngày 30/12/2026 · #8, #9, #13, #17
+
+Thử thay riêng quỹ của Dương từ 12 thành 15,75h hiệu dụng/tuần theo [Task 03](../03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md). Giữ các giả định khác của mục 01. D_pool = ⌈7E/ΣQ⌉, D_min = max ⌈7hᵢ/Qᵢ⌉ khi không đổi phân công. Hai cột TF dùng CPM lịch FS+0, chưa áp lag.
+
+| Gói | Gantt | E / ΣQ (h / h mỗi tuần) | D_pool | D_min và người giới hạn | TF kỹ thuật / toàn mạng |
+|---|---|---|---:|---|---|
+| #8 | 18–22/12 | 20 / 39,75 | 4 | 5 · Dương 10h | 0 / 5 |
+| #9 | 23–27/12 | 34 / 61,8125 | 4 | 6 · Trâm 8h | 0 / 5 |
+| #13 | 18–30/01 | 22 / 49,8125 | 4 | 6 · Dương 12h | 34 / 39 |
+| #17 | 28/12–14/01 | 40 / 49,8125 | 6 | 12 · Trâm 16h | 15 / 20 |
+
+#8 → #9 có FF = 0 và mang nhãn critical-path trên GitHub. #13 và #17 không có nhãn này. #13 chờ cả #10, #17 chờ cả #6. Không dùng TF của lịch sớm làm số ngày có thể dời trực tiếp trên Gantt đã đặt muộn.
+
+**Nén #9.** Năm ngày chỉ cho Trâm 5 × 10,0625/7 = 7,19h. Đề nghị chuyển 1h rà nhãn sang Đô (4 → 5h, dưới 8,57h khả dụng trong 5 ngày), kiểm tra cả tải tuần 4 trước khi duyệt. Khi ấy D_min của #9 còn 5 ngày. Có thể chuẩn bị mẫu nhập liệu song song với rà ERD #8, nhưng chỉ nạp sau khi khóa ngoại được duyệt để tránh làm lại.
+
+**Độ nhạy.** Nếu #9 kéo dài thêm một ngày, các việc nối tiếp dịch một ngày khi không bù được. Với độ lệch chuẩn lịch 1,5803 ngày giữ cố định để so sánh, Z = (84 − 80)/1,5803 ≈ 2,53 nếu dùng được toàn bộ đệm. Nếu giữ hai lag tổng 5 ngày thì Z = (84 − 85)/1,5803 ≈ −0,63. Đây là kịch bản riêng, chưa thay baseline hay chạy lại toàn mạng theo quỹ giờ mới.
