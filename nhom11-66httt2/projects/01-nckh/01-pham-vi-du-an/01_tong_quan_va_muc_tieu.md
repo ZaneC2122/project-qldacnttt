@@ -2,7 +2,7 @@
 
 - **Học phần:** CSE392 - Quản Lý Dự Án Công Nghệ Thông Tin (`66HTTT2`)
 - **Nhóm thực hiện:** `nhom11-66httt2` (Nhóm 11)
-- **Giảng viên hướng dẫn:** Đỗ Oánh Cường
+- **Giảng viên hướng dẫn:** Đỗ Oanh Cường
 - **Đề tài NCKH:** **Xây dựng hệ thống AI Agent phân tích xu hướng ngành nghề cho học sinh THPT và sinh viên**
 - **Thành viên phụ trách chính tệp tài liệu:** Phạm Quốc Cường (`2451160751` - Nhóm trưởng / PM)
 
@@ -68,7 +68,7 @@ Khi kết thúc dự án phiên bản MVP, hệ thống cung cấp 4 nhóm sản
 
 | STT | Bên liên quan (Stakeholder) | Vai trò / Phân loại | Mối quan tâm & Kỳ vọng chính | Mức độ ảnh hưởng | Tần suất tương tác |
 | :-: | :--- | :--- | :--- | :---: | :--- |
-| 1 | **Đỗ Oánh Cường** | Giảng viên hướng dẫn / Hội đồng nghiệm thu *(External / Sponsor)* | Đảm bảo dự án tuân thủ chuẩn quy trình QLDA CNTT, làm việc đúng nhánh/thư mục Git, sản phẩm có giá trị thực tiễn và minh bạch đóng góp từng thành viên. | Rất cao | Hàng tuần / Theo các mốc Sprint & Nghiệm thu |
+| 1 | **Đỗ Oanh Cường** | Giảng viên hướng dẫn / Hội đồng nghiệm thu *(External / Sponsor)* | Đảm bảo dự án tuân thủ chuẩn quy trình QLDA CNTT, làm việc đúng nhánh/thư mục Git, sản phẩm có giá trị thực tiễn và minh bạch đóng góp từng thành viên. | Rất cao | Hàng tuần / Theo các mốc Sprint & Nghiệm thu |
 | 2 | **Nhóm 11 (5 thành viên)** | Đội ngũ phát triển & quản lý dự án *(Internal)* | Phạm Quốc Cường (PM/Integration), Nguyễn Thành Đô (AI/BE), Phạm Huỳnh Đăng Dương (Data), Tăng Thùy Trâm (FE/UI-UX), Lê Yến Vi (BA/QA). Hoàn thành đúng tiến độ 12 tuần, không trễ mốc MVP. | Rất cao | Hàng ngày / Họp Sprint hàng tuần |
 | 3 | **Học sinh THPT** | Người dùng cuối mục tiêu nhóm 1 *(End-User)* | Giao diện dễ dùng, câu trả lời dễ hiểu (ít thuật ngữ hàn lâm), gợi ý 3–5 nhóm ngành sát môn thế mạnh và tổ hợp xét tuyển. | Cao | Tham gia khảo sát nhu cầu & kiểm thử trải nghiệm |
 | 4 | **Sinh viên Cao đẳng / Đại học** | Người dùng cuối mục tiêu nhóm 2 *(End-User)* | Số liệu kỹ năng tuyển dụng sát thực tế, chỉ rõ *Skill Gap* ưu tiên (Cốt lõi / Nên bổ sung) và lộ trình học tập theo năm học. | Cao | Tham gia khảo sát nhu cầu & kiểm thử độ chính xác |

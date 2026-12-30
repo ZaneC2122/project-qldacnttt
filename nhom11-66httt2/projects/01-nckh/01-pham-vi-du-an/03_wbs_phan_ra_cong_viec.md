@@ -21,6 +21,8 @@ Cấu trúc phân rã công việc (**Work Breakdown Structure - WBS**) của d�
 
 ---
 
+Trên GitHub, thêm tiền tố `0.` vào mã gói cấp 3. Ví dụ, `1.1` tương ứng với `0.1.1` (#1), còn `5.4` tương ứng với `0.5.4` (#22). [Tra đầy đủ 22 gói và Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+
 ## 2. Sơ Đồ Cây WBS 3 Cấp
 
 ```mermaid
