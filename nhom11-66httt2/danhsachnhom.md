@@ -16,7 +16,7 @@
 |  1  | Phạm Quốc Cường       |  2451160751  |    66HTTT2    | Nhóm trưởng (PM / System & AI Integration Lead)    | Hoàn thiện `danhsachnhom.md`; chủ trì `01_tong_quan_va_muc_tieu.md`; điều phối Git/nhánh nhóm và tích hợp dự án          |        100%        | phamcuong4869@gmail.com   |
 |  2  | Nguyễn Thành Đô       |  2451160757  |    66HTTT2    | Thành viên (AI Agent & Backend Developer)          | Xây dựng `03_wbs_phan_ra_cong_viec.md` (cây WBS 3 cấp & Từ điển WBS); phụ trách lõi AI Agent (RAG + Tool-calling)        |        100%        | thdo130106@gmail.com      |
 |  3  | Phạm Huỳnh Đăng Dương |  2451160765  |    66HTTT2    | Thành viên (Data Engineer & Market Analytics)      | Xây dựng `04_raci_va_kiem_soat_pham_vi.md` (ma trận RACI ánh xạ WBS & khung kiểm soát phạm vi); phụ trách CSDL chuẩn hóa |        100%        | phamdangduong06@gmail.com |
-|  4  | Tăng Thùy Trâm        |  2451160838  |    66HTTT2    | Thành viên (Frontend & UI/UX Developer)            | Xây dựng `05_kiem_soat_thay_doi_pham_vi.md` (quy trình Change Request, đánh giá tác động & Change Log); phụ trách UX/UI  |        100%        | Tramjk01@gmail.com        |
+|  4  | Tăng Thùy Trâm        |  2451160838  |    66HTTT2    | Thành viên (Frontend & UI/UX Developer)            | Xây dựng `05_kiem_soat_thay_doi_pham_vi.md` (quy trình Change Request, đánh giá tác động & Change Log); phụ trách UX/UI  |        100%        | tramjk01@gmail.com        |
 |  5  | Lê Yến Vi             |  2451160851  |    66HTTT2    | Thành viên (Business Analyst / QA & Documentation) | Xây dựng `02_tuyen_bo_pham_vi.md` (Deliverables, Acceptance Criteria, In-Scope/Out-of-Scope, Giả định & Ràng buộc)       |        100%        | leyenvi1046@gmail.com     |
 
 ---
