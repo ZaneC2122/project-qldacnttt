@@ -74,3 +74,33 @@ Mọi hoạt động phát triển và kiểm thử đều phải đối chiếu
 3. **Xác minh phạm vi theo mốc (*Validate Scope*):** Cuối mỗi Sprint (`M1` Tuần 2, `M2` Tuần 7, `M3` Tuần 9, `M4` Tuần 12), người giữ vai trò `A` cùng QA Lead rà soát sản phẩm bàn giao so với *Acceptance Criteria* trong Tuyên bố phạm vi trước khi chuyển sang giai đoạn tiếp theo.
 4. **Kênh tiếp nhận và phê duyệt thay đổi bắt buộc:** Mọi thay đổi phát sinh (thêm/bớt tính năng, đổi công nghệ lõi, điều chỉnh tiêu chí nghiệm thu hoặc thay đổi phân công WBS) đều không được tự ý chỉnh sửa trực tiếp vào mã nguồn/tài liệu mà phải đi qua **Quy trình xử lý Yêu cầu thay đổi phạm vi (Change Request)** được quy định chi tiết tại [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md).
 ****
+
+
+## Tra cứu mã RACI và GitHub
+
+Tiền tố 0 chỉ cấp dự án. Khi tạo yêu cầu thay đổi, dùng mã đầy đủ và liên kết issue tương ứng.
+
+| RACI | WBS | Issue | Gói công việc |
+|---|---|---|---|
+| 1.1 | 0.1.1 | [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Tổng quan, mục tiêu SMART & tuyên bố phạm vi (`01_...`, `02_...`) |
+| 1.2 | 0.1.2 | [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | WBS 3 cấp, RACI & quy trình Change Control (`03_...`, `04_...`, `05_...`) |
+| 1.3 | 0.1.3 | [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | Thiết lập kho Git, chuẩn nhánh `nhom11-66httt2` & `danhsachnhom.md` |
+| 1.4 | 0.1.4 | [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | Theo dõi tiến độ Sprint, quản lý rủi ro & họp tuần |
+| 2.1 | 0.2.1 | [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | Khảo sát nhu cầu THPT/Sinh viên & đặc tả User Stories |
+| 2.2 | 0.2.2 | [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | Thiết kế luồng trải nghiệm người dùng (UX) & Wireframe UI |
+| 2.3 | 0.2.3 | [#7](https://github.com/ZaneC2122/project-qldacnttt/issues/7) | Thiết kế kiến trúc tổng thể (Web – API – RAG – LLM) |
+| 2.4 | 0.2.4 | [#8](https://github.com/ZaneC2122/project-qldacnttt/issues/8) | Thiết kế lược đồ CSDL chuẩn hóa ngành nghề & phiên chat |
+| 3.1 | 0.3.1 | [#9](https://github.com/ZaneC2122/project-qldacnttt/issues/9) | Thu thập, làm sạch & nạp bộ dữ liệu mẫu ngành nghề/kỹ năng |
+| 3.2 | 0.3.2 | [#10](https://github.com/ZaneC2122/project-qldacnttt/issues/10) | Xây dựng kho tri thức Vector Store / Index phục vụ RAG |
+| 3.3 | 0.3.3 | [#11](https://github.com/ZaneC2122/project-qldacnttt/issues/11) | Xây dựng công cụ truy vấn xu hướng & phân tích *Skill Gap* |
+| 3.4 | 0.3.4 | [#12](https://github.com/ZaneC2122/project-qldacnttt/issues/12) | Tinh chỉnh System Prompt, *Source Citation* & *AI Disclaimer* |
+| 3.5 | 0.3.5 | [#13](https://github.com/ZaneC2122/project-qldacnttt/issues/13) | Xây dựng pipeline tự động cập nhật dữ liệu định kỳ *(Should)* |
+| 4.1 | 0.4.1 | [#14](https://github.com/ZaneC2122/project-qldacnttt/issues/14) | Xây dựng Backend API tiếp nhận hồ sơ & điều phối hội thoại |
+| 4.2 | 0.4.2 | [#15](https://github.com/ZaneC2122/project-qldacnttt/issues/15) | Cài đặt bảo mật API, kiểm tra input & *Rate Limiting* |
+| 4.3 | 0.4.3 | [#16](https://github.com/ZaneC2122/project-qldacnttt/issues/16) | Phát triển giao diện chọn đối tượng, nhập hồ sơ & Chat UI |
+| 4.4 | 0.4.4 | [#17](https://github.com/ZaneC2122/project-qldacnttt/issues/17) | Phát triển Dashboard trực quan hóa xu hướng ngành & kỹ năng |
+| 4.5 | 0.4.5 | [#18](https://github.com/ZaneC2122/project-qldacnttt/issues/18) | Phát triển Tài khoản, Lịch sử, So sánh ngành & Admin *(Should)* |
+| 5.1 | 0.5.1 | [#19](https://github.com/ZaneC2122/project-qldacnttt/issues/19) | Lập bộ Test Case chức năng & *Golden Evaluation Set* cho AI |
+| 5.2 | 0.5.2 | [#20](https://github.com/ZaneC2122/project-qldacnttt/issues/20) | Thực thi kiểm thử tích hợp, kiểm tra bảo mật & sửa lỗi |
+| 5.3 | 0.5.3 | [#21](https://github.com/ZaneC2122/project-qldacnttt/issues/21) | Triển khai môi trường Demo trực tuyến & hướng dẫn sử dụng |
+| 5.4 | 0.5.4 | [#22](https://github.com/ZaneC2122/project-qldacnttt/issues/22) | Tổng hợp báo cáo đồ án cuối kỳ & slide thuyết trình bảo vệ |
