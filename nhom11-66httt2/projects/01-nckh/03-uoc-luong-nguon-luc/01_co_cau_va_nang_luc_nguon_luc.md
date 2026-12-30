@@ -130,6 +130,8 @@ Quy ước: 1 = mới làm quen, 2 = cơ bản, 3 = tự làm được việc v�
 
 **Vi (29/12/2026):** điểm dự kiến 3/3/3/3/3/4 theo thứ tự trên, được Vi đồng ý dùng mức trung bình hợp lý để lập kế hoạch. Minh chứng Git/QA: commit `22d90fc`, `a47e0f6`, `dc5f97d`, `3a773b0`, `ebd42d5` và comment Issue #1, #4, #5, #19, #20, #22. Các kỹ năng kỹ thuật 3 là giả định lập kế hoạch, chưa có bài đo riêng; cần PM xác nhận. Không xem là năng lực đã kiểm định.
 
+**Trâm (30/12/2026):** chưa tự xác nhận điểm 1–5; giữ nguyên sáu ô chưa tự chấm. Minh chứng đã có: các comment nhận việc #2, #6, #16–#18 và hồ sơ wireframe bổ sung. Các minh chứng này không đủ để tự suy ra điểm AI, backend, SQL hoặc QA. Cần tự chấm và PM xác nhận sau.
+
 Mỗi người thay “Chưa tự chấm” ở cột mình bằng 1–5 và thêm minh chứng ở mục này hoặc bình luận trong Issue tương ứng. Sau khi điền, nhóm trưởng đối chiếu điểm với độ khó WBS để chốt Skill Gap và người dự phòng trong tài liệu 03.
 
 ## 5. Quỹ giờ khả dụng
@@ -162,8 +164,12 @@ Vi dùng kịch bản dự kiến theo tải PERT từng tuần, tổng 192h r�
 | Cường | — | 0,75 | — | Chờ xác nhận |
 | Đô | — | 0,75 | — | Chờ xác nhận |
 | Dương | — | 0,75 | — | Chờ xác nhận |
-| Trâm | — | 0,75 | — | Chờ xác nhận |
+| Trâm | 161 (kịch bản dự kiến) | 0,75 | 120,75 | 119h theo PERT; tải 98,55%; còn 1,75h. 14h/tuần thông thường, hai mức tuần bận 10h và 11h; chưa chốt số tuần. |
 | Vi | 192 (dự kiến) | 0,75 | 144 | 112h theo PERT và lịch 12 tuần; 77,78% utilization; chờ kiểm chứng lịch cá nhân |
+
+### Cập nhật khả dụng của Trâm (30/12/2026)
+
+Trâm cung cấp mức 14 giờ/tuần và hai mức tuần bận 10h, 11h nhưng chưa chỉ rõ tuần nào. Kịch bản tạm để tính: 10 tuần × 14h + 10h + 11h = 161h rảnh; nhân 0,75 = 120,75h hiệu dụng. Không điền 14h vào từng dòng khi chưa biết vị trí hai tuần bận. Nếu chỉ dùng 14h cố định thì quỹ sẽ là 126h; đây là một kịch bản khác, không thay thế xác nhận tuần thực tế. Tải 119h tương đương 98,55% trong kịch bản có tuần bận; nhóm cần điều phối trước mốc #6/#16–#18/#22, không giao thêm nếu chưa chốt capacity. [Phân tích tuần và đề xuất](03_danh_gia_va_can_bang_nguon_luc.md).
 
 ## 6. Sổ kiểm tra nguồn lực thực tế
 

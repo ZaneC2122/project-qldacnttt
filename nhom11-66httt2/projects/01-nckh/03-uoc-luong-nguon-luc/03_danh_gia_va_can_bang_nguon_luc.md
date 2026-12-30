@@ -136,3 +136,27 @@ Với hệ số 0,70, quỹ 672 giờ thiếu 18 giờ nếu dùng hết dự ph
 3. R của từng Issue xác nhận phân chia hỗ trợ; PM cập nhật assignee/plan nếu cần.
 4. Dương xác minh nguồn dữ liệu; Đô đo yêu cầu compute/API; PM chốt hạn mức chi phí.
 5. Sau các xác nhận trên, thay Available Hours, tính lại Utilization, chốt lịch; đồng bộ Estimate/Start Date/Target Date trên GitHub Project và ma trận.
+
+
+## 8. Kiểm tra độ nhạy quỹ giờ Trâm — 30/12/2026
+
+Giữ nguyên bảng phân bổ 600h. Dữ liệu được cung cấp: 14h/tuần thông thường; hai mức tuần bận 10h và 11h, chưa gắn tuần. Mô hình kịch bản 10 tuần 14h + hai tuần bận (không coi là lịch đã kiểm chứng). Quỹ hiệu dụng Trâm = (140 + 10 + 11) × 0,75 = **120,75h**, tải 119/120,75 = **98,55%**, dư **1,75h**. Nếu các thành viên còn lại giữ giả định 144h/người thì nhóm có **696,75h**, dư **6,75h** sau 600h cơ sở và 90h dự phòng, thay vì 30h cũ. Không kết luận nhóm đủ giờ thực tế khi 4 người chưa xác nhận.
+
+| Tuần | Nhu cầu Trâm (h) | Dư nếu 14h rảnh → 10,5h hiệu dụng | Dư nếu 10h rảnh → 7,5h | Dư nếu 11h rảnh → 8,25h |
+|---:|---:|---:|---:|---:|
+| 1 | 6,07 | 4,43 | 1,43 | 2,18 |
+| 2 | 11,62 | -1,12 | -4,12 | -3,37 |
+| 3 | 14,01 | -3,51 | -6,51 | -5,76 |
+| 4 | 9,70 | 0,80 | -2,20 | -1,45 |
+| 5 | 8,50 | 2,00 | -1,00 | -0,25 |
+| 6 | 6,43 | 4,07 | 1,07 | 1,82 |
+| 7 | 10,26 | 0,24 | -2,76 | -2,01 |
+| 8 | 10,31 | 0,19 | -2,81 | -2,06 |
+| 9 | 12,60 | -2,10 | -5,10 | -4,35 |
+| 10 | 8,18 | 2,32 | -0,68 | 0,07 |
+| 11 | 10,02 | 0,48 | -2,52 | -1,77 |
+| 12 | 11,30 | -0,80 | -3,80 | -3,05 |
+
+Ngay trong tuần thường, tuần 2/3/9/12 vượt lần lượt 1,12/3,51/2,10/0,80 giờ. Tuần bận chưa xác định nên dùng cột độ nhạy để quyết định; không sửa Start/Target Date khi chưa biết tuần cụ thể. Cần PM chuyển phần review #6 sang Vi (nếu Vi xác nhận giờ trống), phối hợp Dương phần tích hợp Dashboard #17; chuẩn bị dàn ý slide #22 từ dữ liệu đã duyệt nhưng giữ bước kiểm thử/demo theo #20/#21. Không bỏ gói Should have khi chưa duyệt CR. Chỉ điều chuyển giờ thực hiện trong cùng Issue, giữ E toàn gói; kiểm tra utilization tuần của người nhận, không mặc định còn năng lực.
+
+**SPOF UI:** Trâm là R duy nhất #6/#16. Đề xuất Vi backup review luồng/QA (2h chuyển giao theo phần hỗ trợ hiện có), Cường hỗ trợ API contract và Dương backup biểu đồ (2h pair trên #17) nếu xác nhận kỹ năng và giờ; chưa tính thành cam kết thực tế. C11 chưa đạt do Skill Matrix chưa xác nhận đủ.

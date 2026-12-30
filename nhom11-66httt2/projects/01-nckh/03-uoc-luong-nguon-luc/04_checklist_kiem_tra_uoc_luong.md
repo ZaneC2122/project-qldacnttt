@@ -20,15 +20,15 @@
 
 ## C. Năng lực và cân bằng
 
-- [ ] **C09.** Cần từng người xác nhận giờ rảnh đã trừ lịch học, thi và lịch bận tại mục 5 tệp 01.
-- [ ] **C10.** Mô phỏng 144 giờ/người và hai bước chia việc. Tải cao nhất 88,2% toàn kỳ, đỉnh tuần của một người là 16,70 giờ. Chờ xác nhận giờ thực tế.
+- [ ] **C09.** Trâm đã cung cấp mức 14h/tuần, hai mức tuần bận 10h và 11h; chưa xác định số tuần, chưa đủ 5 người. Xem mục 5 tệp 01.
+- [ ] **C10.** Mô phỏng 144 giờ/người và hai bước chia việc. Tải cao nhất 88,2% toàn kỳ, đỉnh tuần của một người là 16,70 giờ. Bổ sung kịch bản Trâm 120,75h hiệu dụng, 98,55% tải, thiếu giờ ở một số tuần ngay cả khi dùng 14h; xem mục 8 tệp 03. Chờ xác nhận tuần bận và điều phối.
 
-- [ ] **C11.** Cần hoàn tất điểm tự chấm và minh chứng ở mục 4 tệp 01 trước khi xác nhận khoảng trống kỹ năng và người dự phòng ở mục 4 tệp 03.
+- [ ] **C11.** Trâm chưa tự xác nhận 6 điểm; Vi có điểm dự kiến, chưa kiểm định. Cần hoàn tất điểm tự chấm và minh chứng ở mục 4 tệp 01 trước khi xác nhận khoảng trống kỹ năng và người dự phòng ở mục 4 tệp 03.
 - [ ] **C12.** Đã đối chiếu hạn mức công bố và điều kiện sử dụng hai nguồn tham khảo. Cần [minh chứng thực tế tại mục 6](01_co_cau_va_nang_luc_nguon_luc.md#6-sổ-kiểm-tra-nguồn-lực-thực-tế) về dữ liệu mẫu, cấu hình máy, chạy thử, hạn mức tài khoản và chi phí nếu có.
 
 ## D. GitHub Projects và kỷ luật Git
 
 - [x] **C13.** Đã tải lại [Project](https://github.com/users/ZaneC2122/projects/2/views/1) và kiểm tra đủ 22 cặp Start Date/Target Date, 22 Estimate tổng 600 giờ và [5 hạn Milestone](https://github.com/ZaneC2122/project-qldacnttt/milestones). Không cộng dự phòng vào thẻ. Trạng thái được ghi riêng, không suy ra từ hạn.
 
-- [ ] **C14.** Có các commit [8ae75e7](https://github.com/ZaneC2122/project-qldacnttt/commit/8ae75e7) và [160ef1b](https://github.com/ZaneC2122/project-qldacnttt/commit/160ef1b) của Cường. Đô, Dương, Trâm và Vi cần tự xác nhận phần ước lượng của mình và có commit `[task03]` trong hồ sơ nguồn lực bằng tài khoản cá nhân.
+- [ ] **C14.** Có các commit [8ae75e7](https://github.com/ZaneC2122/project-qldacnttt/commit/8ae75e7) và [160ef1b](https://github.com/ZaneC2122/project-qldacnttt/commit/160ef1b) của Cường. Vi đã có các commit dc5f97d và ebd42d5; Trâm có bản cập nhật PERT/nguồn lực ngày 30/12, chỉ đánh dấu đạt khi kiểm chứng SHA commit cá nhân trên remote và đủ cả năm thành viên. Không tính commit sai scope.
 - [x] **C15.** Làm việc trên `nhom11-66httt2`. Các thay đổi giới hạn trong tài liệu Task 03 và phần đồng bộ Task 02, không sửa tệp gốc hoặc thêm tệp tạm vào bài nộp.
