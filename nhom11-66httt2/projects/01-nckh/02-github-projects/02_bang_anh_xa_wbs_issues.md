@@ -83,3 +83,20 @@ Estimate là giờ kế hoạch đã hiệu chỉnh theo mục tiêu 600 giờ. 
 | [#22](https://github.com/ZaneC2122/project-qldacnttt/issues/22) | Todo | 0/2 | 1 | [Xem](https://github.com/ZaneC2122/project-qldacnttt/issues/22#issuecomment-8187516275) | Đã nhận việc theo WBS; chỉ kiểm tra metadata, chờ thời điểm triển khai và đầu vào #20/#21. |
 
 **Tổng: 22/22 Issue rà trực tiếp; 2/49 AC đã tick (#1 và #2), 47/49 chưa tick; 21 comment.** 4 Done (#1, #2, #3, #6), 5 In Progress, 7 In Review, 6 Todo. 4 Issue Done đều còn AC chưa hoàn tất; cần người A review/phê duyệt theo TH2. Vi đã comment đủ 6 Issue được giao; không tự tick/phê duyệt thay A. Không đổi Estimate, baseline, trạng thái, assignee hoặc nội dung của thành viên khác. Ảnh Task 02 do PM quản lý (table_view, board_view, roadmap_view, issue_review_sample); không tạo ảnh mới ngoài phân công.
+
+
+## Rà soát bổ sung frontend/UI-UX — 30/12/2026
+
+- Đối chiếu tự động 22 dòng từ điển WBS, 22 dòng RACI và 22 dòng ma trận với Assignees live: 22 mã duy nhất, mỗi dòng đúng 1 A, ít nhất 1 R, tập R trùng tập assignee theo username của #1–#22. Quy ước `x.y ↔ 0.x.y`; CR #23 ngoài phạm vi. CR-000 ghi 22 gói. Đây là kết quả kiểm tra tài liệu cho #2, không phải phê duyệt của PM.
+- Bổ sung [wireframe UX/UI low-fidelity](minh-chung/06_wireframe_ui_ux.md) cho #6 (hai luồng, bốn loại màn hình, hai kích thước). Chờ BA/PM đối chiếu User Stories #5 và review.
+
+| Issue | Vai trò R | Giờ riêng / tổng gói | Mốc kế hoạch | Đầu ra / tình trạng kiểm chứng |
+|---|---|---:|---|---|
+| #2 | Change Control | 5/14 | 03–05/12/2026 | WBS/RACI/CR đủ 22 mã; đề nghị A nghiệm thu |
+| #6 | UX/UI | 20/24 | 11–20/12/2026 | Wireframe mục 1–4; đề nghị A nghiệm thu |
+| #16 | Form + Chat | 18/26 | 21–29/01/2027 | Đã có handoff; chưa chạy UI thật |
+| #17 | Dashboard | 16/40 | 28/12/2026–14/01/2027 | Thống nhất API với Dương; chưa đo <2s |
+| #18 | Giao diện Should have | 12/38 | 01–11/02/2027 | Chờ #15, #16, #17 và chốt lõi MVP |
+| #22 | Slide/visual | 10/32 | 17–21/02/2027 | Chờ #20/#21; rà bố cục slide và demo |
+
+Tổng 81h trực tiếp sáu Issue R và 38h hỗ trợ/họp = 119h; không đổi Estimate hoặc mốc baseline. Không tự đóng #16–#18/#22, không tick AC chức năng chưa triển khai.
