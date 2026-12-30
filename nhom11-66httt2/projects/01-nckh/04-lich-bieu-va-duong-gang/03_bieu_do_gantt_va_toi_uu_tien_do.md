@@ -119,8 +119,10 @@ Giả lập trên D lịch (không phải D_cap 92), #14 tăng từ 8→15 ngày
 
 **Khuyến nghị:** phối hợp cả hai có thể về 84 ngày toàn mạng (chuỗi kỹ thuật 83 có lag, LOE 84); kiểm tra #15, #16 chuyển nhánh găng và #20 hội tụ. Không thay baseline trước khi PM xác nhận năng lực tuần, chốt API, phân công bổ sung, kiểm thử hồi quy. Nếu không thể đáp ứng, trình CR lùi/cắt #13/#18 Should-have theo tiêu chí MVP (không tự xóa issue).
 
-## 4. Minh chứng GitHub Project cần hoàn thiện
+## 4. Minh chứng GitHub Project
 
-- [Roadmap Project](https://github.com/users/ZaneC2122/projects/2/views/1): các ngày baseline giữ nguyên; cập nhật sau khi PM duyệt. [Ảnh roadmap lịch sử Task 02](../02-github-projects/images/roadmap_view.png) chỉ là minh chứng trước đây, **không phải** ảnh baseline Task 04 mới.
-- Tạo nhãn repository `critical-path` màu `B60205` nếu chưa tồn tại, gắn 13 Issue của CP sản phẩm #1 → #5 → #7 → #8 → #9 → #10 → #11 → #12 → #14 → #16 → #20 → #21 → #22 sau khi PM chấp nhận tiêu chí. Không gắn #4 (LOE) và không gắn #15 khi chưa chuyển găng.
-- Chụp ảnh Roadmap live với Start/Target, milestone, nhãn/đường găng và lưu `images/roadmap_baseline.png` trong thư mục này. Chưa có ảnh thật, không thay bằng ảnh giả hoặc đổi tên ảnh cũ. S13 còn mở.
+[Roadmap theo ngày bắt đầu và ngày kết thúc](https://github.com/users/ZaneC2122/projects/2/views/3). Ảnh ghi nhận lịch 84 ngày. Kịch bản 92 ngày ở trên vẫn đang chờ quyết định của PM.
+
+![Roadmap baseline của Nhóm 11](images/roadmap_baseline.png)
+
+[13 issue có nhãn critical-path](https://github.com/ZaneC2122/project-qldacnttt/issues?q=is%3Aissue%20label%3Acritical-path) tương ứng với chuỗi sản phẩm ở mục 3. #4 thuộc nhánh LOE, #15 có TF bằng 2 ngày ở lịch cơ sở.

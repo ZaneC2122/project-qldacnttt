@@ -16,4 +16,4 @@ Căn cứ [Task 02 WBS–Issue](../02-github-projects/02_bang_anh_xa_wbs_issues.
 | [02_mang_cong_viec_va_duong_gang_cpm.md](02_mang_cong_viec_va_duong_gang_cpm.md) | AON, CPM tiến/lùi, TF/FF, đường găng hai mô hình |
 | [03_bieu_do_gantt_va_toi_uu_tien_do.md](03_bieu_do_gantt_va_toi_uu_tien_do.md) | Gantt, due date, Z-score, FT/crash, baseline |
 | [04_checklist_kiem_tra_lich_bieu.md](04_checklist_kiem_tra_lich_bieu.md) | S01–S15, bảo lưu kiểm tra của BA/QA và các phần chưa đạt |
-| `images/roadmap_baseline.png` | Chờ ảnh thật Project sau khi cập nhật nhãn critical-path |
+| [Ảnh Roadmap](images/roadmap_baseline.png) | Lịch cơ sở 84 ngày trên GitHub Project |

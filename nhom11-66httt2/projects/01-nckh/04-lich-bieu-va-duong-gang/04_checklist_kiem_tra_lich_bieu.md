@@ -16,8 +16,8 @@
 | S10 | [x] | Gantt Mermaid và bảng 22 Start/Target theo lịch hiện tại, 13 crit. |
 | S11 | [x] | Kịch bản trễ 7 ngày, FS−4, crash D=11, chi phí, rework, CP mới, tải nhân sự. |
 | S12 | [ ] | Baseline hiện tại 84 ngày và 5 due date milestone khớp; capacity thử 92 ngày, PM chưa duyệt tái cân bằng. |
-| S13 | [ ] | Ngày hiện tại khớp 22/22 theo QA 29/12, nhưng chưa cập nhật label critical-path và chưa có ảnh roadmap_baseline.png live. |
-| S14 | [ ] | Cần commit [task04] cá nhân của từng người; chưa xác nhận tất cả trên GitHub. |
+| S13 | [x] | QA ngày 29/12 đã đối chiếu ngày của 22 gói. Đã bổ sung [ảnh Roadmap](images/roadmap_baseline.png) và kiểm tra trên GitHub đủ 13 nhãn critical-path trùng chuỗi sản phẩm trong tệp 03. |
+| S14 | [ ] | Đã xác minh Cường (87800ba), Vi (960ab2d) và Trâm (35bd9f1). Đô và Dương cần tự commit phần rà soát thời lượng và phụ thuộc của các gói mình phụ trách. |
 | S15 | [ ] | Bản chỉnh sửa giới hạn thư mục nhóm; PM xác nhận diff toàn nhánh sau khi push, không main, không force push, không file rác. |
 
 ## Minh chứng lịch sử QA (29/12/2026; bảo lưu)
