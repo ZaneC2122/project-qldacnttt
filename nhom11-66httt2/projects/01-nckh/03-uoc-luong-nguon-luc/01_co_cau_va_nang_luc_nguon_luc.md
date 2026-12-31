@@ -119,16 +119,16 @@ Quy ước: 1 = mới làm quen, 2 = cơ bản, 3 = tự làm được việc v�
 
 | Kỹ năng | Cường | Đô | Dương | Trâm | Vi | Minh chứng cần ghi |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Repo, issue, kế hoạch đã làm |
-| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Mã hoặc bài tập liên quan |
-| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | API, kiểm thử hoặc triển khai đã làm |
-| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Schema, pipeline hoặc dữ liệu đã làm |
-| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (dự kiến) | Wireframe, giao diện hoặc biểu đồ |
-| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 4 (dự kiến) | Test case, báo cáo hoặc khảo sát |
+| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 (tự đánh giá dự kiến) | Repo, issue, kế hoạch đã làm |
+| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 (tự đánh giá dự kiến) | Mã hoặc bài tập liên quan |
+| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 (tự đánh giá dự kiến) | API, kiểm thử hoặc triển khai đã làm |
+| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (tự đánh giá dự kiến) | Schema, pipeline hoặc dữ liệu đã làm |
+| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (tự đánh giá dự kiến) | Wireframe, giao diện hoặc biểu đồ |
+| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (tự đánh giá dự kiến) | Test case, báo cáo hoặc khảo sát |
 
 ### Hướng dẫn thành viên hoàn tất
 
-**Vi (29/12/2026):** điểm dự kiến 3/3/3/3/3/4 theo thứ tự trên, được Vi đồng ý dùng mức trung bình hợp lý để lập kế hoạch. Minh chứng Git/QA: commit `22d90fc`, `a47e0f6`, `dc5f97d`, `3a773b0`, `ebd42d5` và comment Issue #1, #4, #5, #19, #20, #22. Các kỹ năng kỹ thuật 3 là giả định lập kế hoạch, chưa có bài đo riêng; cần PM xác nhận. Không xem là năng lực đã kiểm định.
+**Vi (cập nhật 31/12/2026):** tự đánh giá dự kiến 2/2/2/3/3/3, phù hợp BA/QA. Căn cứ: đã thực hành Git/GitHub, Python/AI, PHP/Laravel/API ở mức cơ bản; SQL Server, giao diện và viết báo cáo/QA ở mức trung bình. Minh chứng tại dự án: commit `22d90fc`, `a47e0f6`, `dc5f97d`, `3a773b0`, `ebd42d5` và comment #1, #4, #5, #19, #20, #22. Đây là tự đánh giá lập kế hoạch, không phải kết quả kiểm định kỹ năng kỹ thuật; PM cần xác nhận.
 
 **Trâm (30/12/2026):** chưa tự xác nhận điểm 1–5; giữ nguyên sáu ô chưa tự chấm. Minh chứng đã có: các comment nhận việc #2, #6, #16–#18 và hồ sơ wireframe bổ sung. Các minh chứng này không đủ để tự suy ra điểm AI, backend, SQL hoặc QA. Cần tự chấm và PM xác nhận sau.
 
@@ -142,22 +142,22 @@ Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ s
 
 ### Xác nhận cá nhân trên nhánh nhóm
 
-Vi dùng kịch bản dự kiến theo tải PERT từng tuần, tổng 192h rảnh (16h/tuần bình quân), không phải lịch rảnh đã đo. Căn cứ bảng ngày trong [05_lich_va_ngan_sach_12_tuan.md](05_lich_va_ngan_sach_12_tuan.md). Điền giờ rảnh từng tuần sau khi trừ học, thi và việc riêng. Ghi thêm Issue, O/M/P hoặc phần hỗ trợ và căn cứ ước lượng.
+Vi chọn kịch bản 12 tuần ngày 31/12/2026: 16, 18, 16, 20, 12, 18, 16, 14, 12, 14, 16, 20 giờ rảnh (192h tổng, 16h/tuần bình quân). Đây là lịch dự kiến cần đối chiếu lịch học/thi, không phải lịch rảnh đã đo. Căn cứ bảng ngày trong [05_lich_va_ngan_sach_12_tuan.md](05_lich_va_ngan_sach_12_tuan.md). Điền giờ rảnh từng tuần sau khi trừ học, thi và việc riêng. Ghi thêm Issue, O/M/P hoặc phần hỗ trợ và căn cứ ước lượng.
 
 | Tuần | Ngày | Cường | Đô | Dương | Trâm | Vi |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 30/11–06/12 | — | — | 21 | — | 18 (dự kiến) |
-| 2 | 07/12–13/12 | — | — | 21 | — | 19 (dự kiến) |
-| 3 | 14/12–20/12 | — | — | 21 | — | 13 (dự kiến) |
-| 4 | 21/12–27/12 | — | — | 21 | — | 19 (dự kiến) |
-| 5 | 28/12–03/01 | — | — | 21 | — | 11 (dự kiến) |
-| 6 | 04/01–10/01 | — | — | 21 | — | 21 (dự kiến) |
-| 7 | 11/01–17/01 | — | — | 21 | — | 17 (dự kiến) |
-| 8 | 18/01–24/01 | — | — | 21 | — | 13 (dự kiến) |
-| 9 | 25/01–31/01 | — | — | 21 | — | 11 (dự kiến) |
-| 10 | 01/02–07/02 | — | — | 21 | — | 12 (dự kiến) |
-| 11 | 08/02–14/02 | — | — | 21 | — | 14 (dự kiến) |
-| 12 | 15/02–21/02 | — | — | 21 | — | 24 (dự kiến) |
+| 1 | 30/11–06/12 | — | — | 21 | — | 16 (dự kiến) |
+| 2 | 07/12–13/12 | — | — | 21 | — | 18 (dự kiến) |
+| 3 | 14/12–20/12 | — | — | 21 | — | 16 (dự kiến) |
+| 4 | 21/12–27/12 | — | — | 21 | — | 20 (dự kiến) |
+| 5 | 28/12–03/01 | — | — | 21 | — | 12 (dự kiến) |
+| 6 | 04/01–10/01 | — | — | 21 | — | 18 (dự kiến) |
+| 7 | 11/01–17/01 | — | — | 21 | — | 16 (dự kiến) |
+| 8 | 18/01–24/01 | — | — | 21 | — | 14 (dự kiến) |
+| 9 | 25/01–31/01 | — | — | 21 | — | 12 (dự kiến) |
+| 10 | 01/02–07/02 | — | — | 21 | — | 14 (dự kiến) |
+| 11 | 08/02–14/02 | — | — | 21 | — | 16 (dự kiến) |
+| 12 | 15/02–21/02 | — | — | 21 | — | 20 (dự kiến) |
 
 | Thành viên | Tổng giờ rảnh | Hệ số dự kiến | Giờ hiệu dụng | Issue và căn cứ |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Mỗi người điền cấu hình thực tế. Nếu dùng đồ họa tích h�
 
 | Phụ trách | Kiểm tra trước khi nghiệm thu | Bằng chứng cần ghi vào Issue | Trạng thái |
 | --- | --- | --- | --- |
-| Dương · #8, #9 | Thử 5 hồ sơ, kiểm tra quyền tái sử dụng và kích thước sau lọc | URL, giấy phép và ngày lấy từng nguồn, số MB, phút/hồ sơ, kết quả nạp và phục hồi | [20 mẫu và kết quả phục hồi](../02-github-projects/minh-chung/08_du_lieu.md), chờ Vi rà soát |
+| Dương · #8, #9 | Thử 5 hồ sơ, kiểm tra quyền tái sử dụng và kích thước sau lọc | URL, giấy phép và ngày lấy từng nguồn, số MB, phút/hồ sơ, kết quả nạp và phục hồi | [20 mẫu và kết quả phục hồi](../02-github-projects/minh-chung/08_du_lieu.md); QA 31/12 đối chiếu 5 mẫu và chạy lại seed cục bộ thành công; còn thiếu dải thu nhập/xu hướng, thời gian biên tập và PM duyệt lược đồ |
 | Đô · #10 | Dựng chỉ mục trên máy thử, đo tài nguyên | Cấu hình, số bản ghi, RAM cao nhất, dung lượng chỉ mục và thời gian truy vấn | Chưa đo |
 | Đô và Vi · #12, #19, #20 | Kiểm tra hạn mức, chạy thử câu hỏi và đếm token | Tên mô hình, hạn mức thực, lượt thành công, token thực dùng và số lần bị giới hạn. Che khóa API | Chưa có nhật ký |
 | Trâm và Cường · #16, #21 | Kiểm tra thư viện và chạy lại demo sau khi khởi động lại | Phiên bản, giấy phép, URL demo, số giờ dịch vụ còn lại, kết quả phục hồi | Chưa chạy thử |
@@ -221,21 +221,21 @@ E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi)
 
 | Tuần | PERT phân bổ (h) | Giờ rảnh dự kiến (h) | Hiệu dụng (h, FF=0,75) | Utilization |
 |---:|---:|---:|---:|---:|
-| 1 | 10.43 | 18 | 13.50 | 77.26% |
-| 2 | 11.11 | 19 | 14.25 | 77.96% |
-| 3 | 7.66 | 13 | 9.75 | 78.56% |
-| 4 | 11.20 | 19 | 14.25 | 78.60% |
-| 5 | 6.40 | 11 | 8.25 | 77.58% |
-| 6 | 12.51 | 21 | 15.75 | 79.43% |
-| 7 | 9.78 | 17 | 12.75 | 76.71% |
-| 8 | 7.74 | 13 | 9.75 | 79.38% |
-| 9 | 6.17 | 11 | 8.25 | 74.79% |
-| 10 | 6.95 | 12 | 9.00 | 77.22% |
-| 11 | 8.25 | 14 | 10.50 | 78.57% |
-| 12 | 13.80 | 24 | 18.00 | 76.67% |
+| 1 | 10.43 | 16 | 12.00 | 86.92% |
+| 2 | 11.11 | 18 | 13.50 | 82.30% |
+| 3 | 7.66 | 16 | 12.00 | 63.83% |
+| 4 | 11.20 | 20 | 15.00 | 74.67% |
+| 5 | 6.40 | 12 | 9.00 | 71.11% |
+| 6 | 12.51 | 18 | 13.50 | 92.67% |
+| 7 | 9.78 | 16 | 12.00 | 81.50% |
+| 8 | 7.74 | 14 | 10.50 | 73.71% |
+| 9 | 6.17 | 12 | 9.00 | 68.56% |
+| 10 | 6.95 | 14 | 10.50 | 66.19% |
+| 11 | 8.25 | 16 | 12.00 | 68.75% |
+| 12 | 13.80 | 20 | 15.00 | 92.00% |
 | Tổng | 112,00 | 192 | 144,00 | 77,78% |
 
-Điều chỉnh quỹ giờ dự kiến theo tải, không thay O/M/P hoặc Estimate của nhóm. Tuần 12 cao nhất 13,80h PERT, bố trí 24h rảnh để có 18h hiệu dụng. Các tuần đều không quá tải; cần Vi đối chiếu với lịch học thật và PM chốt.
+Điều chỉnh quỹ giờ dự kiến theo tải, không thay O/M/P hoặc Estimate của nhóm. Tuần 12 cao nhất 13,80h PERT, bố trí 20h rảnh để có 15h hiệu dụng. Tuần 1, 6, 12 cận biên (>85%); không tuần nào vượt 100% trong kịch bản. Không giao thêm việc ở tuần cận biên; cần Vi đối chiếu lịch học thật và PM chốt.
 
 ### C12 — kiểm tra kế hoạch API, chi phí, dữ liệu và khảo sát
 
@@ -243,10 +243,20 @@ E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi)
 |---|---|---|
 | Hạn mức LLM API | 100 lượt, 150.000 token vào, 50.000 token ra; tổng 200.000 token | Chưa chạy thử; Đô phối hợp Vi ghi thời gian, model, request thành công/429, token vào/ra và log (không chứa API key). Chia theo ngày nếu chạm giới hạn. |
 | Chi phí | 34.500.000 VNĐ nhân công quy đổi gồm 15% dự phòng; kịch bản trả phí API/hosting thêm 130.000 VNĐ | Chưa có hóa đơn/hạn mức tài khoản xác nhận; không ghi nhận chi thực tế giả định. |
-| Mẫu dữ liệu | Đối chiếu 5 mẫu với Dương: nguồn, năm, giấy phép, dung lượng và trường bắt buộc | Chưa nhận bộ mẫu; chỉ công nhận đạt khi truy vết đủ nguồn và không có dữ liệu cá nhân trái phép. |
+| Mẫu dữ liệu | Đối chiếu 5 mẫu với Dương: nguồn, năm, giấy phép, dung lượng và trường bắt buộc | Đã nhận bộ 20 nghề của Dương; đối chiếu 5 mẫu với nguồn công khai và chạy lại seed thành công trong môi trường QA. Xem kết quả dưới bảng; chưa chốt C12 toàn nhóm. |
 | Khảo sát | Hai đối tượng THPT/SV; truy vết HM–US–WBS (#5) | Chờ phiếu phản hồi thực tế/kết quả tổng hợp; không tạo số liệu khảo sát giả. |
 
-Đã tìm trong nhánh nhom11-66httt2: thư mục 01-pham-vi-du-an chỉ có 5 tài liệu phạm vi/WBS/RACI/thay đổi; 03-uoc-luong-nguon-luc chỉ có tài liệu kế hoạch, PERT, cân bằng, checklist và lịch/ngân sách. Issue #8 và #9 có comment nhận việc và liên kết commit c7a5fa18 nhưng chưa thấy link bộ dữ liệu mẫu/seed chạy thật; #12 chưa có comment hoặc log token/quota/chi phí. Các tài liệu hiện có là căn cứ dự toán, chưa phải kết quả đo. C12 giữ trạng thái chưa đạt minh chứng; sau khi nhận log, mẫu và khảo sát, ghi link và ngày xác nhận rồi đề nghị PM cập nhật checklist. Refs #1, #4, #5, #19, #20, #22.
+**Cập nhật kiểm tra 31/12/2026:** nguồn dữ liệu Dương tại [08_du_lieu.md](../02-github-projects/minh-chung/08_du_lieu.md), [nghe.csv](../02-github-projects/minh-chung/nghe.csv), [seed.py](../02-github-projects/minh-chung/seed.py), commit [0e03072](https://github.com/ZaneC2122/project-qldacnttt/commit/0e03072), [comment #9](https://github.com/ZaneC2122/project-qldacnttt/issues/9#issuecomment-8222976652). Đã mở trực tiếp [phụ lục QĐ 34/2020/QĐ-TTg](https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/11/34-2.pdf) và so sánh 5 dòng CSV với trang in (PDF bắt đầu ở trang in 93). Nhãn kỹ năng là nhãn phân loại của nhóm, không phải số liệu thống kê gốc.
+
+| Mẫu | Mã nhóm | Trang in / trang PDF | Kết quả truy vết |
+|---|---|---|---|
+| Chuyên gia quảng cáo | 2431 | 93 / 1 | Khớp tên, nhóm; nhãn lập chiến dịch hợp lý |
+| Chuyên viên liên hệ báo chí | 2432 | 94 / 2 | Khớp nội dung nghề, tên CSV rút gọn; nhãn truyền thông phù hợp |
+| Thanh tra hải quan | 2441 | 97 / 5 | Khớp tên, nhóm; nhãn kiểm tra hồ sơ là phân loại nội bộ |
+| Kỹ sư phần mềm | 2512 | 106 / 14 | Khớp tên, nhóm; nhãn lập trình phù hợp |
+| Kiến trúc sư trang web | 2513 | 107 / 15 | Khớp tên, nhóm; nhãn thiết kế hệ thống là phân loại nội bộ |
+
+Kiểm thử độc lập bằng bản sao tạm của CSV/seed trong môi trường QA (Python/SQLite RAM, không kết nối CSDL nhóm): exit code 0; hai lượt upsert=20, 20 nghề sau nạp lại; các assert từ chối bản ghi trùng/khóa ngoại sai/tin nhắn thiếu phiên và phục hồi SQL đều qua. CSV 1.265 byte, DB 61.440 byte; 1.000 lượt lọc cục bộ thử 11,11 ms; kết quả nhóm 2512 có 2 nhãn lập trình, 1 thiết kế hệ thống, growth rỗng. Đây không phải kết quả đo máy cá nhân hoặc API/UI thật. Dữ liệu không chứa thông tin cá nhân; thiếu dải thu nhập, chuỗi tăng trưởng, thời gian biên tập thực tế và phê duyệt lược đồ #8. Chưa có log API/quota/token/chi phí hoặc khảo sát thật; C12 giữ chưa đạt tổng thể. Không tick AC thay A. Refs #4, #5, #9, #19, #20.
 
 ### Dương · Xác nhận ngày 30/12/2026 · #4
 
