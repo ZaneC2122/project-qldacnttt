@@ -196,7 +196,7 @@ Mỗi người điền cấu hình thực tế. Nếu dùng đồ họa tích h�
 Năm thành viên xác nhận kỹ năng và giờ rảnh trong mục 4–5 theo [yêu cầu tại Issue #4](https://github.com/ZaneC2122/project-qldacnttt/issues/4#issuecomment-7864654524). Sau khi có minh chứng ở mục 6, nhóm trưởng tính lại tải từng tuần, cập nhật các khoản phát sinh và đối chiếu [checklist Task 03](04_checklist_kiem_tra_uoc_luong.md). Nếu thay đổi ước lượng hoặc lịch, cập nhật cả báo cáo PERT, ma trận WBS và GitHub Project.
 
 
-## 7. Đối chiếu PERT và minh chứng BA/QA — Vi1004 (29/12/2026)
+### Vi · Xác nhận ngày 31/12/2026 · #4
 
 Đối chiếu bảng 02 của Task 03 bằng E = (O + 4M + P)/6, σ = (P − O)/6. Sai khác dưới 0,01h do O/M/P đã làm tròn 2 chữ số.
 
