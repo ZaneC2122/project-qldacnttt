@@ -211,28 +211,6 @@ Năm thành viên xác nhận kỹ năng và giờ rảnh trong mục 4–5 theo
 
 E trên là tổng nỗ lực gói (không phải toàn bộ giờ cá nhân Vi). Giữ nguyên phân bổ sau cân bằng 112h. Với giả định 12 tuần × 16h × 0,75 = 144h, utilization = 112/144 × 100% = 77,78% (tối ưu theo TH3). Mức giờ rảnh tối thiểu trung bình để không quá tải = 112/(12 × 0,75) = 12,44h/tuần; chưa phải giờ rảnh thực tế. Tuần 12 cần 13,80h hiệu dụng (18,40h rảnh). Đã điền kịch bản điểm kỹ năng và quỹ giờ dự kiến của Vi tại mục 4–5. Chưa xác nhận lịch thực tế; không tick C09–C11 trước khi đủ dữ liệu cả nhóm.
 
-
-
-**Kiểm tra tải Vi theo tuần (kịch bản dự kiến):**
-
-| Tuần | PERT phân bổ (h) | Giờ rảnh dự kiến (h) | Hiệu dụng (h, FF=0,75) | Utilization |
-|---:|---:|---:|---:|---:|
-| 1 | 10.43 | 16 | 12.00 | 86.92% |
-| 2 | 11.11 | 18 | 13.50 | 82.30% |
-| 3 | 7.66 | 16 | 12.00 | 63.83% |
-| 4 | 11.20 | 20 | 15.00 | 74.67% |
-| 5 | 6.40 | 12 | 9.00 | 71.11% |
-| 6 | 12.51 | 18 | 13.50 | 92.67% |
-| 7 | 9.78 | 16 | 12.00 | 81.50% |
-| 8 | 7.74 | 14 | 10.50 | 73.71% |
-| 9 | 6.17 | 12 | 9.00 | 68.56% |
-| 10 | 6.95 | 14 | 10.50 | 66.19% |
-| 11 | 8.25 | 16 | 12.00 | 68.75% |
-| 12 | 13.80 | 20 | 15.00 | 92.00% |
-| Tổng | 112,00 | 192 | 144,00 | 77,78% |
-
-Điều chỉnh quỹ giờ dự kiến theo tải, không thay O/M/P hoặc Estimate của nhóm. Tuần 12 cao nhất 13,80h PERT, bố trí 20h rảnh để có 15h hiệu dụng. Tuần 1, 6, 12 cận biên (>85%); không tuần nào vượt 100% trong kịch bản. Không giao thêm việc ở tuần cận biên; cần Vi đối chiếu lịch học thật và PM chốt.
-
 ### C12 — kiểm tra kế hoạch API, chi phí, dữ liệu và khảo sát
 
 | Minh chứng | Giá trị kế hoạch đối chiếu | Kết quả thực tế / hành động |
