@@ -107,3 +107,35 @@ Bốn issue Done hiện có 8/9 AC được đánh dấu (#1: 2/2, #2: 3/3, #3: 
 ***
 
 [Minh chứng dữ liệu #8, #9 và thử nghiệm cho #13, #17](minh-chung/08_du_lieu.md) · Chờ review lược đồ và bộ mẫu. Pipeline định kỳ và dashboard chưa nghiệm thu.
+
+
+## QA BA/QA — Vi1004 (31/12/2026)
+
+Rà trực tiếp danh sách Issues #1–#22 qua GitHub, đối chiếu ma trận trên: 22/22 mã WBS, tập Assignee/R, Milestone và Depends on khớp; #23 CR ngoài phạm vi, #24/#25 không nằm trong WBS 22 gói, không tự ánh xạ hoặc thay đổi phạm vi. Bảng này là ảnh chụp trạng thái Open/Closed, AC và comment tại lượt kiểm tra, không suy ra trạng thái Project hay phê duyệt từ việc tick. Estimate/Start/Target giữ nguyên dữ liệu baseline; chưa tải lại trường custom Project trong lượt này.
+
+| Issue | Trạng thái Issue | AC tick/tổng | Số comment tại thời điểm kiểm tra | Kết quả QA / điều kiện còn thiếu |
+|---|---|---:|---:|---|
+| [#1](https://github.com/ZaneC2122/project-qldacnttt/issues/1) | Closed | 2/2 | 2 | 2/2 AC, chưa thấy comment A phê duyệt. |
+| [#2](https://github.com/ZaneC2122/project-qldacnttt/issues/2) | Closed | 3/3 | 4 | 3/3 AC, chưa thấy quyết định A. |
+| [#3](https://github.com/ZaneC2122/project-qldacnttt/issues/3) | Closed | 1/2 | 0 | 1/2 AC, còn tiêu chí commit đủ thành viên. |
+| [#4](https://github.com/ZaneC2122/project-qldacnttt/issues/4) | Open | 0/2 | 6 | Có xác nhận Dương và Trâm; thiếu biên bản/sổ rủi ro đầy đủ. |
+| [#5](https://github.com/ZaneC2122/project-qldacnttt/issues/5) | Open | 0/2 | 1 | Chưa có khảo sát thật; #24/#25 chưa có kết quả. |
+| [#6](https://github.com/ZaneC2122/project-qldacnttt/issues/6) | Closed | 2/2 | 2 | Có wireframe, 2/2 AC; cần A xác nhận. |
+| [#7](https://github.com/ZaneC2122/project-qldacnttt/issues/7) | Open | 0/2 | 0 | Chờ bằng chứng duyệt kiến trúc. |
+| [#8](https://github.com/ZaneC2122/project-qldacnttt/issues/8) | Open | 3/3 | 2 | Có ERD và seed thử; 3/3 AC tự đánh dấu; chờ PM duyệt lược đồ. |
+| [#9](https://github.com/ZaneC2122/project-qldacnttt/issues/9) | Open | 2/3 | 2 | 20 nghề, seed, 5 mẫu QA đối chiếu; thiếu dải thu nhập và duyệt #8. |
+| [#10](https://github.com/ZaneC2122/project-qldacnttt/issues/10) | Open | 0/2 | 0 | Chưa có log chỉ mục RAG. |
+| [#11](https://github.com/ZaneC2122/project-qldacnttt/issues/11) | Open | 0/2 | 0 | Chưa có log tool. |
+| [#12](https://github.com/ZaneC2122/project-qldacnttt/issues/12) | Open | 0/2 | 0 | Chưa có log API/token. |
+| [#13](https://github.com/ZaneC2122/project-qldacnttt/issues/13) | Open | 0/3 | 2 | Có thử upsert SQLite, chưa có pipeline định kỳ thật. |
+| [#14](https://github.com/ZaneC2122/project-qldacnttt/issues/14) | Open | 0/2 | 0 | Chưa có API chạy thật được xác nhận. |
+| [#15](https://github.com/ZaneC2122/project-qldacnttt/issues/15) | Open | 0/2 | 0 | Chưa có HTTP 400/429. |
+| [#16](https://github.com/ZaneC2122/project-qldacnttt/issues/16) | Open | 0/2 | 2 | Có handoff UI, chưa chạy thử. |
+| [#17](https://github.com/ZaneC2122/project-qldacnttt/issues/17) | Open | 0/3 | 4 | Có truy vấn mẫu SQLite, chưa có đo UI/API hoặc xu hướng. |
+| [#18](https://github.com/ZaneC2122/project-qldacnttt/issues/18) | Open | 0/2 | 2 | Chờ triển khai Should-have. |
+| [#19](https://github.com/ZaneC2122/project-qldacnttt/issues/19) | Open | 0/2 | 1 | Chờ Test Case/Golden Set thực tế theo phạm vi. |
+| [#20](https://github.com/ZaneC2122/project-qldacnttt/issues/20) | Open | 0/2 | 1 | Chờ kiểm thử tích hợp thật. |
+| [#21](https://github.com/ZaneC2122/project-qldacnttt/issues/21) | Open | 0/2 | 0 | Chờ demo đã kiểm tra. |
+| [#22](https://github.com/ZaneC2122/project-qldacnttt/issues/22) | Open | 0/2 | 2 | Chỉ kiểm tra metadata WBS, chưa triển khai đồ án. |
+
+Tổng: 13/49 AC được đánh dấu, 36 chưa tick; 33 comment; 4 Closed (#1,#2,#3,#6) và 18 Open. Vi đã nhận việc 6/6 Issue được giao. So với snapshot 29/12, dữ liệu #8/#9 và wireframe #6 đã bổ sung; [bằng chứng C12 5 mẫu](../03-uoc-luong-nguon-luc/01_co_cau_va_nang_luc_nguon_luc.md) ghi kết quả đối chiếu nguồn và seed cục bộ. Không xác nhận đã nghiệm thu, không tick thay A, không thay Issue hoặc tài liệu của đồng đội. Refs #1, #4, #5, #19, #20, #22.
