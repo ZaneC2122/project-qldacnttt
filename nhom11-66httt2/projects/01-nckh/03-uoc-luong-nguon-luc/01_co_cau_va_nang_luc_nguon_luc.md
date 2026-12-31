@@ -119,16 +119,14 @@ Quy ước: 1 = mới làm quen, 2 = cơ bản, 3 = tự làm được việc v�
 
 | Kỹ năng | Cường | Đô | Dương | Trâm | Vi | Minh chứng cần ghi |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 (tự đánh giá dự kiến) | Repo, issue, kế hoạch đã làm |
-| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 (tự đánh giá dự kiến) | Mã hoặc bài tập liên quan |
-| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 (tự đánh giá dự kiến) | API, kiểm thử hoặc triển khai đã làm |
-| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (tự đánh giá dự kiến) | Schema, pipeline hoặc dữ liệu đã làm |
-| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (tự đánh giá dự kiến) | Wireframe, giao diện hoặc biểu đồ |
-| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 (tự đánh giá dự kiến) | Test case, báo cáo hoặc khảo sát |
+| PM, lập kế hoạch, Git/GitHub | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 | Repo, issue, kế hoạch đã làm |
+| Python / AI / RAG / đánh giá LLM | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 | Mã hoặc bài tập liên quan |
+| Backend / API / bảo mật | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 2 | API, kiểm thử hoặc triển khai đã làm |
+| SQL / xử lý và kiểm chứng dữ liệu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 | Schema, pipeline hoặc dữ liệu đã làm |
+| Frontend / UX / trực quan hóa | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 | Wireframe, giao diện hoặc biểu đồ |
+| QA / viết báo cáo / nghiên cứu | Chưa tự chấm | Chưa tự chấm | 5 | Chưa tự chấm | 3 | Test case, báo cáo hoặc khảo sát |
 
 ### Hướng dẫn thành viên hoàn tất
-
-**Vi (cập nhật 31/12/2026):** tự đánh giá dự kiến 2/2/2/3/3/3, phù hợp BA/QA. Căn cứ: đã thực hành Git/GitHub, Python/AI, PHP/Laravel/API ở mức cơ bản; SQL Server, giao diện và viết báo cáo/QA ở mức trung bình. Minh chứng tại dự án: commit `22d90fc`, `a47e0f6`, `dc5f97d`, `3a773b0`, `ebd42d5` và comment #1, #4, #5, #19, #20, #22. Đây là tự đánh giá lập kế hoạch, không phải kết quả kiểm định kỹ năng kỹ thuật; PM cần xác nhận.
 
 **Trâm (30/12/2026):** chưa tự xác nhận điểm 1–5; giữ nguyên sáu ô chưa tự chấm. Minh chứng đã có: các comment nhận việc #2, #6, #16–#18 và hồ sơ wireframe bổ sung. Các minh chứng này không đủ để tự suy ra điểm AI, backend, SQL hoặc QA. Cần tự chấm và PM xác nhận sau.
 
@@ -142,22 +140,20 @@ Quỹ hiệu dụng = tổng giờ rảnh × hệ số tập trung. Với hệ s
 
 ### Xác nhận cá nhân trên nhánh nhóm
 
-Vi chọn kịch bản 12 tuần ngày 31/12/2026: 16, 18, 16, 20, 12, 18, 16, 14, 12, 14, 16, 20 giờ rảnh (192h tổng, 16h/tuần bình quân). Đây là lịch dự kiến cần đối chiếu lịch học/thi, không phải lịch rảnh đã đo. Căn cứ bảng ngày trong [05_lich_va_ngan_sach_12_tuan.md](05_lich_va_ngan_sach_12_tuan.md). Điền giờ rảnh từng tuần sau khi trừ học, thi và việc riêng. Ghi thêm Issue, O/M/P hoặc phần hỗ trợ và căn cứ ước lượng.
-
 | Tuần | Ngày | Cường | Đô | Dương | Trâm | Vi |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 30/11–06/12 | — | — | 21 | — | 16 (dự kiến) |
-| 2 | 07/12–13/12 | — | — | 21 | — | 18 (dự kiến) |
-| 3 | 14/12–20/12 | — | — | 21 | — | 16 (dự kiến) |
-| 4 | 21/12–27/12 | — | — | 21 | — | 20 (dự kiến) |
-| 5 | 28/12–03/01 | — | — | 21 | — | 12 (dự kiến) |
-| 6 | 04/01–10/01 | — | — | 21 | — | 18 (dự kiến) |
-| 7 | 11/01–17/01 | — | — | 21 | — | 16 (dự kiến) |
-| 8 | 18/01–24/01 | — | — | 21 | — | 14 (dự kiến) |
-| 9 | 25/01–31/01 | — | — | 21 | — | 12 (dự kiến) |
-| 10 | 01/02–07/02 | — | — | 21 | — | 14 (dự kiến) |
-| 11 | 08/02–14/02 | — | — | 21 | — | 16 (dự kiến) |
-| 12 | 15/02–21/02 | — | — | 21 | — | 20 (dự kiến) |
+| 1 | 30/11–06/12 | — | — | 21 | — | 16 |
+| 2 | 07/12–13/12 | — | — | 21 | — | 18 |
+| 3 | 14/12–20/12 | — | — | 21 | — | 16 |
+| 4 | 21/12–27/12 | — | — | 21 | — | 20 |
+| 5 | 28/12–03/01 | — | — | 21 | — | 12 |
+| 6 | 04/01–10/01 | — | — | 21 | — | 18 |
+| 7 | 11/01–17/01 | — | — | 21 | — | 16 |
+| 8 | 18/01–24/01 | — | — | 21 | — | 14 |
+| 9 | 25/01–31/01 | — | — | 21 | — | 12 |
+| 10 | 01/02–07/02 | — | — | 21 | — | 14 |
+| 11 | 08/02–14/02 | — | — | 21 | — | 16 |
+| 12 | 15/02–21/02 | — | — | 21 | — | 20 |
 
 | Thành viên | Tổng giờ rảnh | Hệ số dự kiến | Giờ hiệu dụng | Issue và căn cứ |
 | --- | --- | --- | --- | --- |
@@ -165,7 +161,7 @@ Vi chọn kịch bản 12 tuần ngày 31/12/2026: 16, 18, 16, 20, 12, 18, 16, 1
 | Đô | — | 0,75 | — | Chờ xác nhận |
 | Dương | 252 | 0,75 | 189 | #4 · 118/189 = 62,43%, còn 71h |
 | Trâm | 161 (kịch bản dự kiến) | 0,75 | 120,75 | 119h theo PERT; tải 98,55%; còn 1,75h. 14h/tuần thông thường, hai mức tuần bận 10h và 11h; chưa chốt số tuần. |
-| Vi | 192 (dự kiến) | 0,75 | 144 | 112h theo PERT và lịch 12 tuần; 77,78% utilization; chờ kiểm chứng lịch cá nhân |
+| Vi | 192 | 0,75 | 144 | #4 · 112/144 = 77,78%, còn 32h |
 
 ### Cập nhật khả dụng của Trâm (30/12/2026)
 
