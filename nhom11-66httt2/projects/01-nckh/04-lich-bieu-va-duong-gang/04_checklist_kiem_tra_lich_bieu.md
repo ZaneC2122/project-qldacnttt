@@ -66,3 +66,14 @@ Nguồn: [bảng 01 hiện tại](01_quan_he_phu_thuoc_va_thoi_luong.md). D tín
 | #22 | #20, #21 | 5 | 74 | 79 | 79 | 84 | 5 | 5 |
 
 **Kết luận:** đủ 22/22 nút kiểm tra, EF lớn nhất 84, không có TF hoặc FF âm. Toàn mạng có đường găng #1 → #2 → #4, với #4 thuộc LOE quản trị; mạng sản phẩm tách LOE có đường găng 13 nút, 79 ngày như mục 2. Float của mạng sản phẩm và toàn mạng khác nhau (ví dụ #19 TF 25 so với TF 30), không dùng lẫn. Các ngày CPM sớm/muộn là kết quả lý thuyết, không ghi đè ngày baseline đã cân bằng nguồn lực trên Project. Bảng này là minh chứng QA lịch sử của Vi; file 02 hiện có bảng chính thức 22 dòng, Gantt ở file 03. Nhãn và ảnh baseline live vẫn cần hoàn thiện.
+
+
+## QA bổ sung của Vi1004 — 31/12/2026 (Task 04)
+
+- **S01/S04–S08:** đối chiếu 22/22 dòng bảng 01 với ma trận WBS–Issue Task 02 (mã, Effort, Start/Target) đều khớp. Tính lại toàn mạng 22 nút từ Depends on: ES=max EF tiền nhiệm, EF=ES+D, LF=min LS kế nhiệm, LS=LF−D, TF=LS−ES=LF−EF, FF=min ES kế nhiệm−EF; 22/22 dòng đúng, 0≤FF≤TF, EF tối đa 84 ngày và nhánh TF=0 #1→#2→#4 (LOE). Đường găng sản phẩm tách LOE là 79 ngày thuần FS, 13 gói; không trộn float hai mạng.
+- **S13:** kiểm tra trực tiếp danh sách nhãn của #1–#22 trên GitHub: đúng 13 issue critical-path (#1, #5, #7, #8, #9, #10, #11, #12, #14, #16, #20, #21, #22), khớp chuỗi sản phẩm. Xác nhận [images/roadmap_baseline.png](images/roadmap_baseline.png) tồn tại trong cây nhánh (180.881 byte); lượt này kiểm tra sự tồn tại, không kiểm tra nội dung ảnh hoặc đọc lại custom fields Project; ngày kế hoạch đối chiếu giữa hai bảng 22/22 khớp, giữ nguyên baseline và không tự đổi nhãn.
+- **QA cấu trúc:** thư mục đúng yêu cầu TH4 `04-lich-bieu-va-duong-gang` có đủ bốn tệp 01–04 và ảnh. Tuy nhiên vẫn có thư mục cũ `04-lap-lich-cpm` có 3 tài liệu và ảnh riêng; báo PM thống nhất/loại trùng, Vi không tự xóa/di chuyển nội dung đồng đội.
+- **S02/S03/S12:** giữ chưa đạt; kịch bản quỹ giờ Vi 192h/12 tuần, 144h hiệu dụng, 112h PERT, 77,78% toàn kỳ, tuần 1/6/12 cận biên nhưng không quá tải. Đây là kế hoạch dự kiến, chưa xác nhận lịch học/thi. Không chốt capacity hoặc baseline thay PM.
+- **S14:** đã kiểm tra commit [30721cb](https://github.com/ZaneC2122/project-qldacnttt/commit/30721cb7d9ff8b8ef40e55f0113c48e1b095c81a) của Dương có [task04] đúng scope và Refs; commit [1af86db](https://github.com/ZaneC2122/project-qldacnttt/commit/1af86db6d2060c39edd440f737c27f24506e4665) của Đô có [task04] nhưng sai scope nhom11-httt2, không xác nhận hợp lệ theo quy ước. Giữ chưa đạt toàn nhóm, S15 chờ PM kiểm tra. Không chỉnh commit lịch sử.
+
+Refs #1, #4, #5, #19, #20, #22.
